@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Agri Price Analytics - Karnataka APMC Dashboard</title>
+
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+  <div id="topPopupAlert" class="top-popup"></div>
+
+  <header style="position: relative;">
+    <!-- 🌍 Language Selector -->
+    <div id="langWrap" style="position:absolute; top:18px; right:20px;">
+      <select id="langSelect" aria-label="Language select">
+        <option value="en">English</option>
+        <option value="kn">ಕನ್ನಡ</option>
+        <option value="hi">हिन्दी</option>
+      </select>
+    </div>
+
+    <h1 id="titleMain">🌾 Agri Price Analytics Dashboard</h1>
+    <p id="titleSub">Live Mandi Price Insights – Karnataka Districts</p>
+  </header>
+
+  <!-- Price Trends -->
+  <section id="price-trend" class="card">
+    <h2 id="trendHeading">📈 Crop Price Trends (Live)</h2>
+
+    <div class="row">
+      <div class="col">
+        <label id="labelSelectCrop" for="cropSelect">Select Crop:</label>
+        <div class="crop-row">
+          <select id="cropSelect"></select>
+          <div id="cropPreview" class="crop-preview" aria-hidden="true">🍅 Tomato</div>
+        </div>
+      </div>
+
+      <div class="col">
+        <label id="labelRegion" for="regionSelect">Filter by Region:</label>
+        <select id="regionSelect">
+          <option value="All" id="regionAll">All Karnataka</option>
+          <option value="South" id="regionSouth">South Karnataka</option>
+          <option value="North" id="regionNorth">North Karnataka</option>
+          <option value="Coastal" id="regionCoastal">Coastal Karnataka</option>
+          <option value="Malnad" id="regionMalnad">Malnad</option>
+        </select>
+      </div>
+
+      <div class="col">
+        <label id="labelDistrictSearch" for="districtSearch">Search District:</label>
+        <input type="search" id="districtSearch" placeholder="Type to filter districts..." />
+
+        <label class="sr-only" for="districtSelect">Select District</label>
+        <select id="districtSelect" aria-label="District select">
+          <option value="" id="allDistrictsOption">All Districts</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="row actions">
+      <button id="downloadBtn">⬇️ Download CSV</button>
+    </div>
+
+    <div class="chart-wrap">
+      <canvas id="priceChart"></canvas>
+    </div>
+  </section>
+
+  <!-- District Comparison -->
+  <section id="district-comparison" class="card">
+    <h2 id="districtCompareHeading">🏬 District Comparison</h2>
+
+    <div class="row">
+      <div class="col">
+        <label id="labelCompareCrop" for="mandiCropSelect">Select Crop for Comparison:</label>
+        <div class="crop-row">
+          <select id="mandiCropSelect"></select>
+          <div id="mandiCropPreview" class="crop-preview">🍅 Tomato</div>
+        </div>
+      </div>
+
+      <div class="col small-note">
+        <p id="districtCountText">Showing prices across <strong>32 districts</strong></p>
+      </div>
+    </div>
+
+    <div class="chart-wrap">
+      <canvas id="mandiChart"></canvas>
+    </div>
+  </section>
+
+  <!-- Profit Calculator -->
+  <section id="profit-calculator" class="card">
+    <h2 id="profitHeading">💰 Profit Calculator</h2>
+
+    <div class="row">
+      <div class="col">
+        <label id="labelCalcCrop" for="calcCrop">Select Crop:</label>
+        <select id="calcCrop"></select>
+      </div>
+
+      <div class="col">
+        <label id="labelQuantity" for="quantity">Enter Quantity (kg):</label>
+        <input type="number" id="quantity" placeholder="Enter quantity" min="1" />
+      </div>
+    </div>
+
+    <div class="row actions">
+      <button id="calcBtn">Calculate Revenue</button>
+    </div>
+
+    <p id="calcResult" class="result-box" aria-live="polite"></p>
+  </section>
+
+  <!-- Tomorrow Prediction -->
+  <section id="prediction-section" class="card">
+    <h2 id="predictHeading">🔮 Tomorrow Price Prediction</h2>
+
+    <div class="row">
+      <div class="col">
+        <label id="labelPredictCrop" for="predictCropSelect">Select Crop:</label>
+        <select id="predictCropSelect"></select>
+      </div>
+    </div>
+
+    <div class="row actions">
+      <button id="predictBtn">Predict Tomorrow Prices</button>
+    </div>
+
+    <div id="predictionResult" class="result-box" style="white-space: pre-line;"></div>
+
+    <div id="smsAlert" class="sms-alert"></div>
+    <div id="alertBox" class="alert-box"></div>
+    
+
+  </section>
+
+  <footer>
+    <p id="footerText">Mini Project by <b>Vandana, Sofi, Sumanth and Sahil</b> | NCET, Bengaluru | 2025</p>
+  </footer>
+
+  <script src="/agrianalyticscode/script.js"></script>
+
+</body>
+</html>

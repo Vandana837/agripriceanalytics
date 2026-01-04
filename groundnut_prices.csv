@@ -1,0 +1,961 @@
+date,district,price
+2025-11-18,Bagalkote,1270
+2025-11-17,Bagalkote,1534
+2025-11-16,Bagalkote,1217
+2025-11-15,Bagalkote,1214
+2025-11-14,Bagalkote,1528
+2025-11-13,Bagalkote,1225
+2025-11-12,Bagalkote,1451
+2025-11-11,Bagalkote,1431
+2025-11-10,Bagalkote,1264
+2025-11-09,Bagalkote,1499
+2025-11-08,Bagalkote,1166
+2025-11-07,Bagalkote,1470
+2025-11-06,Bagalkote,1449
+2025-11-05,Bagalkote,1303
+2025-11-04,Bagalkote,1306
+2025-11-03,Bagalkote,1466
+2025-11-02,Bagalkote,1414
+2025-11-01,Bagalkote,1420
+2025-10-31,Bagalkote,1150
+2025-10-30,Bagalkote,1201
+2025-10-29,Bagalkote,1309
+2025-10-28,Bagalkote,1539
+2025-10-27,Bagalkote,1516
+2025-10-26,Bagalkote,1160
+2025-10-25,Bagalkote,1457
+2025-10-24,Bagalkote,1393
+2025-10-23,Bagalkote,1462
+2025-10-22,Bagalkote,1304
+2025-10-21,Bagalkote,1351
+2025-10-20,Bagalkote,1426
+2025-11-18,Ballari,1141
+2025-11-17,Ballari,917
+2025-11-16,Ballari,915
+2025-11-15,Ballari,926
+2025-11-14,Ballari,927
+2025-11-13,Ballari,883
+2025-11-12,Ballari,991
+2025-11-11,Ballari,987
+2025-11-10,Ballari,893
+2025-11-09,Ballari,886
+2025-11-08,Ballari,966
+2025-11-07,Ballari,831
+2025-11-06,Ballari,975
+2025-11-05,Ballari,902
+2025-11-04,Ballari,1018
+2025-11-03,Ballari,936
+2025-11-02,Ballari,1045
+2025-11-01,Ballari,1017
+2025-10-31,Ballari,964
+2025-10-30,Ballari,820
+2025-10-29,Ballari,945
+2025-10-28,Ballari,1196
+2025-10-27,Ballari,981
+2025-10-26,Ballari,946
+2025-10-25,Ballari,1127
+2025-10-24,Ballari,899
+2025-10-23,Ballari,1173
+2025-10-22,Ballari,1209
+2025-10-21,Ballari,845
+2025-10-20,Ballari,1101
+2025-11-18,Belagavi,1851
+2025-11-17,Belagavi,2087
+2025-11-16,Belagavi,2067
+2025-11-15,Belagavi,2044
+2025-11-14,Belagavi,1834
+2025-11-13,Belagavi,1772
+2025-11-12,Belagavi,1823
+2025-11-11,Belagavi,1737
+2025-11-10,Belagavi,2006
+2025-11-09,Belagavi,1811
+2025-11-08,Belagavi,1751
+2025-11-07,Belagavi,1829
+2025-11-06,Belagavi,1954
+2025-11-05,Belagavi,2071
+2025-11-04,Belagavi,2055
+2025-11-03,Belagavi,2023
+2025-11-02,Belagavi,1997
+2025-11-01,Belagavi,1931
+2025-10-31,Belagavi,2035
+2025-10-30,Belagavi,1784
+2025-10-29,Belagavi,1743
+2025-10-28,Belagavi,2031
+2025-10-27,Belagavi,1918
+2025-10-26,Belagavi,1877
+2025-10-25,Belagavi,1776
+2025-10-24,Belagavi,1816
+2025-10-23,Belagavi,1749
+2025-10-22,Belagavi,1843
+2025-10-21,Belagavi,1925
+2025-10-20,Belagavi,1782
+2025-11-18,Bengaluru Rural,965
+2025-11-17,Bengaluru Rural,861
+2025-11-16,Bengaluru Rural,863
+2025-11-15,Bengaluru Rural,859
+2025-11-14,Bengaluru Rural,766
+2025-11-13,Bengaluru Rural,863
+2025-11-12,Bengaluru Rural,1026
+2025-11-11,Bengaluru Rural,943
+2025-11-10,Bengaluru Rural,820
+2025-11-09,Bengaluru Rural,958
+2025-11-08,Bengaluru Rural,886
+2025-11-07,Bengaluru Rural,713
+2025-11-06,Bengaluru Rural,799
+2025-11-05,Bengaluru Rural,703
+2025-11-04,Bengaluru Rural,967
+2025-11-03,Bengaluru Rural,979
+2025-11-02,Bengaluru Rural,972
+2025-11-01,Bengaluru Rural,1036
+2025-10-31,Bengaluru Rural,1012
+2025-10-30,Bengaluru Rural,919
+2025-10-29,Bengaluru Rural,750
+2025-10-28,Bengaluru Rural,727
+2025-10-27,Bengaluru Rural,773
+2025-10-26,Bengaluru Rural,701
+2025-10-25,Bengaluru Rural,913
+2025-10-24,Bengaluru Rural,929
+2025-10-23,Bengaluru Rural,926
+2025-10-22,Bengaluru Rural,1040
+2025-10-21,Bengaluru Rural,894
+2025-10-20,Bengaluru Rural,1064
+2025-11-18,Bengaluru Urban,1395
+2025-11-17,Bengaluru Urban,1414
+2025-11-16,Bengaluru Urban,1663
+2025-11-15,Bengaluru Urban,1392
+2025-11-14,Bengaluru Urban,1601
+2025-11-13,Bengaluru Urban,1574
+2025-11-12,Bengaluru Urban,1571
+2025-11-11,Bengaluru Urban,1613
+2025-11-10,Bengaluru Urban,1327
+2025-11-09,Bengaluru Urban,1433
+2025-11-08,Bengaluru Urban,1373
+2025-11-07,Bengaluru Urban,1583
+2025-11-06,Bengaluru Urban,1667
+2025-11-05,Bengaluru Urban,1512
+2025-11-04,Bengaluru Urban,1544
+2025-11-03,Bengaluru Urban,1540
+2025-11-02,Bengaluru Urban,1413
+2025-11-01,Bengaluru Urban,1432
+2025-10-31,Bengaluru Urban,1384
+2025-10-30,Bengaluru Urban,1322
+2025-10-29,Bengaluru Urban,1656
+2025-10-28,Bengaluru Urban,1430
+2025-10-27,Bengaluru Urban,1394
+2025-10-26,Bengaluru Urban,1299
+2025-10-25,Bengaluru Urban,1425
+2025-10-24,Bengaluru Urban,1509
+2025-10-23,Bengaluru Urban,1339
+2025-10-22,Bengaluru Urban,1337
+2025-10-21,Bengaluru Urban,1630
+2025-10-20,Bengaluru Urban,1400
+2025-11-18,Bidar,979
+2025-11-17,Bidar,924
+2025-11-16,Bidar,923
+2025-11-15,Bidar,1166
+2025-11-14,Bidar,1000
+2025-11-13,Bidar,886
+2025-11-12,Bidar,862
+2025-11-11,Bidar,1121
+2025-11-10,Bidar,999
+2025-11-09,Bidar,853
+2025-11-08,Bidar,978
+2025-11-07,Bidar,904
+2025-11-06,Bidar,1058
+2025-11-05,Bidar,956
+2025-11-04,Bidar,948
+2025-11-03,Bidar,1008
+2025-11-02,Bidar,1063
+2025-11-01,Bidar,1158
+2025-10-31,Bidar,1061
+2025-10-30,Bidar,1039
+2025-10-29,Bidar,990
+2025-10-28,Bidar,1022
+2025-10-27,Bidar,1037
+2025-10-26,Bidar,894
+2025-10-25,Bidar,1116
+2025-10-24,Bidar,1081
+2025-10-23,Bidar,1107
+2025-10-22,Bidar,979
+2025-10-21,Bidar,1090
+2025-10-20,Bidar,829
+2025-11-18,Chamarajanagar,817
+2025-11-17,Chamarajanagar,1022
+2025-11-16,Chamarajanagar,696
+2025-11-15,Chamarajanagar,748
+2025-11-14,Chamarajanagar,682
+2025-11-13,Chamarajanagar,718
+2025-11-12,Chamarajanagar,1054
+2025-11-11,Chamarajanagar,686
+2025-11-10,Chamarajanagar,1057
+2025-11-09,Chamarajanagar,685
+2025-11-08,Chamarajanagar,938
+2025-11-07,Chamarajanagar,895
+2025-11-06,Chamarajanagar,773
+2025-11-05,Chamarajanagar,894
+2025-11-04,Chamarajanagar,706
+2025-11-03,Chamarajanagar,979
+2025-11-02,Chamarajanagar,936
+2025-11-01,Chamarajanagar,1066
+2025-10-31,Chamarajanagar,885
+2025-10-30,Chamarajanagar,1023
+2025-10-29,Chamarajanagar,677
+2025-10-28,Chamarajanagar,708
+2025-10-27,Chamarajanagar,766
+2025-10-26,Chamarajanagar,685
+2025-10-25,Chamarajanagar,1021
+2025-10-24,Chamarajanagar,904
+2025-10-23,Chamarajanagar,1004
+2025-10-22,Chamarajanagar,837
+2025-10-21,Chamarajanagar,1006
+2025-10-20,Chamarajanagar,1045
+2025-11-18,Chikkaballapur,1442
+2025-11-17,Chikkaballapur,1201
+2025-11-16,Chikkaballapur,1183
+2025-11-15,Chikkaballapur,1242
+2025-11-14,Chikkaballapur,1400
+2025-11-13,Chikkaballapur,1357
+2025-11-12,Chikkaballapur,1346
+2025-11-11,Chikkaballapur,1509
+2025-11-10,Chikkaballapur,1146
+2025-11-09,Chikkaballapur,1270
+2025-11-08,Chikkaballapur,1495
+2025-11-07,Chikkaballapur,1175
+2025-11-06,Chikkaballapur,1447
+2025-11-05,Chikkaballapur,1363
+2025-11-04,Chikkaballapur,1295
+2025-11-03,Chikkaballapur,1180
+2025-11-02,Chikkaballapur,1513
+2025-11-01,Chikkaballapur,1368
+2025-10-31,Chikkaballapur,1493
+2025-10-30,Chikkaballapur,1378
+2025-10-29,Chikkaballapur,1218
+2025-10-28,Chikkaballapur,1269
+2025-10-27,Chikkaballapur,1459
+2025-10-26,Chikkaballapur,1242
+2025-10-25,Chikkaballapur,1173
+2025-10-24,Chikkaballapur,1452
+2025-10-23,Chikkaballapur,1452
+2025-10-22,Chikkaballapur,1507
+2025-10-21,Chikkaballapur,1444
+2025-10-20,Chikkaballapur,1490
+2025-11-18,Chikkamagaluru,1363
+2025-11-17,Chikkamagaluru,1270
+2025-11-16,Chikkamagaluru,1234
+2025-11-15,Chikkamagaluru,1310
+2025-11-14,Chikkamagaluru,1382
+2025-11-13,Chikkamagaluru,1434
+2025-11-12,Chikkamagaluru,1470
+2025-11-11,Chikkamagaluru,1397
+2025-11-10,Chikkamagaluru,1448
+2025-11-09,Chikkamagaluru,1269
+2025-11-08,Chikkamagaluru,1179
+2025-11-07,Chikkamagaluru,1183
+2025-11-06,Chikkamagaluru,1302
+2025-11-05,Chikkamagaluru,1340
+2025-11-04,Chikkamagaluru,1423
+2025-11-03,Chikkamagaluru,1231
+2025-11-02,Chikkamagaluru,1260
+2025-11-01,Chikkamagaluru,1197
+2025-10-31,Chikkamagaluru,1326
+2025-10-30,Chikkamagaluru,1441
+2025-10-29,Chikkamagaluru,1377
+2025-10-28,Chikkamagaluru,1207
+2025-10-27,Chikkamagaluru,1529
+2025-10-26,Chikkamagaluru,1316
+2025-10-25,Chikkamagaluru,1516
+2025-10-24,Chikkamagaluru,1418
+2025-10-23,Chikkamagaluru,1459
+2025-10-22,Chikkamagaluru,1282
+2025-10-21,Chikkamagaluru,1321
+2025-10-20,Chikkamagaluru,1529
+2025-11-18,Chitradurga,1848
+2025-11-17,Chitradurga,1479
+2025-11-16,Chitradurga,1706
+2025-11-15,Chitradurga,1748
+2025-11-14,Chitradurga,1788
+2025-11-13,Chitradurga,1800
+2025-11-12,Chitradurga,1506
+2025-11-11,Chitradurga,1768
+2025-11-10,Chitradurga,1599
+2025-11-09,Chitradurga,1809
+2025-11-08,Chitradurga,1613
+2025-11-07,Chitradurga,1575
+2025-11-06,Chitradurga,1593
+2025-11-05,Chitradurga,1664
+2025-11-04,Chitradurga,1822
+2025-11-03,Chitradurga,1817
+2025-11-02,Chitradurga,1633
+2025-11-01,Chitradurga,1776
+2025-10-31,Chitradurga,1638
+2025-10-30,Chitradurga,1756
+2025-10-29,Chitradurga,1816
+2025-10-28,Chitradurga,1813
+2025-10-27,Chitradurga,1732
+2025-10-26,Chitradurga,1700
+2025-10-25,Chitradurga,1611
+2025-10-24,Chitradurga,1484
+2025-10-23,Chitradurga,1811
+2025-10-22,Chitradurga,1847
+2025-10-21,Chitradurga,1543
+2025-10-20,Chitradurga,1552
+2025-11-18,Dakshina Kannada,1037
+2025-11-17,Dakshina Kannada,1335
+2025-11-16,Dakshina Kannada,1182
+2025-11-15,Dakshina Kannada,1334
+2025-11-14,Dakshina Kannada,1204
+2025-11-13,Dakshina Kannada,1076
+2025-11-12,Dakshina Kannada,1049
+2025-11-11,Dakshina Kannada,1002
+2025-11-10,Dakshina Kannada,1195
+2025-11-09,Dakshina Kannada,1028
+2025-11-08,Dakshina Kannada,1057
+2025-11-07,Dakshina Kannada,1063
+2025-11-06,Dakshina Kannada,1119
+2025-11-05,Dakshina Kannada,1190
+2025-11-04,Dakshina Kannada,1188
+2025-11-03,Dakshina Kannada,1289
+2025-11-02,Dakshina Kannada,1342
+2025-11-01,Dakshina Kannada,1043
+2025-10-31,Dakshina Kannada,1221
+2025-10-30,Dakshina Kannada,1010
+2025-10-29,Dakshina Kannada,1175
+2025-10-28,Dakshina Kannada,1343
+2025-10-27,Dakshina Kannada,1132
+2025-10-26,Dakshina Kannada,1121
+2025-10-25,Dakshina Kannada,1273
+2025-10-24,Dakshina Kannada,1124
+2025-10-23,Dakshina Kannada,1143
+2025-10-22,Dakshina Kannada,1177
+2025-10-21,Dakshina Kannada,1253
+2025-10-20,Dakshina Kannada,1243
+2025-11-18,Davanagere,1829
+2025-11-17,Davanagere,2021
+2025-11-16,Davanagere,1832
+2025-11-15,Davanagere,2036
+2025-11-14,Davanagere,1968
+2025-11-13,Davanagere,2155
+2025-11-12,Davanagere,1819
+2025-11-11,Davanagere,2030
+2025-11-10,Davanagere,1896
+2025-11-09,Davanagere,2168
+2025-11-08,Davanagere,2075
+2025-11-07,Davanagere,1813
+2025-11-06,Davanagere,1985
+2025-11-05,Davanagere,2156
+2025-11-04,Davanagere,2097
+2025-11-03,Davanagere,1995
+2025-11-02,Davanagere,1965
+2025-11-01,Davanagere,1994
+2025-10-31,Davanagere,2020
+2025-10-30,Davanagere,2081
+2025-10-29,Davanagere,1800
+2025-10-28,Davanagere,2158
+2025-10-27,Davanagere,1876
+2025-10-26,Davanagere,1889
+2025-10-25,Davanagere,1857
+2025-10-24,Davanagere,2061
+2025-10-23,Davanagere,1930
+2025-10-22,Davanagere,2176
+2025-10-21,Davanagere,1928
+2025-10-20,Davanagere,2033
+2025-11-18,Dharwad,1600
+2025-11-17,Dharwad,1310
+2025-11-16,Dharwad,1434
+2025-11-15,Dharwad,1291
+2025-11-14,Dharwad,1472
+2025-11-13,Dharwad,1510
+2025-11-12,Dharwad,1491
+2025-11-11,Dharwad,1424
+2025-11-10,Dharwad,1642
+2025-11-09,Dharwad,1636
+2025-11-08,Dharwad,1511
+2025-11-07,Dharwad,1412
+2025-11-06,Dharwad,1645
+2025-11-05,Dharwad,1433
+2025-11-04,Dharwad,1674
+2025-11-03,Dharwad,1637
+2025-11-02,Dharwad,1288
+2025-11-01,Dharwad,1653
+2025-10-31,Dharwad,1479
+2025-10-30,Dharwad,1590
+2025-10-29,Dharwad,1436
+2025-10-28,Dharwad,1481
+2025-10-27,Dharwad,1605
+2025-10-26,Dharwad,1379
+2025-10-25,Dharwad,1278
+2025-10-24,Dharwad,1604
+2025-10-23,Dharwad,1662
+2025-10-22,Dharwad,1526
+2025-10-21,Dharwad,1418
+2025-10-20,Dharwad,1416
+2025-11-18,Gadag,1058
+2025-11-17,Gadag,1377
+2025-11-16,Gadag,1283
+2025-11-15,Gadag,1142
+2025-11-14,Gadag,1309
+2025-11-13,Gadag,1203
+2025-11-12,Gadag,1075
+2025-11-11,Gadag,1045
+2025-11-10,Gadag,1192
+2025-11-09,Gadag,1293
+2025-11-08,Gadag,1156
+2025-11-07,Gadag,1226
+2025-11-06,Gadag,1059
+2025-11-05,Gadag,1305
+2025-11-04,Gadag,1000
+2025-11-03,Gadag,1175
+2025-11-02,Gadag,992
+2025-11-01,Gadag,1204
+2025-10-31,Gadag,1385
+2025-10-30,Gadag,1302
+2025-10-29,Gadag,1016
+2025-10-28,Gadag,1071
+2025-10-27,Gadag,1294
+2025-10-26,Gadag,996
+2025-10-25,Gadag,1276
+2025-10-24,Gadag,1188
+2025-10-23,Gadag,1241
+2025-10-22,Gadag,1326
+2025-10-21,Gadag,1106
+2025-10-20,Gadag,1084
+2025-11-18,Hassan,1033
+2025-11-17,Hassan,963
+2025-11-16,Hassan,789
+2025-11-15,Hassan,671
+2025-11-14,Hassan,679
+2025-11-13,Hassan,997
+2025-11-12,Hassan,813
+2025-11-11,Hassan,1030
+2025-11-10,Hassan,979
+2025-11-09,Hassan,838
+2025-11-08,Hassan,832
+2025-11-07,Hassan,1001
+2025-11-06,Hassan,792
+2025-11-05,Hassan,816
+2025-11-04,Hassan,1001
+2025-11-03,Hassan,804
+2025-11-02,Hassan,771
+2025-11-01,Hassan,770
+2025-10-31,Hassan,711
+2025-10-30,Hassan,710
+2025-10-29,Hassan,1024
+2025-10-28,Hassan,941
+2025-10-27,Hassan,1053
+2025-10-26,Hassan,881
+2025-10-25,Hassan,807
+2025-10-24,Hassan,790
+2025-10-23,Hassan,841
+2025-10-22,Hassan,864
+2025-10-21,Hassan,833
+2025-10-20,Hassan,977
+2025-11-18,Haveri,1637
+2025-11-17,Haveri,1784
+2025-11-16,Haveri,1898
+2025-11-15,Haveri,1762
+2025-11-14,Haveri,1827
+2025-11-13,Haveri,1655
+2025-11-12,Haveri,1880
+2025-11-11,Haveri,1637
+2025-11-10,Haveri,1987
+2025-11-09,Haveri,1820
+2025-11-08,Haveri,1915
+2025-11-07,Haveri,1951
+2025-11-06,Haveri,1690
+2025-11-05,Haveri,1651
+2025-11-04,Haveri,1701
+2025-11-03,Haveri,1722
+2025-11-02,Haveri,1841
+2025-11-01,Haveri,1988
+2025-10-31,Haveri,2006
+2025-10-30,Haveri,1716
+2025-10-29,Haveri,1772
+2025-10-28,Haveri,1899
+2025-10-27,Haveri,1636
+2025-10-26,Haveri,1979
+2025-10-25,Haveri,1788
+2025-10-24,Haveri,1679
+2025-10-23,Haveri,1702
+2025-10-22,Haveri,1769
+2025-10-21,Haveri,1623
+2025-10-20,Haveri,1915
+2025-11-18,Kalaburagi,1152
+2025-11-17,Kalaburagi,1049
+2025-11-16,Kalaburagi,972
+2025-11-15,Kalaburagi,1107
+2025-11-14,Kalaburagi,1050
+2025-11-13,Kalaburagi,1195
+2025-11-12,Kalaburagi,957
+2025-11-11,Kalaburagi,1016
+2025-11-10,Kalaburagi,1231
+2025-11-09,Kalaburagi,891
+2025-11-08,Kalaburagi,1134
+2025-11-07,Kalaburagi,1041
+2025-11-06,Kalaburagi,1107
+2025-11-05,Kalaburagi,1240
+2025-11-04,Kalaburagi,1103
+2025-11-03,Kalaburagi,1194
+2025-11-02,Kalaburagi,1145
+2025-11-01,Kalaburagi,1107
+2025-10-31,Kalaburagi,993
+2025-10-30,Kalaburagi,1043
+2025-10-29,Kalaburagi,1064
+2025-10-28,Kalaburagi,983
+2025-10-27,Kalaburagi,1075
+2025-10-26,Kalaburagi,1157
+2025-10-25,Kalaburagi,852
+2025-10-24,Kalaburagi,991
+2025-10-23,Kalaburagi,1099
+2025-10-22,Kalaburagi,1124
+2025-10-21,Kalaburagi,1003
+2025-10-20,Kalaburagi,1034
+2025-11-18,Kodagu,1254
+2025-11-17,Kodagu,1074
+2025-11-16,Kodagu,1231
+2025-11-15,Kodagu,1234
+2025-11-14,Kodagu,972
+2025-11-13,Kodagu,1071
+2025-11-12,Kodagu,1192
+2025-11-11,Kodagu,1201
+2025-11-10,Kodagu,1046
+2025-11-09,Kodagu,932
+2025-11-08,Kodagu,1260
+2025-11-07,Kodagu,1129
+2025-11-06,Kodagu,1042
+2025-11-05,Kodagu,1072
+2025-11-04,Kodagu,1026
+2025-11-03,Kodagu,1049
+2025-11-02,Kodagu,1124
+2025-11-01,Kodagu,975
+2025-10-31,Kodagu,1136
+2025-10-30,Kodagu,1249
+2025-10-29,Kodagu,1269
+2025-10-28,Kodagu,1296
+2025-10-27,Kodagu,1250
+2025-10-26,Kodagu,1125
+2025-10-25,Kodagu,1102
+2025-10-24,Kodagu,1250
+2025-10-23,Kodagu,946
+2025-10-22,Kodagu,1179
+2025-10-21,Kodagu,954
+2025-10-20,Kodagu,980
+2025-11-18,Kolar,1537
+2025-11-17,Kolar,1420
+2025-11-16,Kolar,1219
+2025-11-15,Kolar,1501
+2025-11-14,Kolar,1224
+2025-11-13,Kolar,1374
+2025-11-12,Kolar,1222
+2025-11-11,Kolar,1528
+2025-11-10,Kolar,1183
+2025-11-09,Kolar,1436
+2025-11-08,Kolar,1192
+2025-11-07,Kolar,1284
+2025-11-06,Kolar,1379
+2025-11-05,Kolar,1256
+2025-11-04,Kolar,1536
+2025-11-03,Kolar,1446
+2025-11-02,Kolar,1331
+2025-11-01,Kolar,1327
+2025-10-31,Kolar,1450
+2025-10-30,Kolar,1383
+2025-10-29,Kolar,1279
+2025-10-28,Kolar,1454
+2025-10-27,Kolar,1342
+2025-10-26,Kolar,1370
+2025-10-25,Kolar,1194
+2025-10-24,Kolar,1172
+2025-10-23,Kolar,1306
+2025-10-22,Kolar,1387
+2025-10-21,Kolar,1402
+2025-10-20,Kolar,1213
+2025-11-18,Koppal,1725
+2025-11-17,Koppal,1481
+2025-11-16,Koppal,1843
+2025-11-15,Koppal,1626
+2025-11-14,Koppal,1644
+2025-11-13,Koppal,1820
+2025-11-12,Koppal,1613
+2025-11-11,Koppal,1527
+2025-11-10,Koppal,1495
+2025-11-09,Koppal,1560
+2025-11-08,Koppal,1653
+2025-11-07,Koppal,1649
+2025-11-06,Koppal,1619
+2025-11-05,Koppal,1600
+2025-11-04,Koppal,1532
+2025-11-03,Koppal,1858
+2025-11-02,Koppal,1543
+2025-11-01,Koppal,1663
+2025-10-31,Koppal,1669
+2025-10-30,Koppal,1527
+2025-10-29,Koppal,1617
+2025-10-28,Koppal,1504
+2025-10-27,Koppal,1629
+2025-10-26,Koppal,1672
+2025-10-25,Koppal,1733
+2025-10-24,Koppal,1723
+2025-10-23,Koppal,1737
+2025-10-22,Koppal,1644
+2025-10-21,Koppal,1836
+2025-10-20,Koppal,1806
+2025-11-18,Mandya,1695
+2025-11-17,Mandya,1529
+2025-11-16,Mandya,1626
+2025-11-15,Mandya,1436
+2025-11-14,Mandya,1481
+2025-11-13,Mandya,1318
+2025-11-12,Mandya,1487
+2025-11-11,Mandya,1432
+2025-11-10,Mandya,1342
+2025-11-09,Mandya,1323
+2025-11-08,Mandya,1360
+2025-11-07,Mandya,1496
+2025-11-06,Mandya,1617
+2025-11-05,Mandya,1384
+2025-11-04,Mandya,1579
+2025-11-03,Mandya,1599
+2025-11-02,Mandya,1325
+2025-11-01,Mandya,1310
+2025-10-31,Mandya,1358
+2025-10-30,Mandya,1504
+2025-10-29,Mandya,1415
+2025-10-28,Mandya,1613
+2025-10-27,Mandya,1568
+2025-10-26,Mandya,1410
+2025-10-25,Mandya,1471
+2025-10-24,Mandya,1670
+2025-10-23,Mandya,1676
+2025-10-22,Mandya,1615
+2025-10-21,Mandya,1604
+2025-10-20,Mandya,1659
+2025-11-18,Mysuru,770
+2025-11-17,Mysuru,899
+2025-11-16,Mysuru,798
+2025-11-15,Mysuru,897
+2025-11-14,Mysuru,1032
+2025-11-13,Mysuru,883
+2025-11-12,Mysuru,790
+2025-11-11,Mysuru,786
+2025-11-10,Mysuru,720
+2025-11-09,Mysuru,1079
+2025-11-08,Mysuru,694
+2025-11-07,Mysuru,687
+2025-11-06,Mysuru,985
+2025-11-05,Mysuru,922
+2025-11-04,Mysuru,897
+2025-11-03,Mysuru,1072
+2025-11-02,Mysuru,1008
+2025-11-01,Mysuru,851
+2025-10-31,Mysuru,886
+2025-10-30,Mysuru,896
+2025-10-29,Mysuru,873
+2025-10-28,Mysuru,999
+2025-10-27,Mysuru,933
+2025-10-26,Mysuru,729
+2025-10-25,Mysuru,750
+2025-10-24,Mysuru,860
+2025-10-23,Mysuru,885
+2025-10-22,Mysuru,863
+2025-10-21,Mysuru,732
+2025-10-20,Mysuru,709
+2025-11-18,Raichur,1236
+2025-11-17,Raichur,1050
+2025-11-16,Raichur,998
+2025-11-15,Raichur,989
+2025-11-14,Raichur,1007
+2025-11-13,Raichur,1047
+2025-11-12,Raichur,1099
+2025-11-11,Raichur,1123
+2025-11-10,Raichur,1214
+2025-11-09,Raichur,933
+2025-11-08,Raichur,1035
+2025-11-07,Raichur,1040
+2025-11-06,Raichur,946
+2025-11-05,Raichur,1043
+2025-11-04,Raichur,1078
+2025-11-03,Raichur,921
+2025-11-02,Raichur,1062
+2025-11-01,Raichur,1309
+2025-10-31,Raichur,1023
+2025-10-30,Raichur,1266
+2025-10-29,Raichur,1255
+2025-10-28,Raichur,1193
+2025-10-27,Raichur,1276
+2025-10-26,Raichur,1272
+2025-10-25,Raichur,1160
+2025-10-24,Raichur,1058
+2025-10-23,Raichur,1302
+2025-10-22,Raichur,1304
+2025-10-21,Raichur,946
+2025-10-20,Raichur,935
+2025-11-18,Ramanagara,1354
+2025-11-17,Ramanagara,1438
+2025-11-16,Ramanagara,1077
+2025-11-15,Ramanagara,1079
+2025-11-14,Ramanagara,1294
+2025-11-13,Ramanagara,1300
+2025-11-12,Ramanagara,1380
+2025-11-11,Ramanagara,1400
+2025-11-10,Ramanagara,1201
+2025-11-09,Ramanagara,1169
+2025-11-08,Ramanagara,1375
+2025-11-07,Ramanagara,1376
+2025-11-06,Ramanagara,1088
+2025-11-05,Ramanagara,1371
+2025-11-04,Ramanagara,1147
+2025-11-03,Ramanagara,1267
+2025-11-02,Ramanagara,1149
+2025-11-01,Ramanagara,1452
+2025-10-31,Ramanagara,1336
+2025-10-30,Ramanagara,1215
+2025-10-29,Ramanagara,1199
+2025-10-28,Ramanagara,1106
+2025-10-27,Ramanagara,1272
+2025-10-26,Ramanagara,1145
+2025-10-25,Ramanagara,1356
+2025-10-24,Ramanagara,1216
+2025-10-23,Ramanagara,1326
+2025-10-22,Ramanagara,1207
+2025-10-21,Ramanagara,1305
+2025-10-20,Ramanagara,1113
+2025-11-18,Shivamogga,1762
+2025-11-17,Shivamogga,1909
+2025-11-16,Shivamogga,2079
+2025-11-15,Shivamogga,1850
+2025-11-14,Shivamogga,2082
+2025-11-13,Shivamogga,1740
+2025-11-12,Shivamogga,1804
+2025-11-11,Shivamogga,1725
+2025-11-10,Shivamogga,1877
+2025-11-09,Shivamogga,1733
+2025-11-08,Shivamogga,2053
+2025-11-07,Shivamogga,2085
+2025-11-06,Shivamogga,1946
+2025-11-05,Shivamogga,2026
+2025-11-04,Shivamogga,1733
+2025-11-03,Shivamogga,1835
+2025-11-02,Shivamogga,1957
+2025-11-01,Shivamogga,2054
+2025-10-31,Shivamogga,1841
+2025-10-30,Shivamogga,2017
+2025-10-29,Shivamogga,1744
+2025-10-28,Shivamogga,1938
+2025-10-27,Shivamogga,1776
+2025-10-26,Shivamogga,1856
+2025-10-25,Shivamogga,1848
+2025-10-24,Shivamogga,2062
+2025-10-23,Shivamogga,1699
+2025-10-22,Shivamogga,1917
+2025-10-21,Shivamogga,2031
+2025-10-20,Shivamogga,1726
+2025-11-18,Tumakuru,1277
+2025-11-17,Tumakuru,985
+2025-11-16,Tumakuru,1158
+2025-11-15,Tumakuru,1265
+2025-11-14,Tumakuru,1266
+2025-11-13,Tumakuru,983
+2025-11-12,Tumakuru,1238
+2025-11-11,Tumakuru,1003
+2025-11-10,Tumakuru,1143
+2025-11-09,Tumakuru,1035
+2025-11-08,Tumakuru,1138
+2025-11-07,Tumakuru,1079
+2025-11-06,Tumakuru,1183
+2025-11-05,Tumakuru,1300
+2025-11-04,Tumakuru,1097
+2025-11-03,Tumakuru,1002
+2025-11-02,Tumakuru,1000
+2025-11-01,Tumakuru,1309
+2025-10-31,Tumakuru,1329
+2025-10-30,Tumakuru,1163
+2025-10-29,Tumakuru,1266
+2025-10-28,Tumakuru,1178
+2025-10-27,Tumakuru,987
+2025-10-26,Tumakuru,1001
+2025-10-25,Tumakuru,991
+2025-10-24,Tumakuru,1243
+2025-10-23,Tumakuru,1144
+2025-10-22,Tumakuru,1299
+2025-10-21,Tumakuru,1125
+2025-10-20,Tumakuru,1087
+2025-11-18,Udupi,894
+2025-11-17,Udupi,970
+2025-11-16,Udupi,1107
+2025-11-15,Udupi,1261
+2025-11-14,Udupi,978
+2025-11-13,Udupi,983
+2025-11-12,Udupi,1016
+2025-11-11,Udupi,1202
+2025-11-10,Udupi,962
+2025-11-09,Udupi,1145
+2025-11-08,Udupi,1132
+2025-11-07,Udupi,1124
+2025-11-06,Udupi,1129
+2025-11-05,Udupi,954
+2025-11-04,Udupi,959
+2025-11-03,Udupi,917
+2025-11-02,Udupi,967
+2025-11-01,Udupi,975
+2025-10-31,Udupi,913
+2025-10-30,Udupi,1238
+2025-10-29,Udupi,1035
+2025-10-28,Udupi,1123
+2025-10-27,Udupi,1031
+2025-10-26,Udupi,979
+2025-10-25,Udupi,1131
+2025-10-24,Udupi,947
+2025-10-23,Udupi,1150
+2025-10-22,Udupi,1285
+2025-10-21,Udupi,982
+2025-10-20,Udupi,1234
+2025-11-18,Uttara Kannada,1110
+2025-11-17,Uttara Kannada,1387
+2025-11-16,Uttara Kannada,1182
+2025-11-15,Uttara Kannada,1389
+2025-11-14,Uttara Kannada,1269
+2025-11-13,Uttara Kannada,1388
+2025-11-12,Uttara Kannada,1157
+2025-11-11,Uttara Kannada,1263
+2025-11-10,Uttara Kannada,1302
+2025-11-09,Uttara Kannada,1257
+2025-11-08,Uttara Kannada,1110
+2025-11-07,Uttara Kannada,1121
+2025-11-06,Uttara Kannada,1444
+2025-11-05,Uttara Kannada,1189
+2025-11-04,Uttara Kannada,1489
+2025-11-03,Uttara Kannada,1434
+2025-11-02,Uttara Kannada,1166
+2025-11-01,Uttara Kannada,1397
+2025-10-31,Uttara Kannada,1354
+2025-10-30,Uttara Kannada,1225
+2025-10-29,Uttara Kannada,1320
+2025-10-28,Uttara Kannada,1212
+2025-10-27,Uttara Kannada,1162
+2025-10-26,Uttara Kannada,1281
+2025-10-25,Uttara Kannada,1418
+2025-10-24,Uttara Kannada,1172
+2025-10-23,Uttara Kannada,1359
+2025-10-22,Uttara Kannada,1455
+2025-10-21,Uttara Kannada,1490
+2025-10-20,Uttara Kannada,1305
+2025-11-18,Vijayapura,985
+2025-11-17,Vijayapura,644
+2025-11-16,Vijayapura,907
+2025-11-15,Vijayapura,801
+2025-11-14,Vijayapura,877
+2025-11-13,Vijayapura,818
+2025-11-12,Vijayapura,778
+2025-11-11,Vijayapura,950
+2025-11-10,Vijayapura,837
+2025-11-09,Vijayapura,757
+2025-11-08,Vijayapura,812
+2025-11-07,Vijayapura,979
+2025-11-06,Vijayapura,899
+2025-11-05,Vijayapura,686
+2025-11-04,Vijayapura,808
+2025-11-03,Vijayapura,847
+2025-11-02,Vijayapura,801
+2025-11-01,Vijayapura,709
+2025-10-31,Vijayapura,769
+2025-10-30,Vijayapura,772
+2025-10-29,Vijayapura,896
+2025-10-28,Vijayapura,960
+2025-10-27,Vijayapura,888
+2025-10-26,Vijayapura,797
+2025-10-25,Vijayapura,929
+2025-10-24,Vijayapura,774
+2025-10-23,Vijayapura,705
+2025-10-22,Vijayapura,843
+2025-10-21,Vijayapura,763
+2025-10-20,Vijayapura,916
+2025-11-18,Yadgir,1077
+2025-11-17,Yadgir,1115
+2025-11-16,Yadgir,871
+2025-11-15,Yadgir,979
+2025-11-14,Yadgir,1166
+2025-11-13,Yadgir,1131
+2025-11-12,Yadgir,929
+2025-11-11,Yadgir,814
+2025-11-10,Yadgir,912
+2025-11-09,Yadgir,1078
+2025-11-08,Yadgir,1037
+2025-11-07,Yadgir,1076
+2025-11-06,Yadgir,1016
+2025-11-05,Yadgir,1151
+2025-11-04,Yadgir,785
+2025-11-03,Yadgir,1046
+2025-11-02,Yadgir,933
+2025-11-01,Yadgir,1024
+2025-10-31,Yadgir,1154
+2025-10-30,Yadgir,1058
+2025-10-29,Yadgir,798
+2025-10-28,Yadgir,1100
+2025-10-27,Yadgir,1113
+2025-10-26,Yadgir,966
+2025-10-25,Yadgir,1140
+2025-10-24,Yadgir,792
+2025-10-23,Yadgir,991
+2025-10-22,Yadgir,858
+2025-10-21,Yadgir,1073
+2025-10-20,Yadgir,818
+2025-11-18,Vijayanagara,1155
+2025-11-17,Vijayanagara,1153
+2025-11-16,Vijayanagara,1141
+2025-11-15,Vijayanagara,1130
+2025-11-14,Vijayanagara,903
+2025-11-13,Vijayanagara,913
+2025-11-12,Vijayanagara,1255
+2025-11-11,Vijayanagara,1064
+2025-11-10,Vijayanagara,985
+2025-11-09,Vijayanagara,1169
+2025-11-08,Vijayanagara,1159
+2025-11-07,Vijayanagara,1258
+2025-11-06,Vijayanagara,1200
+2025-11-05,Vijayanagara,932
+2025-11-04,Vijayanagara,1091
+2025-11-03,Vijayanagara,979
+2025-11-02,Vijayanagara,891
+2025-11-01,Vijayanagara,1278
+2025-10-31,Vijayanagara,1101
+2025-10-30,Vijayanagara,1273
+2025-10-29,Vijayanagara,931
+2025-10-28,Vijayanagara,899
+2025-10-27,Vijayanagara,1210
+2025-10-26,Vijayanagara,927
+2025-10-25,Vijayanagara,910
+2025-10-24,Vijayanagara,1237
+2025-10-23,Vijayanagara,1047
+2025-10-22,Vijayanagara,1186
+2025-10-21,Vijayanagara,1181
+2025-10-20,Vijayanagara,929
+2025-11-18,Chikkodi,1325
+2025-11-17,Chikkodi,1296
+2025-11-16,Chikkodi,1163
+2025-11-15,Chikkodi,1055
+2025-11-14,Chikkodi,1107
+2025-11-13,Chikkodi,1200
+2025-11-12,Chikkodi,1216
+2025-11-11,Chikkodi,1075
+2025-11-10,Chikkodi,1007
+2025-11-09,Chikkodi,1057
+2025-11-08,Chikkodi,1204
+2025-11-07,Chikkodi,1296
+2025-11-06,Chikkodi,1294
+2025-11-05,Chikkodi,1200
+2025-11-04,Chikkodi,1061
+2025-11-03,Chikkodi,1209
+2025-11-02,Chikkodi,1150
+2025-11-01,Chikkodi,1045
+2025-10-31,Chikkodi,1213
+2025-10-30,Chikkodi,1262
+2025-10-29,Chikkodi,1327
+2025-10-28,Chikkodi,1098
+2025-10-27,Chikkodi,1325
+2025-10-26,Chikkodi,1348
+2025-10-25,Chikkodi,1293
+2025-10-24,Chikkodi,1043
+2025-10-23,Chikkodi,1295
+2025-10-22,Chikkodi,1072
+2025-10-21,Chikkodi,1235
+2025-10-20,Chikkodi,1324

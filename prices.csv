@@ -1,0 +1,5761 @@
+date,crop,district,price
+2024-10-01,Tomato,Bagalkote,1523
+2024-10-02,Tomato,Bagalkote,1521
+2024-10-03,Tomato,Bagalkote,1505
+2024-10-04,Tomato,Bagalkote,1517
+2024-10-05,Tomato,Bagalkote,1494
+2024-10-06,Tomato,Bagalkote,1484
+2024-10-07,Tomato,Bagalkote,1492
+2024-10-08,Tomato,Bagalkote,1519
+2024-10-09,Tomato,Bagalkote,1507
+2024-10-10,Tomato,Bagalkote,1499
+2024-10-11,Tomato,Bagalkote,1479
+2024-10-12,Tomato,Bagalkote,1459
+2024-10-13,Tomato,Bagalkote,1452
+2024-10-14,Tomato,Bagalkote,1474
+2024-10-15,Tomato,Bagalkote,1479
+2024-10-16,Tomato,Bagalkote,1488
+2024-10-17,Tomato,Bagalkote,1481
+2024-10-18,Tomato,Bagalkote,1453
+2024-10-19,Tomato,Bagalkote,1444
+2024-10-20,Tomato,Bagalkote,1466
+2024-10-21,Tomato,Bagalkote,1437
+2024-10-22,Tomato,Bagalkote,1430
+2024-10-23,Tomato,Bagalkote,1443
+2024-10-24,Tomato,Bagalkote,1442
+2024-10-25,Tomato,Bagalkote,1449
+2024-10-26,Tomato,Bagalkote,1420
+2024-10-27,Tomato,Bagalkote,1449
+2024-10-28,Tomato,Bagalkote,1439
+2024-10-29,Tomato,Bagalkote,1441
+2024-10-30,Tomato,Bagalkote,1422
+2024-10-31,Tomato,Bagalkote,1449
+2024-11-01,Tomato,Bagalkote,1440
+2024-11-02,Tomato,Bagalkote,1453
+2024-11-03,Tomato,Bagalkote,1447
+2024-11-04,Tomato,Bagalkote,1465
+2024-11-05,Tomato,Bagalkote,1461
+2024-11-06,Tomato,Bagalkote,1489
+2024-11-07,Tomato,Bagalkote,1500
+2024-11-08,Tomato,Bagalkote,1497
+2024-11-09,Tomato,Bagalkote,1526
+2024-11-10,Tomato,Bagalkote,1511
+2024-11-11,Tomato,Bagalkote,1495
+2024-11-12,Tomato,Bagalkote,1511
+2024-11-13,Tomato,Bagalkote,1531
+2024-11-14,Tomato,Bagalkote,1544
+2024-11-15,Tomato,Bagalkote,1568
+2024-11-16,Tomato,Bagalkote,1589
+2024-11-17,Tomato,Bagalkote,1615
+2024-11-18,Tomato,Bagalkote,1587
+2024-11-19,Tomato,Bagalkote,1593
+2024-11-20,Tomato,Bagalkote,1613
+2024-11-21,Tomato,Bagalkote,1589
+2024-11-22,Tomato,Bagalkote,1579
+2024-11-23,Tomato,Bagalkote,1557
+2024-11-24,Tomato,Bagalkote,1565
+2024-11-25,Tomato,Bagalkote,1552
+2024-11-26,Tomato,Bagalkote,1525
+2024-11-27,Tomato,Bagalkote,1519
+2024-11-28,Tomato,Bagalkote,1548
+2024-11-29,Tomato,Bagalkote,1531
+2024-10-01,Tomato,Ballari,1403
+2024-10-02,Tomato,Ballari,1425
+2024-10-03,Tomato,Ballari,1396
+2024-10-04,Tomato,Ballari,1385
+2024-10-05,Tomato,Ballari,1382
+2024-10-06,Tomato,Ballari,1398
+2024-10-07,Tomato,Ballari,1427
+2024-10-08,Tomato,Ballari,1403
+2024-10-09,Tomato,Ballari,1416
+2024-10-10,Tomato,Ballari,1393
+2024-10-11,Tomato,Ballari,1409
+2024-10-12,Tomato,Ballari,1413
+2024-10-13,Tomato,Ballari,1396
+2024-10-14,Tomato,Ballari,1382
+2024-10-15,Tomato,Ballari,1387
+2024-10-16,Tomato,Ballari,1406
+2024-10-17,Tomato,Ballari,1415
+2024-10-18,Tomato,Ballari,1388
+2024-10-19,Tomato,Ballari,1359
+2024-10-20,Tomato,Ballari,1334
+2024-10-21,Tomato,Ballari,1357
+2024-10-22,Tomato,Ballari,1368
+2024-10-23,Tomato,Ballari,1341
+2024-10-24,Tomato,Ballari,1364
+2024-10-25,Tomato,Ballari,1362
+2024-10-26,Tomato,Ballari,1349
+2024-10-27,Tomato,Ballari,1344
+2024-10-28,Tomato,Ballari,1357
+2024-10-29,Tomato,Ballari,1360
+2024-10-30,Tomato,Ballari,1339
+2024-10-31,Tomato,Ballari,1344
+2024-11-01,Tomato,Ballari,1327
+2024-11-02,Tomato,Ballari,1327
+2024-11-03,Tomato,Ballari,1344
+2024-11-04,Tomato,Ballari,1328
+2024-11-05,Tomato,Ballari,1305
+2024-11-06,Tomato,Ballari,1288
+2024-11-07,Tomato,Ballari,1280
+2024-11-08,Tomato,Ballari,1309
+2024-11-09,Tomato,Ballari,1335
+2024-11-10,Tomato,Ballari,1344
+2024-11-11,Tomato,Ballari,1334
+2024-11-12,Tomato,Ballari,1319
+2024-11-13,Tomato,Ballari,1333
+2024-11-14,Tomato,Ballari,1320
+2024-11-15,Tomato,Ballari,1336
+2024-11-16,Tomato,Ballari,1358
+2024-11-17,Tomato,Ballari,1351
+2024-11-18,Tomato,Ballari,1346
+2024-11-19,Tomato,Ballari,1340
+2024-11-20,Tomato,Ballari,1369
+2024-11-21,Tomato,Ballari,1398
+2024-11-22,Tomato,Ballari,1427
+2024-11-23,Tomato,Ballari,1441
+2024-11-24,Tomato,Ballari,1451
+2024-11-25,Tomato,Ballari,1449
+2024-11-26,Tomato,Ballari,1433
+2024-11-27,Tomato,Ballari,1447
+2024-11-28,Tomato,Ballari,1417
+2024-11-29,Tomato,Ballari,1411
+2024-10-01,Tomato,Belagavi,1448
+2024-10-02,Tomato,Belagavi,1441
+2024-10-03,Tomato,Belagavi,1411
+2024-10-04,Tomato,Belagavi,1424
+2024-10-05,Tomato,Belagavi,1401
+2024-10-06,Tomato,Belagavi,1394
+2024-10-07,Tomato,Belagavi,1374
+2024-10-08,Tomato,Belagavi,1394
+2024-10-09,Tomato,Belagavi,1380
+2024-10-10,Tomato,Belagavi,1357
+2024-10-11,Tomato,Belagavi,1361
+2024-10-12,Tomato,Belagavi,1365
+2024-10-13,Tomato,Belagavi,1367
+2024-10-14,Tomato,Belagavi,1395
+2024-10-15,Tomato,Belagavi,1369
+2024-10-16,Tomato,Belagavi,1380
+2024-10-17,Tomato,Belagavi,1388
+2024-10-18,Tomato,Belagavi,1415
+2024-10-19,Tomato,Belagavi,1425
+2024-10-20,Tomato,Belagavi,1422
+2024-10-21,Tomato,Belagavi,1398
+2024-10-22,Tomato,Belagavi,1376
+2024-10-23,Tomato,Belagavi,1353
+2024-10-24,Tomato,Belagavi,1334
+2024-10-25,Tomato,Belagavi,1337
+2024-10-26,Tomato,Belagavi,1339
+2024-10-27,Tomato,Belagavi,1356
+2024-10-28,Tomato,Belagavi,1380
+2024-10-29,Tomato,Belagavi,1372
+2024-10-30,Tomato,Belagavi,1365
+2024-10-31,Tomato,Belagavi,1371
+2024-11-01,Tomato,Belagavi,1375
+2024-11-02,Tomato,Belagavi,1388
+2024-11-03,Tomato,Belagavi,1397
+2024-11-04,Tomato,Belagavi,1388
+2024-11-05,Tomato,Belagavi,1384
+2024-11-06,Tomato,Belagavi,1388
+2024-11-07,Tomato,Belagavi,1358
+2024-11-08,Tomato,Belagavi,1362
+2024-11-09,Tomato,Belagavi,1368
+2024-11-10,Tomato,Belagavi,1384
+2024-11-11,Tomato,Belagavi,1367
+2024-11-12,Tomato,Belagavi,1339
+2024-11-13,Tomato,Belagavi,1309
+2024-11-14,Tomato,Belagavi,1283
+2024-11-15,Tomato,Belagavi,1278
+2024-11-16,Tomato,Belagavi,1302
+2024-11-17,Tomato,Belagavi,1285
+2024-11-18,Tomato,Belagavi,1293
+2024-11-19,Tomato,Belagavi,1289
+2024-11-20,Tomato,Belagavi,1267
+2024-11-21,Tomato,Belagavi,1251
+2024-11-22,Tomato,Belagavi,1235
+2024-11-23,Tomato,Belagavi,1230
+2024-11-24,Tomato,Belagavi,1241
+2024-11-25,Tomato,Belagavi,1270
+2024-11-26,Tomato,Belagavi,1252
+2024-11-27,Tomato,Belagavi,1272
+2024-11-28,Tomato,Belagavi,1273
+2024-11-29,Tomato,Belagavi,1281
+2024-10-01,Tomato,Bengaluru Rural,1452
+2024-10-02,Tomato,Bengaluru Rural,1425
+2024-10-03,Tomato,Bengaluru Rural,1424
+2024-10-04,Tomato,Bengaluru Rural,1430
+2024-10-05,Tomato,Bengaluru Rural,1422
+2024-10-06,Tomato,Bengaluru Rural,1430
+2024-10-07,Tomato,Bengaluru Rural,1444
+2024-10-08,Tomato,Bengaluru Rural,1428
+2024-10-09,Tomato,Bengaluru Rural,1440
+2024-10-10,Tomato,Bengaluru Rural,1438
+2024-10-11,Tomato,Bengaluru Rural,1443
+2024-10-12,Tomato,Bengaluru Rural,1425
+2024-10-13,Tomato,Bengaluru Rural,1426
+2024-10-14,Tomato,Bengaluru Rural,1402
+2024-10-15,Tomato,Bengaluru Rural,1430
+2024-10-16,Tomato,Bengaluru Rural,1450
+2024-10-17,Tomato,Bengaluru Rural,1441
+2024-10-18,Tomato,Bengaluru Rural,1438
+2024-10-19,Tomato,Bengaluru Rural,1409
+2024-10-20,Tomato,Bengaluru Rural,1420
+2024-10-21,Tomato,Bengaluru Rural,1434
+2024-10-22,Tomato,Bengaluru Rural,1460
+2024-10-23,Tomato,Bengaluru Rural,1482
+2024-10-24,Tomato,Bengaluru Rural,1457
+2024-10-25,Tomato,Bengaluru Rural,1454
+2024-10-26,Tomato,Bengaluru Rural,1451
+2024-10-27,Tomato,Bengaluru Rural,1464
+2024-10-28,Tomato,Bengaluru Rural,1477
+2024-10-29,Tomato,Bengaluru Rural,1466
+2024-10-30,Tomato,Bengaluru Rural,1465
+2024-10-31,Tomato,Bengaluru Rural,1445
+2024-11-01,Tomato,Bengaluru Rural,1472
+2024-11-02,Tomato,Bengaluru Rural,1496
+2024-11-03,Tomato,Bengaluru Rural,1493
+2024-11-04,Tomato,Bengaluru Rural,1487
+2024-11-05,Tomato,Bengaluru Rural,1495
+2024-11-06,Tomato,Bengaluru Rural,1497
+2024-11-07,Tomato,Bengaluru Rural,1467
+2024-11-08,Tomato,Bengaluru Rural,1493
+2024-11-09,Tomato,Bengaluru Rural,1489
+2024-11-10,Tomato,Bengaluru Rural,1515
+2024-11-11,Tomato,Bengaluru Rural,1536
+2024-11-12,Tomato,Bengaluru Rural,1518
+2024-11-13,Tomato,Bengaluru Rural,1528
+2024-11-14,Tomato,Bengaluru Rural,1500
+2024-11-15,Tomato,Bengaluru Rural,1508
+2024-11-16,Tomato,Bengaluru Rural,1483
+2024-11-17,Tomato,Bengaluru Rural,1460
+2024-11-18,Tomato,Bengaluru Rural,1456
+2024-11-19,Tomato,Bengaluru Rural,1434
+2024-11-20,Tomato,Bengaluru Rural,1440
+2024-11-21,Tomato,Bengaluru Rural,1442
+2024-11-22,Tomato,Bengaluru Rural,1462
+2024-11-23,Tomato,Bengaluru Rural,1473
+2024-11-24,Tomato,Bengaluru Rural,1486
+2024-11-25,Tomato,Bengaluru Rural,1479
+2024-11-26,Tomato,Bengaluru Rural,1463
+2024-11-27,Tomato,Bengaluru Rural,1491
+2024-11-28,Tomato,Bengaluru Rural,1514
+2024-11-29,Tomato,Bengaluru Rural,1515
+2024-10-01,Tomato,Bengaluru Urban,1488
+2024-10-02,Tomato,Bengaluru Urban,1498
+2024-10-03,Tomato,Bengaluru Urban,1519
+2024-10-04,Tomato,Bengaluru Urban,1537
+2024-10-05,Tomato,Bengaluru Urban,1555
+2024-10-06,Tomato,Bengaluru Urban,1582
+2024-10-07,Tomato,Bengaluru Urban,1603
+2024-10-08,Tomato,Bengaluru Urban,1584
+2024-10-09,Tomato,Bengaluru Urban,1592
+2024-10-10,Tomato,Bengaluru Urban,1563
+2024-10-11,Tomato,Bengaluru Urban,1535
+2024-10-12,Tomato,Bengaluru Urban,1553
+2024-10-13,Tomato,Bengaluru Urban,1559
+2024-10-14,Tomato,Bengaluru Urban,1577
+2024-10-15,Tomato,Bengaluru Urban,1602
+2024-10-16,Tomato,Bengaluru Urban,1588
+2024-10-17,Tomato,Bengaluru Urban,1616
+2024-10-18,Tomato,Bengaluru Urban,1634
+2024-10-19,Tomato,Bengaluru Urban,1605
+2024-10-20,Tomato,Bengaluru Urban,1576
+2024-10-21,Tomato,Bengaluru Urban,1573
+2024-10-22,Tomato,Bengaluru Urban,1596
+2024-10-23,Tomato,Bengaluru Urban,1588
+2024-10-24,Tomato,Bengaluru Urban,1594
+2024-10-25,Tomato,Bengaluru Urban,1595
+2024-10-26,Tomato,Bengaluru Urban,1597
+2024-10-27,Tomato,Bengaluru Urban,1567
+2024-10-28,Tomato,Bengaluru Urban,1555
+2024-10-29,Tomato,Bengaluru Urban,1526
+2024-10-30,Tomato,Bengaluru Urban,1548
+2024-10-31,Tomato,Bengaluru Urban,1561
+2024-11-01,Tomato,Bengaluru Urban,1556
+2024-11-02,Tomato,Bengaluru Urban,1557
+2024-11-03,Tomato,Bengaluru Urban,1532
+2024-11-04,Tomato,Bengaluru Urban,1533
+2024-11-05,Tomato,Bengaluru Urban,1557
+2024-11-06,Tomato,Bengaluru Urban,1530
+2024-11-07,Tomato,Bengaluru Urban,1554
+2024-11-08,Tomato,Bengaluru Urban,1534
+2024-11-09,Tomato,Bengaluru Urban,1559
+2024-11-10,Tomato,Bengaluru Urban,1587
+2024-11-11,Tomato,Bengaluru Urban,1573
+2024-11-12,Tomato,Bengaluru Urban,1580
+2024-11-13,Tomato,Bengaluru Urban,1573
+2024-11-14,Tomato,Bengaluru Urban,1547
+2024-11-15,Tomato,Bengaluru Urban,1568
+2024-11-16,Tomato,Bengaluru Urban,1571
+2024-11-17,Tomato,Bengaluru Urban,1546
+2024-11-18,Tomato,Bengaluru Urban,1537
+2024-11-19,Tomato,Bengaluru Urban,1517
+2024-11-20,Tomato,Bengaluru Urban,1534
+2024-11-21,Tomato,Bengaluru Urban,1519
+2024-11-22,Tomato,Bengaluru Urban,1521
+2024-11-23,Tomato,Bengaluru Urban,1499
+2024-11-24,Tomato,Bengaluru Urban,1528
+2024-11-25,Tomato,Bengaluru Urban,1556
+2024-11-26,Tomato,Bengaluru Urban,1531
+2024-11-27,Tomato,Bengaluru Urban,1516
+2024-11-28,Tomato,Bengaluru Urban,1514
+2024-11-29,Tomato,Bengaluru Urban,1486
+2024-10-01,Tomato,Bidar,1576
+2024-10-02,Tomato,Bidar,1604
+2024-10-03,Tomato,Bidar,1609
+2024-10-04,Tomato,Bidar,1597
+2024-10-05,Tomato,Bidar,1592
+2024-10-06,Tomato,Bidar,1564
+2024-10-07,Tomato,Bidar,1552
+2024-10-08,Tomato,Bidar,1541
+2024-10-09,Tomato,Bidar,1542
+2024-10-10,Tomato,Bidar,1518
+2024-10-11,Tomato,Bidar,1539
+2024-10-12,Tomato,Bidar,1549
+2024-10-13,Tomato,Bidar,1551
+2024-10-14,Tomato,Bidar,1560
+2024-10-15,Tomato,Bidar,1568
+2024-10-16,Tomato,Bidar,1555
+2024-10-17,Tomato,Bidar,1564
+2024-10-18,Tomato,Bidar,1534
+2024-10-19,Tomato,Bidar,1514
+2024-10-20,Tomato,Bidar,1511
+2024-10-21,Tomato,Bidar,1537
+2024-10-22,Tomato,Bidar,1531
+2024-10-23,Tomato,Bidar,1550
+2024-10-24,Tomato,Bidar,1542
+2024-10-25,Tomato,Bidar,1542
+2024-10-26,Tomato,Bidar,1541
+2024-10-27,Tomato,Bidar,1552
+2024-10-28,Tomato,Bidar,1556
+2024-10-29,Tomato,Bidar,1532
+2024-10-30,Tomato,Bidar,1561
+2024-10-31,Tomato,Bidar,1546
+2024-11-01,Tomato,Bidar,1541
+2024-11-02,Tomato,Bidar,1558
+2024-11-03,Tomato,Bidar,1584
+2024-11-04,Tomato,Bidar,1605
+2024-11-05,Tomato,Bidar,1634
+2024-11-06,Tomato,Bidar,1652
+2024-11-07,Tomato,Bidar,1623
+2024-11-08,Tomato,Bidar,1593
+2024-11-09,Tomato,Bidar,1610
+2024-11-10,Tomato,Bidar,1591
+2024-11-11,Tomato,Bidar,1565
+2024-11-12,Tomato,Bidar,1571
+2024-11-13,Tomato,Bidar,1572
+2024-11-14,Tomato,Bidar,1600
+2024-11-15,Tomato,Bidar,1624
+2024-11-16,Tomato,Bidar,1602
+2024-11-17,Tomato,Bidar,1612
+2024-11-18,Tomato,Bidar,1616
+2024-11-19,Tomato,Bidar,1604
+2024-11-20,Tomato,Bidar,1621
+2024-11-21,Tomato,Bidar,1606
+2024-11-22,Tomato,Bidar,1578
+2024-11-23,Tomato,Bidar,1567
+2024-11-24,Tomato,Bidar,1560
+2024-11-25,Tomato,Bidar,1583
+2024-11-26,Tomato,Bidar,1608
+2024-11-27,Tomato,Bidar,1610
+2024-11-28,Tomato,Bidar,1603
+2024-11-29,Tomato,Bidar,1624
+2024-10-01,Tomato,Chamarajanagar,1492
+2024-10-02,Tomato,Chamarajanagar,1469
+2024-10-03,Tomato,Chamarajanagar,1474
+2024-10-04,Tomato,Chamarajanagar,1481
+2024-10-05,Tomato,Chamarajanagar,1490
+2024-10-06,Tomato,Chamarajanagar,1479
+2024-10-07,Tomato,Chamarajanagar,1483
+2024-10-08,Tomato,Chamarajanagar,1500
+2024-10-09,Tomato,Chamarajanagar,1494
+2024-10-10,Tomato,Chamarajanagar,1498
+2024-10-11,Tomato,Chamarajanagar,1492
+2024-10-12,Tomato,Chamarajanagar,1490
+2024-10-13,Tomato,Chamarajanagar,1477
+2024-10-14,Tomato,Chamarajanagar,1492
+2024-10-15,Tomato,Chamarajanagar,1479
+2024-10-16,Tomato,Chamarajanagar,1450
+2024-10-17,Tomato,Chamarajanagar,1473
+2024-10-18,Tomato,Chamarajanagar,1477
+2024-10-19,Tomato,Chamarajanagar,1462
+2024-10-20,Tomato,Chamarajanagar,1472
+2024-10-21,Tomato,Chamarajanagar,1477
+2024-10-22,Tomato,Chamarajanagar,1479
+2024-10-23,Tomato,Chamarajanagar,1452
+2024-10-24,Tomato,Chamarajanagar,1454
+2024-10-25,Tomato,Chamarajanagar,1437
+2024-10-26,Tomato,Chamarajanagar,1427
+2024-10-27,Tomato,Chamarajanagar,1444
+2024-10-28,Tomato,Chamarajanagar,1433
+2024-10-29,Tomato,Chamarajanagar,1458
+2024-10-30,Tomato,Chamarajanagar,1435
+2024-10-31,Tomato,Chamarajanagar,1411
+2024-11-01,Tomato,Chamarajanagar,1383
+2024-11-02,Tomato,Chamarajanagar,1369
+2024-11-03,Tomato,Chamarajanagar,1371
+2024-11-04,Tomato,Chamarajanagar,1388
+2024-11-05,Tomato,Chamarajanagar,1369
+2024-11-06,Tomato,Chamarajanagar,1397
+2024-11-07,Tomato,Chamarajanagar,1417
+2024-11-08,Tomato,Chamarajanagar,1408
+2024-11-09,Tomato,Chamarajanagar,1432
+2024-11-10,Tomato,Chamarajanagar,1423
+2024-11-11,Tomato,Chamarajanagar,1438
+2024-11-12,Tomato,Chamarajanagar,1437
+2024-11-13,Tomato,Chamarajanagar,1444
+2024-11-14,Tomato,Chamarajanagar,1451
+2024-11-15,Tomato,Chamarajanagar,1465
+2024-11-16,Tomato,Chamarajanagar,1485
+2024-11-17,Tomato,Chamarajanagar,1508
+2024-11-18,Tomato,Chamarajanagar,1485
+2024-11-19,Tomato,Chamarajanagar,1481
+2024-11-20,Tomato,Chamarajanagar,1477
+2024-11-21,Tomato,Chamarajanagar,1480
+2024-11-22,Tomato,Chamarajanagar,1470
+2024-11-23,Tomato,Chamarajanagar,1469
+2024-11-24,Tomato,Chamarajanagar,1471
+2024-11-25,Tomato,Chamarajanagar,1468
+2024-11-26,Tomato,Chamarajanagar,1484
+2024-11-27,Tomato,Chamarajanagar,1486
+2024-11-28,Tomato,Chamarajanagar,1460
+2024-11-29,Tomato,Chamarajanagar,1489
+2024-10-01,Tomato,Chikkaballapur,1477
+2024-10-02,Tomato,Chikkaballapur,1465
+2024-10-03,Tomato,Chikkaballapur,1438
+2024-10-04,Tomato,Chikkaballapur,1442
+2024-10-05,Tomato,Chikkaballapur,1460
+2024-10-06,Tomato,Chikkaballapur,1446
+2024-10-07,Tomato,Chikkaballapur,1459
+2024-10-08,Tomato,Chikkaballapur,1456
+2024-10-09,Tomato,Chikkaballapur,1455
+2024-10-10,Tomato,Chikkaballapur,1453
+2024-10-11,Tomato,Chikkaballapur,1468
+2024-10-12,Tomato,Chikkaballapur,1490
+2024-10-13,Tomato,Chikkaballapur,1465
+2024-10-14,Tomato,Chikkaballapur,1469
+2024-10-15,Tomato,Chikkaballapur,1498
+2024-10-16,Tomato,Chikkaballapur,1508
+2024-10-17,Tomato,Chikkaballapur,1514
+2024-10-18,Tomato,Chikkaballapur,1507
+2024-10-19,Tomato,Chikkaballapur,1505
+2024-10-20,Tomato,Chikkaballapur,1523
+2024-10-21,Tomato,Chikkaballapur,1538
+2024-10-22,Tomato,Chikkaballapur,1560
+2024-10-23,Tomato,Chikkaballapur,1560
+2024-10-24,Tomato,Chikkaballapur,1564
+2024-10-25,Tomato,Chikkaballapur,1593
+2024-10-26,Tomato,Chikkaballapur,1595
+2024-10-27,Tomato,Chikkaballapur,1616
+2024-10-28,Tomato,Chikkaballapur,1606
+2024-10-29,Tomato,Chikkaballapur,1607
+2024-10-30,Tomato,Chikkaballapur,1599
+2024-10-31,Tomato,Chikkaballapur,1601
+2024-11-01,Tomato,Chikkaballapur,1573
+2024-11-02,Tomato,Chikkaballapur,1560
+2024-11-03,Tomato,Chikkaballapur,1554
+2024-11-04,Tomato,Chikkaballapur,1565
+2024-11-05,Tomato,Chikkaballapur,1565
+2024-11-06,Tomato,Chikkaballapur,1588
+2024-11-07,Tomato,Chikkaballapur,1615
+2024-11-08,Tomato,Chikkaballapur,1587
+2024-11-09,Tomato,Chikkaballapur,1596
+2024-11-10,Tomato,Chikkaballapur,1611
+2024-11-11,Tomato,Chikkaballapur,1604
+2024-11-12,Tomato,Chikkaballapur,1623
+2024-11-13,Tomato,Chikkaballapur,1624
+2024-11-14,Tomato,Chikkaballapur,1640
+2024-11-15,Tomato,Chikkaballapur,1631
+2024-11-16,Tomato,Chikkaballapur,1623
+2024-11-17,Tomato,Chikkaballapur,1594
+2024-11-18,Tomato,Chikkaballapur,1590
+2024-11-19,Tomato,Chikkaballapur,1601
+2024-11-20,Tomato,Chikkaballapur,1572
+2024-11-21,Tomato,Chikkaballapur,1567
+2024-11-22,Tomato,Chikkaballapur,1553
+2024-11-23,Tomato,Chikkaballapur,1562
+2024-11-24,Tomato,Chikkaballapur,1564
+2024-11-25,Tomato,Chikkaballapur,1542
+2024-11-26,Tomato,Chikkaballapur,1554
+2024-11-27,Tomato,Chikkaballapur,1577
+2024-11-28,Tomato,Chikkaballapur,1594
+2024-11-29,Tomato,Chikkaballapur,1602
+2024-10-01,Tomato,Chikkamagaluru,1593
+2024-10-02,Tomato,Chikkamagaluru,1588
+2024-10-03,Tomato,Chikkamagaluru,1592
+2024-10-04,Tomato,Chikkamagaluru,1611
+2024-10-05,Tomato,Chikkamagaluru,1605
+2024-10-06,Tomato,Chikkamagaluru,1598
+2024-10-07,Tomato,Chikkamagaluru,1580
+2024-10-08,Tomato,Chikkamagaluru,1609
+2024-10-09,Tomato,Chikkamagaluru,1636
+2024-10-10,Tomato,Chikkamagaluru,1612
+2024-10-11,Tomato,Chikkamagaluru,1638
+2024-10-12,Tomato,Chikkamagaluru,1643
+2024-10-13,Tomato,Chikkamagaluru,1657
+2024-10-14,Tomato,Chikkamagaluru,1646
+2024-10-15,Tomato,Chikkamagaluru,1616
+2024-10-16,Tomato,Chikkamagaluru,1593
+2024-10-17,Tomato,Chikkamagaluru,1608
+2024-10-18,Tomato,Chikkamagaluru,1593
+2024-10-19,Tomato,Chikkamagaluru,1576
+2024-10-20,Tomato,Chikkamagaluru,1557
+2024-10-21,Tomato,Chikkamagaluru,1577
+2024-10-22,Tomato,Chikkamagaluru,1569
+2024-10-23,Tomato,Chikkamagaluru,1553
+2024-10-24,Tomato,Chikkamagaluru,1550
+2024-10-25,Tomato,Chikkamagaluru,1553
+2024-10-26,Tomato,Chikkamagaluru,1524
+2024-10-27,Tomato,Chikkamagaluru,1525
+2024-10-28,Tomato,Chikkamagaluru,1517
+2024-10-29,Tomato,Chikkamagaluru,1508
+2024-10-30,Tomato,Chikkamagaluru,1528
+2024-10-31,Tomato,Chikkamagaluru,1522
+2024-11-01,Tomato,Chikkamagaluru,1549
+2024-11-02,Tomato,Chikkamagaluru,1540
+2024-11-03,Tomato,Chikkamagaluru,1567
+2024-11-04,Tomato,Chikkamagaluru,1594
+2024-11-05,Tomato,Chikkamagaluru,1585
+2024-11-06,Tomato,Chikkamagaluru,1603
+2024-11-07,Tomato,Chikkamagaluru,1624
+2024-11-08,Tomato,Chikkamagaluru,1635
+2024-11-09,Tomato,Chikkamagaluru,1610
+2024-11-10,Tomato,Chikkamagaluru,1594
+2024-11-11,Tomato,Chikkamagaluru,1617
+2024-11-12,Tomato,Chikkamagaluru,1629
+2024-11-13,Tomato,Chikkamagaluru,1658
+2024-11-14,Tomato,Chikkamagaluru,1664
+2024-11-15,Tomato,Chikkamagaluru,1666
+2024-11-16,Tomato,Chikkamagaluru,1643
+2024-11-17,Tomato,Chikkamagaluru,1665
+2024-11-18,Tomato,Chikkamagaluru,1694
+2024-11-19,Tomato,Chikkamagaluru,1707
+2024-11-20,Tomato,Chikkamagaluru,1720
+2024-11-21,Tomato,Chikkamagaluru,1694
+2024-11-22,Tomato,Chikkamagaluru,1702
+2024-11-23,Tomato,Chikkamagaluru,1675
+2024-11-24,Tomato,Chikkamagaluru,1650
+2024-11-25,Tomato,Chikkamagaluru,1664
+2024-11-26,Tomato,Chikkamagaluru,1665
+2024-11-27,Tomato,Chikkamagaluru,1686
+2024-11-28,Tomato,Chikkamagaluru,1685
+2024-11-29,Tomato,Chikkamagaluru,1701
+2024-10-01,Tomato,Chitradurga,1522
+2024-10-02,Tomato,Chitradurga,1531
+2024-10-03,Tomato,Chitradurga,1552
+2024-10-04,Tomato,Chitradurga,1537
+2024-10-05,Tomato,Chitradurga,1519
+2024-10-06,Tomato,Chitradurga,1538
+2024-10-07,Tomato,Chitradurga,1567
+2024-10-08,Tomato,Chitradurga,1578
+2024-10-09,Tomato,Chitradurga,1577
+2024-10-10,Tomato,Chitradurga,1565
+2024-10-11,Tomato,Chitradurga,1551
+2024-10-12,Tomato,Chitradurga,1576
+2024-10-13,Tomato,Chitradurga,1564
+2024-10-14,Tomato,Chitradurga,1561
+2024-10-15,Tomato,Chitradurga,1588
+2024-10-16,Tomato,Chitradurga,1612
+2024-10-17,Tomato,Chitradurga,1607
+2024-10-18,Tomato,Chitradurga,1613
+2024-10-19,Tomato,Chitradurga,1608
+2024-10-20,Tomato,Chitradurga,1630
+2024-10-21,Tomato,Chitradurga,1622
+2024-10-22,Tomato,Chitradurga,1600
+2024-10-23,Tomato,Chitradurga,1581
+2024-10-24,Tomato,Chitradurga,1603
+2024-10-25,Tomato,Chitradurga,1573
+2024-10-26,Tomato,Chitradurga,1600
+2024-10-27,Tomato,Chitradurga,1627
+2024-10-28,Tomato,Chitradurga,1597
+2024-10-29,Tomato,Chitradurga,1613
+2024-10-30,Tomato,Chitradurga,1616
+2024-10-31,Tomato,Chitradurga,1617
+2024-11-01,Tomato,Chitradurga,1640
+2024-11-02,Tomato,Chitradurga,1657
+2024-11-03,Tomato,Chitradurga,1651
+2024-11-04,Tomato,Chitradurga,1660
+2024-11-05,Tomato,Chitradurga,1674
+2024-11-06,Tomato,Chitradurga,1696
+2024-11-07,Tomato,Chitradurga,1666
+2024-11-08,Tomato,Chitradurga,1651
+2024-11-09,Tomato,Chitradurga,1659
+2024-11-10,Tomato,Chitradurga,1633
+2024-11-11,Tomato,Chitradurga,1624
+2024-11-12,Tomato,Chitradurga,1622
+2024-11-13,Tomato,Chitradurga,1646
+2024-11-14,Tomato,Chitradurga,1618
+2024-11-15,Tomato,Chitradurga,1599
+2024-11-16,Tomato,Chitradurga,1594
+2024-11-17,Tomato,Chitradurga,1579
+2024-11-18,Tomato,Chitradurga,1599
+2024-11-19,Tomato,Chitradurga,1605
+2024-11-20,Tomato,Chitradurga,1596
+2024-11-21,Tomato,Chitradurga,1622
+2024-11-22,Tomato,Chitradurga,1620
+2024-11-23,Tomato,Chitradurga,1603
+2024-11-24,Tomato,Chitradurga,1600
+2024-11-25,Tomato,Chitradurga,1574
+2024-11-26,Tomato,Chitradurga,1590
+2024-11-27,Tomato,Chitradurga,1608
+2024-11-28,Tomato,Chitradurga,1607
+2024-11-29,Tomato,Chitradurga,1622
+2024-10-01,Tomato,Dakshina Kannada,1610
+2024-10-02,Tomato,Dakshina Kannada,1584
+2024-10-03,Tomato,Dakshina Kannada,1565
+2024-10-04,Tomato,Dakshina Kannada,1550
+2024-10-05,Tomato,Dakshina Kannada,1545
+2024-10-06,Tomato,Dakshina Kannada,1540
+2024-10-07,Tomato,Dakshina Kannada,1557
+2024-10-08,Tomato,Dakshina Kannada,1547
+2024-10-09,Tomato,Dakshina Kannada,1555
+2024-10-10,Tomato,Dakshina Kannada,1560
+2024-10-11,Tomato,Dakshina Kannada,1562
+2024-10-12,Tomato,Dakshina Kannada,1561
+2024-10-13,Tomato,Dakshina Kannada,1567
+2024-10-14,Tomato,Dakshina Kannada,1559
+2024-10-15,Tomato,Dakshina Kannada,1586
+2024-10-16,Tomato,Dakshina Kannada,1565
+2024-10-17,Tomato,Dakshina Kannada,1588
+2024-10-18,Tomato,Dakshina Kannada,1562
+2024-10-19,Tomato,Dakshina Kannada,1567
+2024-10-20,Tomato,Dakshina Kannada,1570
+2024-10-21,Tomato,Dakshina Kannada,1591
+2024-10-22,Tomato,Dakshina Kannada,1591
+2024-10-23,Tomato,Dakshina Kannada,1570
+2024-10-24,Tomato,Dakshina Kannada,1597
+2024-10-25,Tomato,Dakshina Kannada,1585
+2024-10-26,Tomato,Dakshina Kannada,1612
+2024-10-27,Tomato,Dakshina Kannada,1613
+2024-10-28,Tomato,Dakshina Kannada,1583
+2024-10-29,Tomato,Dakshina Kannada,1608
+2024-10-30,Tomato,Dakshina Kannada,1582
+2024-10-31,Tomato,Dakshina Kannada,1596
+2024-11-01,Tomato,Dakshina Kannada,1569
+2024-11-02,Tomato,Dakshina Kannada,1554
+2024-11-03,Tomato,Dakshina Kannada,1547
+2024-11-04,Tomato,Dakshina Kannada,1532
+2024-11-05,Tomato,Dakshina Kannada,1556
+2024-11-06,Tomato,Dakshina Kannada,1527
+2024-11-07,Tomato,Dakshina Kannada,1545
+2024-11-08,Tomato,Dakshina Kannada,1542
+2024-11-09,Tomato,Dakshina Kannada,1543
+2024-11-10,Tomato,Dakshina Kannada,1539
+2024-11-11,Tomato,Dakshina Kannada,1528
+2024-11-12,Tomato,Dakshina Kannada,1521
+2024-11-13,Tomato,Dakshina Kannada,1502
+2024-11-14,Tomato,Dakshina Kannada,1521
+2024-11-15,Tomato,Dakshina Kannada,1525
+2024-11-16,Tomato,Dakshina Kannada,1554
+2024-11-17,Tomato,Dakshina Kannada,1556
+2024-11-18,Tomato,Dakshina Kannada,1558
+2024-11-19,Tomato,Dakshina Kannada,1578
+2024-11-20,Tomato,Dakshina Kannada,1590
+2024-11-21,Tomato,Dakshina Kannada,1596
+2024-11-22,Tomato,Dakshina Kannada,1577
+2024-11-23,Tomato,Dakshina Kannada,1549
+2024-11-24,Tomato,Dakshina Kannada,1519
+2024-11-25,Tomato,Dakshina Kannada,1521
+2024-11-26,Tomato,Dakshina Kannada,1530
+2024-11-27,Tomato,Dakshina Kannada,1509
+2024-11-28,Tomato,Dakshina Kannada,1521
+2024-11-29,Tomato,Dakshina Kannada,1534
+2024-10-01,Tomato,Davanagere,1410
+2024-10-02,Tomato,Davanagere,1391
+2024-10-03,Tomato,Davanagere,1391
+2024-10-04,Tomato,Davanagere,1406
+2024-10-05,Tomato,Davanagere,1377
+2024-10-06,Tomato,Davanagere,1397
+2024-10-07,Tomato,Davanagere,1416
+2024-10-08,Tomato,Davanagere,1420
+2024-10-09,Tomato,Davanagere,1412
+2024-10-10,Tomato,Davanagere,1398
+2024-10-11,Tomato,Davanagere,1393
+2024-10-12,Tomato,Davanagere,1370
+2024-10-13,Tomato,Davanagere,1368
+2024-10-14,Tomato,Davanagere,1363
+2024-10-15,Tomato,Davanagere,1342
+2024-10-16,Tomato,Davanagere,1337
+2024-10-17,Tomato,Davanagere,1340
+2024-10-18,Tomato,Davanagere,1360
+2024-10-19,Tomato,Davanagere,1370
+2024-10-20,Tomato,Davanagere,1346
+2024-10-21,Tomato,Davanagere,1319
+2024-10-22,Tomato,Davanagere,1346
+2024-10-23,Tomato,Davanagere,1368
+2024-10-24,Tomato,Davanagere,1387
+2024-10-25,Tomato,Davanagere,1401
+2024-10-26,Tomato,Davanagere,1381
+2024-10-27,Tomato,Davanagere,1379
+2024-10-28,Tomato,Davanagere,1404
+2024-10-29,Tomato,Davanagere,1409
+2024-10-30,Tomato,Davanagere,1403
+2024-10-31,Tomato,Davanagere,1393
+2024-11-01,Tomato,Davanagere,1419
+2024-11-02,Tomato,Davanagere,1424
+2024-11-03,Tomato,Davanagere,1403
+2024-11-04,Tomato,Davanagere,1409
+2024-11-05,Tomato,Davanagere,1387
+2024-11-06,Tomato,Davanagere,1380
+2024-11-07,Tomato,Davanagere,1384
+2024-11-08,Tomato,Davanagere,1402
+2024-11-09,Tomato,Davanagere,1406
+2024-11-10,Tomato,Davanagere,1423
+2024-11-11,Tomato,Davanagere,1428
+2024-11-12,Tomato,Davanagere,1415
+2024-11-13,Tomato,Davanagere,1433
+2024-11-14,Tomato,Davanagere,1441
+2024-11-15,Tomato,Davanagere,1442
+2024-11-16,Tomato,Davanagere,1435
+2024-11-17,Tomato,Davanagere,1427
+2024-11-18,Tomato,Davanagere,1428
+2024-11-19,Tomato,Davanagere,1434
+2024-11-20,Tomato,Davanagere,1415
+2024-11-21,Tomato,Davanagere,1433
+2024-11-22,Tomato,Davanagere,1457
+2024-11-23,Tomato,Davanagere,1439
+2024-11-24,Tomato,Davanagere,1431
+2024-11-25,Tomato,Davanagere,1425
+2024-11-26,Tomato,Davanagere,1429
+2024-11-27,Tomato,Davanagere,1439
+2024-11-28,Tomato,Davanagere,1438
+2024-11-29,Tomato,Davanagere,1424
+2024-10-01,Tomato,Dharwad,1501
+2024-10-02,Tomato,Dharwad,1518
+2024-10-03,Tomato,Dharwad,1512
+2024-10-04,Tomato,Dharwad,1503
+2024-10-05,Tomato,Dharwad,1485
+2024-10-06,Tomato,Dharwad,1513
+2024-10-07,Tomato,Dharwad,1501
+2024-10-08,Tomato,Dharwad,1519
+2024-10-09,Tomato,Dharwad,1524
+2024-10-10,Tomato,Dharwad,1505
+2024-10-11,Tomato,Dharwad,1515
+2024-10-12,Tomato,Dharwad,1503
+2024-10-13,Tomato,Dharwad,1484
+2024-10-14,Tomato,Dharwad,1462
+2024-10-15,Tomato,Dharwad,1438
+2024-10-16,Tomato,Dharwad,1435
+2024-10-17,Tomato,Dharwad,1418
+2024-10-18,Tomato,Dharwad,1418
+2024-10-19,Tomato,Dharwad,1439
+2024-10-20,Tomato,Dharwad,1427
+2024-10-21,Tomato,Dharwad,1454
+2024-10-22,Tomato,Dharwad,1470
+2024-10-23,Tomato,Dharwad,1455
+2024-10-24,Tomato,Dharwad,1477
+2024-10-25,Tomato,Dharwad,1451
+2024-10-26,Tomato,Dharwad,1455
+2024-10-27,Tomato,Dharwad,1436
+2024-10-28,Tomato,Dharwad,1430
+2024-10-29,Tomato,Dharwad,1451
+2024-10-30,Tomato,Dharwad,1479
+2024-10-31,Tomato,Dharwad,1469
+2024-11-01,Tomato,Dharwad,1474
+2024-11-02,Tomato,Dharwad,1496
+2024-11-03,Tomato,Dharwad,1488
+2024-11-04,Tomato,Dharwad,1473
+2024-11-05,Tomato,Dharwad,1499
+2024-11-06,Tomato,Dharwad,1507
+2024-11-07,Tomato,Dharwad,1521
+2024-11-08,Tomato,Dharwad,1543
+2024-11-09,Tomato,Dharwad,1554
+2024-11-10,Tomato,Dharwad,1581
+2024-11-11,Tomato,Dharwad,1589
+2024-11-12,Tomato,Dharwad,1572
+2024-11-13,Tomato,Dharwad,1572
+2024-11-14,Tomato,Dharwad,1599
+2024-11-15,Tomato,Dharwad,1573
+2024-11-16,Tomato,Dharwad,1577
+2024-11-17,Tomato,Dharwad,1569
+2024-11-18,Tomato,Dharwad,1567
+2024-11-19,Tomato,Dharwad,1579
+2024-11-20,Tomato,Dharwad,1559
+2024-11-21,Tomato,Dharwad,1546
+2024-11-22,Tomato,Dharwad,1562
+2024-11-23,Tomato,Dharwad,1543
+2024-11-24,Tomato,Dharwad,1521
+2024-11-25,Tomato,Dharwad,1500
+2024-11-26,Tomato,Dharwad,1527
+2024-11-27,Tomato,Dharwad,1540
+2024-11-28,Tomato,Dharwad,1526
+2024-11-29,Tomato,Dharwad,1533
+2024-10-01,Tomato,Gadag,1421
+2024-10-02,Tomato,Gadag,1403
+2024-10-03,Tomato,Gadag,1412
+2024-10-04,Tomato,Gadag,1423
+2024-10-05,Tomato,Gadag,1401
+2024-10-06,Tomato,Gadag,1420
+2024-10-07,Tomato,Gadag,1416
+2024-10-08,Tomato,Gadag,1443
+2024-10-09,Tomato,Gadag,1414
+2024-10-10,Tomato,Gadag,1388
+2024-10-11,Tomato,Gadag,1386
+2024-10-12,Tomato,Gadag,1392
+2024-10-13,Tomato,Gadag,1399
+2024-10-14,Tomato,Gadag,1387
+2024-10-15,Tomato,Gadag,1364
+2024-10-16,Tomato,Gadag,1381
+2024-10-17,Tomato,Gadag,1395
+2024-10-18,Tomato,Gadag,1365
+2024-10-19,Tomato,Gadag,1356
+2024-10-20,Tomato,Gadag,1377
+2024-10-21,Tomato,Gadag,1363
+2024-10-22,Tomato,Gadag,1339
+2024-10-23,Tomato,Gadag,1333
+2024-10-24,Tomato,Gadag,1347
+2024-10-25,Tomato,Gadag,1320
+2024-10-26,Tomato,Gadag,1325
+2024-10-27,Tomato,Gadag,1300
+2024-10-28,Tomato,Gadag,1329
+2024-10-29,Tomato,Gadag,1329
+2024-10-30,Tomato,Gadag,1317
+2024-10-31,Tomato,Gadag,1330
+2024-11-01,Tomato,Gadag,1353
+2024-11-02,Tomato,Gadag,1361
+2024-11-03,Tomato,Gadag,1357
+2024-11-04,Tomato,Gadag,1336
+2024-11-05,Tomato,Gadag,1331
+2024-11-06,Tomato,Gadag,1319
+2024-11-07,Tomato,Gadag,1327
+2024-11-08,Tomato,Gadag,1299
+2024-11-09,Tomato,Gadag,1313
+2024-11-10,Tomato,Gadag,1295
+2024-11-11,Tomato,Gadag,1314
+2024-11-12,Tomato,Gadag,1311
+2024-11-13,Tomato,Gadag,1338
+2024-11-14,Tomato,Gadag,1327
+2024-11-15,Tomato,Gadag,1324
+2024-11-16,Tomato,Gadag,1301
+2024-11-17,Tomato,Gadag,1311
+2024-11-18,Tomato,Gadag,1319
+2024-11-19,Tomato,Gadag,1289
+2024-11-20,Tomato,Gadag,1261
+2024-11-21,Tomato,Gadag,1243
+2024-11-22,Tomato,Gadag,1240
+2024-11-23,Tomato,Gadag,1266
+2024-11-24,Tomato,Gadag,1295
+2024-11-25,Tomato,Gadag,1313
+2024-11-26,Tomato,Gadag,1307
+2024-11-27,Tomato,Gadag,1332
+2024-11-28,Tomato,Gadag,1334
+2024-11-29,Tomato,Gadag,1341
+2024-10-01,Tomato,Hassan,1491
+2024-10-02,Tomato,Hassan,1518
+2024-10-03,Tomato,Hassan,1531
+2024-10-04,Tomato,Hassan,1545
+2024-10-05,Tomato,Hassan,1546
+2024-10-06,Tomato,Hassan,1560
+2024-10-07,Tomato,Hassan,1576
+2024-10-08,Tomato,Hassan,1566
+2024-10-09,Tomato,Hassan,1551
+2024-10-10,Tomato,Hassan,1574
+2024-10-11,Tomato,Hassan,1564
+2024-10-12,Tomato,Hassan,1544
+2024-10-13,Tomato,Hassan,1573
+2024-10-14,Tomato,Hassan,1579
+2024-10-15,Tomato,Hassan,1584
+2024-10-16,Tomato,Hassan,1588
+2024-10-17,Tomato,Hassan,1576
+2024-10-18,Tomato,Hassan,1565
+2024-10-19,Tomato,Hassan,1591
+2024-10-20,Tomato,Hassan,1578
+2024-10-21,Tomato,Hassan,1594
+2024-10-22,Tomato,Hassan,1604
+2024-10-23,Tomato,Hassan,1622
+2024-10-24,Tomato,Hassan,1605
+2024-10-25,Tomato,Hassan,1589
+2024-10-26,Tomato,Hassan,1589
+2024-10-27,Tomato,Hassan,1559
+2024-10-28,Tomato,Hassan,1581
+2024-10-29,Tomato,Hassan,1604
+2024-10-30,Tomato,Hassan,1627
+2024-10-31,Tomato,Hassan,1599
+2024-11-01,Tomato,Hassan,1584
+2024-11-02,Tomato,Hassan,1576
+2024-11-03,Tomato,Hassan,1602
+2024-11-04,Tomato,Hassan,1582
+2024-11-05,Tomato,Hassan,1563
+2024-11-06,Tomato,Hassan,1542
+2024-11-07,Tomato,Hassan,1543
+2024-11-08,Tomato,Hassan,1528
+2024-11-09,Tomato,Hassan,1505
+2024-11-10,Tomato,Hassan,1512
+2024-11-11,Tomato,Hassan,1493
+2024-11-12,Tomato,Hassan,1486
+2024-11-13,Tomato,Hassan,1483
+2024-11-14,Tomato,Hassan,1505
+2024-11-15,Tomato,Hassan,1482
+2024-11-16,Tomato,Hassan,1509
+2024-11-17,Tomato,Hassan,1506
+2024-11-18,Tomato,Hassan,1511
+2024-11-19,Tomato,Hassan,1506
+2024-11-20,Tomato,Hassan,1483
+2024-11-21,Tomato,Hassan,1510
+2024-11-22,Tomato,Hassan,1539
+2024-11-23,Tomato,Hassan,1558
+2024-11-24,Tomato,Hassan,1555
+2024-11-25,Tomato,Hassan,1552
+2024-11-26,Tomato,Hassan,1558
+2024-11-27,Tomato,Hassan,1568
+2024-11-28,Tomato,Hassan,1573
+2024-11-29,Tomato,Hassan,1569
+2024-10-01,Tomato,Haveri,1576
+2024-10-02,Tomato,Haveri,1554
+2024-10-03,Tomato,Haveri,1556
+2024-10-04,Tomato,Haveri,1578
+2024-10-05,Tomato,Haveri,1567
+2024-10-06,Tomato,Haveri,1549
+2024-10-07,Tomato,Haveri,1546
+2024-10-08,Tomato,Haveri,1563
+2024-10-09,Tomato,Haveri,1561
+2024-10-10,Tomato,Haveri,1543
+2024-10-11,Tomato,Haveri,1558
+2024-10-12,Tomato,Haveri,1562
+2024-10-13,Tomato,Haveri,1537
+2024-10-14,Tomato,Haveri,1524
+2024-10-15,Tomato,Haveri,1544
+2024-10-16,Tomato,Haveri,1518
+2024-10-17,Tomato,Haveri,1534
+2024-10-18,Tomato,Haveri,1528
+2024-10-19,Tomato,Haveri,1499
+2024-10-20,Tomato,Haveri,1478
+2024-10-21,Tomato,Haveri,1503
+2024-10-22,Tomato,Haveri,1502
+2024-10-23,Tomato,Haveri,1521
+2024-10-24,Tomato,Haveri,1549
+2024-10-25,Tomato,Haveri,1563
+2024-10-26,Tomato,Haveri,1537
+2024-10-27,Tomato,Haveri,1561
+2024-10-28,Tomato,Haveri,1586
+2024-10-29,Tomato,Haveri,1588
+2024-10-30,Tomato,Haveri,1611
+2024-10-31,Tomato,Haveri,1581
+2024-11-01,Tomato,Haveri,1568
+2024-11-02,Tomato,Haveri,1569
+2024-11-03,Tomato,Haveri,1585
+2024-11-04,Tomato,Haveri,1603
+2024-11-05,Tomato,Haveri,1583
+2024-11-06,Tomato,Haveri,1573
+2024-11-07,Tomato,Haveri,1568
+2024-11-08,Tomato,Haveri,1562
+2024-11-09,Tomato,Haveri,1553
+2024-11-10,Tomato,Haveri,1581
+2024-11-11,Tomato,Haveri,1577
+2024-11-12,Tomato,Haveri,1595
+2024-11-13,Tomato,Haveri,1577
+2024-11-14,Tomato,Haveri,1579
+2024-11-15,Tomato,Haveri,1582
+2024-11-16,Tomato,Haveri,1592
+2024-11-17,Tomato,Haveri,1596
+2024-11-18,Tomato,Haveri,1566
+2024-11-19,Tomato,Haveri,1556
+2024-11-20,Tomato,Haveri,1573
+2024-11-21,Tomato,Haveri,1597
+2024-11-22,Tomato,Haveri,1572
+2024-11-23,Tomato,Haveri,1569
+2024-11-24,Tomato,Haveri,1555
+2024-11-25,Tomato,Haveri,1529
+2024-11-26,Tomato,Haveri,1529
+2024-11-27,Tomato,Haveri,1503
+2024-11-28,Tomato,Haveri,1510
+2024-11-29,Tomato,Haveri,1482
+2024-10-01,Tomato,Kalaburagi,1572
+2024-10-02,Tomato,Kalaburagi,1578
+2024-10-03,Tomato,Kalaburagi,1600
+2024-10-04,Tomato,Kalaburagi,1606
+2024-10-05,Tomato,Kalaburagi,1585
+2024-10-06,Tomato,Kalaburagi,1564
+2024-10-07,Tomato,Kalaburagi,1552
+2024-10-08,Tomato,Kalaburagi,1538
+2024-10-09,Tomato,Kalaburagi,1528
+2024-10-10,Tomato,Kalaburagi,1511
+2024-10-11,Tomato,Kalaburagi,1489
+2024-10-12,Tomato,Kalaburagi,1504
+2024-10-13,Tomato,Kalaburagi,1474
+2024-10-14,Tomato,Kalaburagi,1494
+2024-10-15,Tomato,Kalaburagi,1508
+2024-10-16,Tomato,Kalaburagi,1490
+2024-10-17,Tomato,Kalaburagi,1463
+2024-10-18,Tomato,Kalaburagi,1433
+2024-10-19,Tomato,Kalaburagi,1451
+2024-10-20,Tomato,Kalaburagi,1460
+2024-10-21,Tomato,Kalaburagi,1461
+2024-10-22,Tomato,Kalaburagi,1464
+2024-10-23,Tomato,Kalaburagi,1461
+2024-10-24,Tomato,Kalaburagi,1461
+2024-10-25,Tomato,Kalaburagi,1438
+2024-10-26,Tomato,Kalaburagi,1446
+2024-10-27,Tomato,Kalaburagi,1441
+2024-10-28,Tomato,Kalaburagi,1468
+2024-10-29,Tomato,Kalaburagi,1471
+2024-10-30,Tomato,Kalaburagi,1494
+2024-10-31,Tomato,Kalaburagi,1517
+2024-11-01,Tomato,Kalaburagi,1489
+2024-11-02,Tomato,Kalaburagi,1517
+2024-11-03,Tomato,Kalaburagi,1536
+2024-11-04,Tomato,Kalaburagi,1517
+2024-11-05,Tomato,Kalaburagi,1487
+2024-11-06,Tomato,Kalaburagi,1510
+2024-11-07,Tomato,Kalaburagi,1523
+2024-11-08,Tomato,Kalaburagi,1497
+2024-11-09,Tomato,Kalaburagi,1496
+2024-11-10,Tomato,Kalaburagi,1495
+2024-11-11,Tomato,Kalaburagi,1523
+2024-11-12,Tomato,Kalaburagi,1549
+2024-11-13,Tomato,Kalaburagi,1535
+2024-11-14,Tomato,Kalaburagi,1552
+2024-11-15,Tomato,Kalaburagi,1568
+2024-11-16,Tomato,Kalaburagi,1560
+2024-11-17,Tomato,Kalaburagi,1544
+2024-11-18,Tomato,Kalaburagi,1550
+2024-11-19,Tomato,Kalaburagi,1540
+2024-11-20,Tomato,Kalaburagi,1523
+2024-11-21,Tomato,Kalaburagi,1494
+2024-11-22,Tomato,Kalaburagi,1474
+2024-11-23,Tomato,Kalaburagi,1494
+2024-11-24,Tomato,Kalaburagi,1502
+2024-11-25,Tomato,Kalaburagi,1509
+2024-11-26,Tomato,Kalaburagi,1538
+2024-11-27,Tomato,Kalaburagi,1541
+2024-11-28,Tomato,Kalaburagi,1548
+2024-11-29,Tomato,Kalaburagi,1567
+2024-10-01,Tomato,Kodagu,1484
+2024-10-02,Tomato,Kodagu,1483
+2024-10-03,Tomato,Kodagu,1467
+2024-10-04,Tomato,Kodagu,1463
+2024-10-05,Tomato,Kodagu,1483
+2024-10-06,Tomato,Kodagu,1486
+2024-10-07,Tomato,Kodagu,1507
+2024-10-08,Tomato,Kodagu,1533
+2024-10-09,Tomato,Kodagu,1540
+2024-10-10,Tomato,Kodagu,1542
+2024-10-11,Tomato,Kodagu,1535
+2024-10-12,Tomato,Kodagu,1519
+2024-10-13,Tomato,Kodagu,1548
+2024-10-14,Tomato,Kodagu,1547
+2024-10-15,Tomato,Kodagu,1571
+2024-10-16,Tomato,Kodagu,1582
+2024-10-17,Tomato,Kodagu,1602
+2024-10-18,Tomato,Kodagu,1588
+2024-10-19,Tomato,Kodagu,1562
+2024-10-20,Tomato,Kodagu,1560
+2024-10-21,Tomato,Kodagu,1533
+2024-10-22,Tomato,Kodagu,1512
+2024-10-23,Tomato,Kodagu,1537
+2024-10-24,Tomato,Kodagu,1523
+2024-10-25,Tomato,Kodagu,1502
+2024-10-26,Tomato,Kodagu,1488
+2024-10-27,Tomato,Kodagu,1517
+2024-10-28,Tomato,Kodagu,1506
+2024-10-29,Tomato,Kodagu,1499
+2024-10-30,Tomato,Kodagu,1473
+2024-10-31,Tomato,Kodagu,1476
+2024-11-01,Tomato,Kodagu,1451
+2024-11-02,Tomato,Kodagu,1473
+2024-11-03,Tomato,Kodagu,1444
+2024-11-04,Tomato,Kodagu,1426
+2024-11-05,Tomato,Kodagu,1438
+2024-11-06,Tomato,Kodagu,1450
+2024-11-07,Tomato,Kodagu,1467
+2024-11-08,Tomato,Kodagu,1447
+2024-11-09,Tomato,Kodagu,1467
+2024-11-10,Tomato,Kodagu,1483
+2024-11-11,Tomato,Kodagu,1509
+2024-11-12,Tomato,Kodagu,1501
+2024-11-13,Tomato,Kodagu,1525
+2024-11-14,Tomato,Kodagu,1510
+2024-11-15,Tomato,Kodagu,1510
+2024-11-16,Tomato,Kodagu,1490
+2024-11-17,Tomato,Kodagu,1513
+2024-11-18,Tomato,Kodagu,1498
+2024-11-19,Tomato,Kodagu,1475
+2024-11-20,Tomato,Kodagu,1448
+2024-11-21,Tomato,Kodagu,1457
+2024-11-22,Tomato,Kodagu,1430
+2024-11-23,Tomato,Kodagu,1455
+2024-11-24,Tomato,Kodagu,1449
+2024-11-25,Tomato,Kodagu,1421
+2024-11-26,Tomato,Kodagu,1422
+2024-11-27,Tomato,Kodagu,1394
+2024-11-28,Tomato,Kodagu,1390
+2024-11-29,Tomato,Kodagu,1388
+2024-10-01,Tomato,Kolar,1578
+2024-10-02,Tomato,Kolar,1605
+2024-10-03,Tomato,Kolar,1625
+2024-10-04,Tomato,Kolar,1613
+2024-10-05,Tomato,Kolar,1603
+2024-10-06,Tomato,Kolar,1577
+2024-10-07,Tomato,Kolar,1564
+2024-10-08,Tomato,Kolar,1561
+2024-10-09,Tomato,Kolar,1572
+2024-10-10,Tomato,Kolar,1563
+2024-10-11,Tomato,Kolar,1553
+2024-10-12,Tomato,Kolar,1528
+2024-10-13,Tomato,Kolar,1498
+2024-10-14,Tomato,Kolar,1472
+2024-10-15,Tomato,Kolar,1482
+2024-10-16,Tomato,Kolar,1463
+2024-10-17,Tomato,Kolar,1458
+2024-10-18,Tomato,Kolar,1473
+2024-10-19,Tomato,Kolar,1476
+2024-10-20,Tomato,Kolar,1494
+2024-10-21,Tomato,Kolar,1477
+2024-10-22,Tomato,Kolar,1472
+2024-10-23,Tomato,Kolar,1486
+2024-10-24,Tomato,Kolar,1482
+2024-10-25,Tomato,Kolar,1460
+2024-10-26,Tomato,Kolar,1455
+2024-10-27,Tomato,Kolar,1481
+2024-10-28,Tomato,Kolar,1497
+2024-10-29,Tomato,Kolar,1523
+2024-10-30,Tomato,Kolar,1514
+2024-10-31,Tomato,Kolar,1530
+2024-11-01,Tomato,Kolar,1555
+2024-11-02,Tomato,Kolar,1554
+2024-11-03,Tomato,Kolar,1566
+2024-11-04,Tomato,Kolar,1583
+2024-11-05,Tomato,Kolar,1569
+2024-11-06,Tomato,Kolar,1564
+2024-11-07,Tomato,Kolar,1569
+2024-11-08,Tomato,Kolar,1539
+2024-11-09,Tomato,Kolar,1516
+2024-11-10,Tomato,Kolar,1534
+2024-11-11,Tomato,Kolar,1538
+2024-11-12,Tomato,Kolar,1559
+2024-11-13,Tomato,Kolar,1543
+2024-11-14,Tomato,Kolar,1559
+2024-11-15,Tomato,Kolar,1584
+2024-11-16,Tomato,Kolar,1575
+2024-11-17,Tomato,Kolar,1558
+2024-11-18,Tomato,Kolar,1553
+2024-11-19,Tomato,Kolar,1550
+2024-11-20,Tomato,Kolar,1542
+2024-11-21,Tomato,Kolar,1525
+2024-11-22,Tomato,Kolar,1518
+2024-11-23,Tomato,Kolar,1489
+2024-11-24,Tomato,Kolar,1503
+2024-11-25,Tomato,Kolar,1498
+2024-11-26,Tomato,Kolar,1481
+2024-11-27,Tomato,Kolar,1509
+2024-11-28,Tomato,Kolar,1534
+2024-11-29,Tomato,Kolar,1554
+2024-10-01,Tomato,Koppal,1378
+2024-10-02,Tomato,Koppal,1394
+2024-10-03,Tomato,Koppal,1386
+2024-10-04,Tomato,Koppal,1401
+2024-10-05,Tomato,Koppal,1413
+2024-10-06,Tomato,Koppal,1429
+2024-10-07,Tomato,Koppal,1458
+2024-10-08,Tomato,Koppal,1472
+2024-10-09,Tomato,Koppal,1459
+2024-10-10,Tomato,Koppal,1486
+2024-10-11,Tomato,Koppal,1493
+2024-10-12,Tomato,Koppal,1497
+2024-10-13,Tomato,Koppal,1517
+2024-10-14,Tomato,Koppal,1501
+2024-10-15,Tomato,Koppal,1495
+2024-10-16,Tomato,Koppal,1519
+2024-10-17,Tomato,Koppal,1525
+2024-10-18,Tomato,Koppal,1522
+2024-10-19,Tomato,Koppal,1501
+2024-10-20,Tomato,Koppal,1509
+2024-10-21,Tomato,Koppal,1535
+2024-10-22,Tomato,Koppal,1521
+2024-10-23,Tomato,Koppal,1529
+2024-10-24,Tomato,Koppal,1520
+2024-10-25,Tomato,Koppal,1515
+2024-10-26,Tomato,Koppal,1528
+2024-10-27,Tomato,Koppal,1522
+2024-10-28,Tomato,Koppal,1508
+2024-10-29,Tomato,Koppal,1490
+2024-10-30,Tomato,Koppal,1479
+2024-10-31,Tomato,Koppal,1473
+2024-11-01,Tomato,Koppal,1446
+2024-11-02,Tomato,Koppal,1425
+2024-11-03,Tomato,Koppal,1397
+2024-11-04,Tomato,Koppal,1407
+2024-11-05,Tomato,Koppal,1421
+2024-11-06,Tomato,Koppal,1408
+2024-11-07,Tomato,Koppal,1424
+2024-11-08,Tomato,Koppal,1429
+2024-11-09,Tomato,Koppal,1445
+2024-11-10,Tomato,Koppal,1436
+2024-11-11,Tomato,Koppal,1439
+2024-11-12,Tomato,Koppal,1455
+2024-11-13,Tomato,Koppal,1432
+2024-11-14,Tomato,Koppal,1441
+2024-11-15,Tomato,Koppal,1459
+2024-11-16,Tomato,Koppal,1472
+2024-11-17,Tomato,Koppal,1460
+2024-11-18,Tomato,Koppal,1471
+2024-11-19,Tomato,Koppal,1481
+2024-11-20,Tomato,Koppal,1487
+2024-11-21,Tomato,Koppal,1462
+2024-11-22,Tomato,Koppal,1483
+2024-11-23,Tomato,Koppal,1478
+2024-11-24,Tomato,Koppal,1481
+2024-11-25,Tomato,Koppal,1509
+2024-11-26,Tomato,Koppal,1534
+2024-11-27,Tomato,Koppal,1562
+2024-11-28,Tomato,Koppal,1576
+2024-11-29,Tomato,Koppal,1551
+2024-10-01,Tomato,Mandya,1522
+2024-10-02,Tomato,Mandya,1544
+2024-10-03,Tomato,Mandya,1535
+2024-10-04,Tomato,Mandya,1525
+2024-10-05,Tomato,Mandya,1500
+2024-10-06,Tomato,Mandya,1475
+2024-10-07,Tomato,Mandya,1499
+2024-10-08,Tomato,Mandya,1516
+2024-10-09,Tomato,Mandya,1489
+2024-10-10,Tomato,Mandya,1488
+2024-10-11,Tomato,Mandya,1468
+2024-10-12,Tomato,Mandya,1467
+2024-10-13,Tomato,Mandya,1467
+2024-10-14,Tomato,Mandya,1460
+2024-10-15,Tomato,Mandya,1484
+2024-10-16,Tomato,Mandya,1462
+2024-10-17,Tomato,Mandya,1486
+2024-10-18,Tomato,Mandya,1458
+2024-10-19,Tomato,Mandya,1478
+2024-10-20,Tomato,Mandya,1478
+2024-10-21,Tomato,Mandya,1487
+2024-10-22,Tomato,Mandya,1493
+2024-10-23,Tomato,Mandya,1498
+2024-10-24,Tomato,Mandya,1491
+2024-10-25,Tomato,Mandya,1491
+2024-10-26,Tomato,Mandya,1466
+2024-10-27,Tomato,Mandya,1437
+2024-10-28,Tomato,Mandya,1426
+2024-10-29,Tomato,Mandya,1423
+2024-10-30,Tomato,Mandya,1403
+2024-10-31,Tomato,Mandya,1376
+2024-11-01,Tomato,Mandya,1360
+2024-11-02,Tomato,Mandya,1335
+2024-11-03,Tomato,Mandya,1358
+2024-11-04,Tomato,Mandya,1376
+2024-11-05,Tomato,Mandya,1375
+2024-11-06,Tomato,Mandya,1400
+2024-11-07,Tomato,Mandya,1407
+2024-11-08,Tomato,Mandya,1427
+2024-11-09,Tomato,Mandya,1453
+2024-11-10,Tomato,Mandya,1424
+2024-11-11,Tomato,Mandya,1408
+2024-11-12,Tomato,Mandya,1388
+2024-11-13,Tomato,Mandya,1365
+2024-11-14,Tomato,Mandya,1360
+2024-11-15,Tomato,Mandya,1380
+2024-11-16,Tomato,Mandya,1394
+2024-11-17,Tomato,Mandya,1407
+2024-11-18,Tomato,Mandya,1381
+2024-11-19,Tomato,Mandya,1356
+2024-11-20,Tomato,Mandya,1351
+2024-11-21,Tomato,Mandya,1374
+2024-11-22,Tomato,Mandya,1347
+2024-11-23,Tomato,Mandya,1335
+2024-11-24,Tomato,Mandya,1324
+2024-11-25,Tomato,Mandya,1326
+2024-11-26,Tomato,Mandya,1315
+2024-11-27,Tomato,Mandya,1333
+2024-11-28,Tomato,Mandya,1314
+2024-11-29,Tomato,Mandya,1330
+2024-10-01,Tomato,Mysuru,1395
+2024-10-02,Tomato,Mysuru,1378
+2024-10-03,Tomato,Mysuru,1385
+2024-10-04,Tomato,Mysuru,1391
+2024-10-05,Tomato,Mysuru,1371
+2024-10-06,Tomato,Mysuru,1376
+2024-10-07,Tomato,Mysuru,1358
+2024-10-08,Tomato,Mysuru,1370
+2024-10-09,Tomato,Mysuru,1342
+2024-10-10,Tomato,Mysuru,1344
+2024-10-11,Tomato,Mysuru,1319
+2024-10-12,Tomato,Mysuru,1338
+2024-10-13,Tomato,Mysuru,1363
+2024-10-14,Tomato,Mysuru,1342
+2024-10-15,Tomato,Mysuru,1316
+2024-10-16,Tomato,Mysuru,1308
+2024-10-17,Tomato,Mysuru,1287
+2024-10-18,Tomato,Mysuru,1300
+2024-10-19,Tomato,Mysuru,1271
+2024-10-20,Tomato,Mysuru,1253
+2024-10-21,Tomato,Mysuru,1262
+2024-10-22,Tomato,Mysuru,1233
+2024-10-23,Tomato,Mysuru,1222
+2024-10-24,Tomato,Mysuru,1192
+2024-10-25,Tomato,Mysuru,1198
+2024-10-26,Tomato,Mysuru,1176
+2024-10-27,Tomato,Mysuru,1162
+2024-10-28,Tomato,Mysuru,1140
+2024-10-29,Tomato,Mysuru,1120
+2024-10-30,Tomato,Mysuru,1104
+2024-10-31,Tomato,Mysuru,1097
+2024-11-01,Tomato,Mysuru,1104
+2024-11-02,Tomato,Mysuru,1128
+2024-11-03,Tomato,Mysuru,1132
+2024-11-04,Tomato,Mysuru,1131
+2024-11-05,Tomato,Mysuru,1131
+2024-11-06,Tomato,Mysuru,1149
+2024-11-07,Tomato,Mysuru,1123
+2024-11-08,Tomato,Mysuru,1152
+2024-11-09,Tomato,Mysuru,1165
+2024-11-10,Tomato,Mysuru,1184
+2024-11-11,Tomato,Mysuru,1167
+2024-11-12,Tomato,Mysuru,1189
+2024-11-13,Tomato,Mysuru,1214
+2024-11-14,Tomato,Mysuru,1194
+2024-11-15,Tomato,Mysuru,1172
+2024-11-16,Tomato,Mysuru,1175
+2024-11-17,Tomato,Mysuru,1156
+2024-11-18,Tomato,Mysuru,1160
+2024-11-19,Tomato,Mysuru,1164
+2024-11-20,Tomato,Mysuru,1134
+2024-11-21,Tomato,Mysuru,1143
+2024-11-22,Tomato,Mysuru,1134
+2024-11-23,Tomato,Mysuru,1163
+2024-11-24,Tomato,Mysuru,1161
+2024-11-25,Tomato,Mysuru,1138
+2024-11-26,Tomato,Mysuru,1118
+2024-11-27,Tomato,Mysuru,1128
+2024-11-28,Tomato,Mysuru,1134
+2024-11-29,Tomato,Mysuru,1117
+2024-10-01,Tomato,Raichur,1458
+2024-10-02,Tomato,Raichur,1462
+2024-10-03,Tomato,Raichur,1452
+2024-10-04,Tomato,Raichur,1458
+2024-10-05,Tomato,Raichur,1432
+2024-10-06,Tomato,Raichur,1420
+2024-10-07,Tomato,Raichur,1448
+2024-10-08,Tomato,Raichur,1431
+2024-10-09,Tomato,Raichur,1426
+2024-10-10,Tomato,Raichur,1399
+2024-10-11,Tomato,Raichur,1393
+2024-10-12,Tomato,Raichur,1407
+2024-10-13,Tomato,Raichur,1418
+2024-10-14,Tomato,Raichur,1412
+2024-10-15,Tomato,Raichur,1399
+2024-10-16,Tomato,Raichur,1408
+2024-10-17,Tomato,Raichur,1385
+2024-10-18,Tomato,Raichur,1393
+2024-10-19,Tomato,Raichur,1402
+2024-10-20,Tomato,Raichur,1385
+2024-10-21,Tomato,Raichur,1386
+2024-10-22,Tomato,Raichur,1406
+2024-10-23,Tomato,Raichur,1413
+2024-10-24,Tomato,Raichur,1415
+2024-10-25,Tomato,Raichur,1407
+2024-10-26,Tomato,Raichur,1391
+2024-10-27,Tomato,Raichur,1393
+2024-10-28,Tomato,Raichur,1387
+2024-10-29,Tomato,Raichur,1373
+2024-10-30,Tomato,Raichur,1375
+2024-10-31,Tomato,Raichur,1391
+2024-11-01,Tomato,Raichur,1415
+2024-11-02,Tomato,Raichur,1386
+2024-11-03,Tomato,Raichur,1369
+2024-11-04,Tomato,Raichur,1391
+2024-11-05,Tomato,Raichur,1400
+2024-11-06,Tomato,Raichur,1409
+2024-11-07,Tomato,Raichur,1429
+2024-11-08,Tomato,Raichur,1437
+2024-11-09,Tomato,Raichur,1457
+2024-11-10,Tomato,Raichur,1432
+2024-11-11,Tomato,Raichur,1407
+2024-11-12,Tomato,Raichur,1379
+2024-11-13,Tomato,Raichur,1355
+2024-11-14,Tomato,Raichur,1375
+2024-11-15,Tomato,Raichur,1352
+2024-11-16,Tomato,Raichur,1363
+2024-11-17,Tomato,Raichur,1384
+2024-11-18,Tomato,Raichur,1368
+2024-11-19,Tomato,Raichur,1384
+2024-11-20,Tomato,Raichur,1382
+2024-11-21,Tomato,Raichur,1384
+2024-11-22,Tomato,Raichur,1405
+2024-11-23,Tomato,Raichur,1404
+2024-11-24,Tomato,Raichur,1412
+2024-11-25,Tomato,Raichur,1408
+2024-11-26,Tomato,Raichur,1413
+2024-11-27,Tomato,Raichur,1411
+2024-11-28,Tomato,Raichur,1418
+2024-11-29,Tomato,Raichur,1444
+2024-10-01,Tomato,Ramanagara,1502
+2024-10-02,Tomato,Ramanagara,1498
+2024-10-03,Tomato,Ramanagara,1522
+2024-10-04,Tomato,Ramanagara,1524
+2024-10-05,Tomato,Ramanagara,1497
+2024-10-06,Tomato,Ramanagara,1488
+2024-10-07,Tomato,Ramanagara,1459
+2024-10-08,Tomato,Ramanagara,1438
+2024-10-09,Tomato,Ramanagara,1412
+2024-10-10,Tomato,Ramanagara,1440
+2024-10-11,Tomato,Ramanagara,1419
+2024-10-12,Tomato,Ramanagara,1421
+2024-10-13,Tomato,Ramanagara,1444
+2024-10-14,Tomato,Ramanagara,1451
+2024-10-15,Tomato,Ramanagara,1433
+2024-10-16,Tomato,Ramanagara,1433
+2024-10-17,Tomato,Ramanagara,1449
+2024-10-18,Tomato,Ramanagara,1454
+2024-10-19,Tomato,Ramanagara,1468
+2024-10-20,Tomato,Ramanagara,1461
+2024-10-21,Tomato,Ramanagara,1482
+2024-10-22,Tomato,Ramanagara,1507
+2024-10-23,Tomato,Ramanagara,1491
+2024-10-24,Tomato,Ramanagara,1489
+2024-10-25,Tomato,Ramanagara,1466
+2024-10-26,Tomato,Ramanagara,1440
+2024-10-27,Tomato,Ramanagara,1438
+2024-10-28,Tomato,Ramanagara,1454
+2024-10-29,Tomato,Ramanagara,1427
+2024-10-30,Tomato,Ramanagara,1408
+2024-10-31,Tomato,Ramanagara,1422
+2024-11-01,Tomato,Ramanagara,1393
+2024-11-02,Tomato,Ramanagara,1389
+2024-11-03,Tomato,Ramanagara,1389
+2024-11-04,Tomato,Ramanagara,1409
+2024-11-05,Tomato,Ramanagara,1429
+2024-11-06,Tomato,Ramanagara,1434
+2024-11-07,Tomato,Ramanagara,1439
+2024-11-08,Tomato,Ramanagara,1434
+2024-11-09,Tomato,Ramanagara,1446
+2024-11-10,Tomato,Ramanagara,1442
+2024-11-11,Tomato,Ramanagara,1416
+2024-11-12,Tomato,Ramanagara,1405
+2024-11-13,Tomato,Ramanagara,1385
+2024-11-14,Tomato,Ramanagara,1364
+2024-11-15,Tomato,Ramanagara,1373
+2024-11-16,Tomato,Ramanagara,1380
+2024-11-17,Tomato,Ramanagara,1355
+2024-11-18,Tomato,Ramanagara,1332
+2024-11-19,Tomato,Ramanagara,1324
+2024-11-20,Tomato,Ramanagara,1340
+2024-11-21,Tomato,Ramanagara,1335
+2024-11-22,Tomato,Ramanagara,1350
+2024-11-23,Tomato,Ramanagara,1362
+2024-11-24,Tomato,Ramanagara,1343
+2024-11-25,Tomato,Ramanagara,1338
+2024-11-26,Tomato,Ramanagara,1320
+2024-11-27,Tomato,Ramanagara,1329
+2024-11-28,Tomato,Ramanagara,1316
+2024-11-29,Tomato,Ramanagara,1310
+2024-10-01,Tomato,Shivamogga,1519
+2024-10-02,Tomato,Shivamogga,1548
+2024-10-03,Tomato,Shivamogga,1560
+2024-10-04,Tomato,Shivamogga,1541
+2024-10-05,Tomato,Shivamogga,1554
+2024-10-06,Tomato,Shivamogga,1559
+2024-10-07,Tomato,Shivamogga,1576
+2024-10-08,Tomato,Shivamogga,1549
+2024-10-09,Tomato,Shivamogga,1523
+2024-10-10,Tomato,Shivamogga,1548
+2024-10-11,Tomato,Shivamogga,1554
+2024-10-12,Tomato,Shivamogga,1531
+2024-10-13,Tomato,Shivamogga,1542
+2024-10-14,Tomato,Shivamogga,1560
+2024-10-15,Tomato,Shivamogga,1557
+2024-10-16,Tomato,Shivamogga,1557
+2024-10-17,Tomato,Shivamogga,1584
+2024-10-18,Tomato,Shivamogga,1562
+2024-10-19,Tomato,Shivamogga,1585
+2024-10-20,Tomato,Shivamogga,1605
+2024-10-21,Tomato,Shivamogga,1603
+2024-10-22,Tomato,Shivamogga,1586
+2024-10-23,Tomato,Shivamogga,1595
+2024-10-24,Tomato,Shivamogga,1605
+2024-10-25,Tomato,Shivamogga,1596
+2024-10-26,Tomato,Shivamogga,1576
+2024-10-27,Tomato,Shivamogga,1568
+2024-10-28,Tomato,Shivamogga,1538
+2024-10-29,Tomato,Shivamogga,1553
+2024-10-30,Tomato,Shivamogga,1559
+2024-10-31,Tomato,Shivamogga,1549
+2024-11-01,Tomato,Shivamogga,1544
+2024-11-02,Tomato,Shivamogga,1559
+2024-11-03,Tomato,Shivamogga,1564
+2024-11-04,Tomato,Shivamogga,1587
+2024-11-05,Tomato,Shivamogga,1579
+2024-11-06,Tomato,Shivamogga,1605
+2024-11-07,Tomato,Shivamogga,1575
+2024-11-08,Tomato,Shivamogga,1598
+2024-11-09,Tomato,Shivamogga,1622
+2024-11-10,Tomato,Shivamogga,1642
+2024-11-11,Tomato,Shivamogga,1651
+2024-11-12,Tomato,Shivamogga,1635
+2024-11-13,Tomato,Shivamogga,1625
+2024-11-14,Tomato,Shivamogga,1641
+2024-11-15,Tomato,Shivamogga,1619
+2024-11-16,Tomato,Shivamogga,1641
+2024-11-17,Tomato,Shivamogga,1619
+2024-11-18,Tomato,Shivamogga,1598
+2024-11-19,Tomato,Shivamogga,1619
+2024-11-20,Tomato,Shivamogga,1645
+2024-11-21,Tomato,Shivamogga,1667
+2024-11-22,Tomato,Shivamogga,1662
+2024-11-23,Tomato,Shivamogga,1672
+2024-11-24,Tomato,Shivamogga,1676
+2024-11-25,Tomato,Shivamogga,1697
+2024-11-26,Tomato,Shivamogga,1691
+2024-11-27,Tomato,Shivamogga,1686
+2024-11-28,Tomato,Shivamogga,1666
+2024-11-29,Tomato,Shivamogga,1673
+2024-10-01,Tomato,Tumakuru,1505
+2024-10-02,Tomato,Tumakuru,1492
+2024-10-03,Tomato,Tumakuru,1488
+2024-10-04,Tomato,Tumakuru,1491
+2024-10-05,Tomato,Tumakuru,1487
+2024-10-06,Tomato,Tumakuru,1473
+2024-10-07,Tomato,Tumakuru,1485
+2024-10-08,Tomato,Tumakuru,1513
+2024-10-09,Tomato,Tumakuru,1526
+2024-10-10,Tomato,Tumakuru,1554
+2024-10-11,Tomato,Tumakuru,1574
+2024-10-12,Tomato,Tumakuru,1597
+2024-10-13,Tomato,Tumakuru,1590
+2024-10-14,Tomato,Tumakuru,1584
+2024-10-15,Tomato,Tumakuru,1560
+2024-10-16,Tomato,Tumakuru,1581
+2024-10-17,Tomato,Tumakuru,1556
+2024-10-18,Tomato,Tumakuru,1578
+2024-10-19,Tomato,Tumakuru,1571
+2024-10-20,Tomato,Tumakuru,1573
+2024-10-21,Tomato,Tumakuru,1591
+2024-10-22,Tomato,Tumakuru,1589
+2024-10-23,Tomato,Tumakuru,1601
+2024-10-24,Tomato,Tumakuru,1592
+2024-10-25,Tomato,Tumakuru,1587
+2024-10-26,Tomato,Tumakuru,1584
+2024-10-27,Tomato,Tumakuru,1603
+2024-10-28,Tomato,Tumakuru,1593
+2024-10-29,Tomato,Tumakuru,1611
+2024-10-30,Tomato,Tumakuru,1587
+2024-10-31,Tomato,Tumakuru,1573
+2024-11-01,Tomato,Tumakuru,1562
+2024-11-02,Tomato,Tumakuru,1572
+2024-11-03,Tomato,Tumakuru,1590
+2024-11-04,Tomato,Tumakuru,1579
+2024-11-05,Tomato,Tumakuru,1602
+2024-11-06,Tomato,Tumakuru,1593
+2024-11-07,Tomato,Tumakuru,1590
+2024-11-08,Tomato,Tumakuru,1599
+2024-11-09,Tomato,Tumakuru,1617
+2024-11-10,Tomato,Tumakuru,1593
+2024-11-11,Tomato,Tumakuru,1563
+2024-11-12,Tomato,Tumakuru,1564
+2024-11-13,Tomato,Tumakuru,1546
+2024-11-14,Tomato,Tumakuru,1545
+2024-11-15,Tomato,Tumakuru,1537
+2024-11-16,Tomato,Tumakuru,1557
+2024-11-17,Tomato,Tumakuru,1585
+2024-11-18,Tomato,Tumakuru,1610
+2024-11-19,Tomato,Tumakuru,1598
+2024-11-20,Tomato,Tumakuru,1599
+2024-11-21,Tomato,Tumakuru,1598
+2024-11-22,Tomato,Tumakuru,1596
+2024-11-23,Tomato,Tumakuru,1614
+2024-11-24,Tomato,Tumakuru,1628
+2024-11-25,Tomato,Tumakuru,1626
+2024-11-26,Tomato,Tumakuru,1625
+2024-11-27,Tomato,Tumakuru,1610
+2024-11-28,Tomato,Tumakuru,1619
+2024-11-29,Tomato,Tumakuru,1607
+2024-10-01,Tomato,Udupi,1387
+2024-10-02,Tomato,Udupi,1370
+2024-10-03,Tomato,Udupi,1390
+2024-10-04,Tomato,Udupi,1406
+2024-10-05,Tomato,Udupi,1425
+2024-10-06,Tomato,Udupi,1396
+2024-10-07,Tomato,Udupi,1419
+2024-10-08,Tomato,Udupi,1416
+2024-10-09,Tomato,Udupi,1434
+2024-10-10,Tomato,Udupi,1453
+2024-10-11,Tomato,Udupi,1452
+2024-10-12,Tomato,Udupi,1459
+2024-10-13,Tomato,Udupi,1479
+2024-10-14,Tomato,Udupi,1452
+2024-10-15,Tomato,Udupi,1422
+2024-10-16,Tomato,Udupi,1399
+2024-10-17,Tomato,Udupi,1397
+2024-10-18,Tomato,Udupi,1421
+2024-10-19,Tomato,Udupi,1429
+2024-10-20,Tomato,Udupi,1401
+2024-10-21,Tomato,Udupi,1402
+2024-10-22,Tomato,Udupi,1381
+2024-10-23,Tomato,Udupi,1360
+2024-10-24,Tomato,Udupi,1348
+2024-10-25,Tomato,Udupi,1363
+2024-10-26,Tomato,Udupi,1366
+2024-10-27,Tomato,Udupi,1395
+2024-10-28,Tomato,Udupi,1397
+2024-10-29,Tomato,Udupi,1389
+2024-10-30,Tomato,Udupi,1413
+2024-10-31,Tomato,Udupi,1410
+2024-11-01,Tomato,Udupi,1411
+2024-11-02,Tomato,Udupi,1430
+2024-11-03,Tomato,Udupi,1406
+2024-11-04,Tomato,Udupi,1404
+2024-11-05,Tomato,Udupi,1381
+2024-11-06,Tomato,Udupi,1351
+2024-11-07,Tomato,Udupi,1377
+2024-11-08,Tomato,Udupi,1401
+2024-11-09,Tomato,Udupi,1373
+2024-11-10,Tomato,Udupi,1366
+2024-11-11,Tomato,Udupi,1358
+2024-11-12,Tomato,Udupi,1386
+2024-11-13,Tomato,Udupi,1363
+2024-11-14,Tomato,Udupi,1386
+2024-11-15,Tomato,Udupi,1412
+2024-11-16,Tomato,Udupi,1428
+2024-11-17,Tomato,Udupi,1434
+2024-11-18,Tomato,Udupi,1406
+2024-11-19,Tomato,Udupi,1426
+2024-11-20,Tomato,Udupi,1428
+2024-11-21,Tomato,Udupi,1425
+2024-11-22,Tomato,Udupi,1441
+2024-11-23,Tomato,Udupi,1418
+2024-11-24,Tomato,Udupi,1421
+2024-11-25,Tomato,Udupi,1425
+2024-11-26,Tomato,Udupi,1426
+2024-11-27,Tomato,Udupi,1419
+2024-11-28,Tomato,Udupi,1402
+2024-11-29,Tomato,Udupi,1403
+2024-10-01,Tomato,Uttara Kannada,1534
+2024-10-02,Tomato,Uttara Kannada,1546
+2024-10-03,Tomato,Uttara Kannada,1531
+2024-10-04,Tomato,Uttara Kannada,1504
+2024-10-05,Tomato,Uttara Kannada,1525
+2024-10-06,Tomato,Uttara Kannada,1531
+2024-10-07,Tomato,Uttara Kannada,1554
+2024-10-08,Tomato,Uttara Kannada,1544
+2024-10-09,Tomato,Uttara Kannada,1527
+2024-10-10,Tomato,Uttara Kannada,1527
+2024-10-11,Tomato,Uttara Kannada,1551
+2024-10-12,Tomato,Uttara Kannada,1568
+2024-10-13,Tomato,Uttara Kannada,1555
+2024-10-14,Tomato,Uttara Kannada,1531
+2024-10-15,Tomato,Uttara Kannada,1510
+2024-10-16,Tomato,Uttara Kannada,1486
+2024-10-17,Tomato,Uttara Kannada,1488
+2024-10-18,Tomato,Uttara Kannada,1480
+2024-10-19,Tomato,Uttara Kannada,1470
+2024-10-20,Tomato,Uttara Kannada,1458
+2024-10-21,Tomato,Uttara Kannada,1475
+2024-10-22,Tomato,Uttara Kannada,1463
+2024-10-23,Tomato,Uttara Kannada,1468
+2024-10-24,Tomato,Uttara Kannada,1466
+2024-10-25,Tomato,Uttara Kannada,1495
+2024-10-26,Tomato,Uttara Kannada,1482
+2024-10-27,Tomato,Uttara Kannada,1453
+2024-10-28,Tomato,Uttara Kannada,1423
+2024-10-29,Tomato,Uttara Kannada,1439
+2024-10-30,Tomato,Uttara Kannada,1413
+2024-10-31,Tomato,Uttara Kannada,1402
+2024-11-01,Tomato,Uttara Kannada,1382
+2024-11-02,Tomato,Uttara Kannada,1393
+2024-11-03,Tomato,Uttara Kannada,1364
+2024-11-04,Tomato,Uttara Kannada,1336
+2024-11-05,Tomato,Uttara Kannada,1328
+2024-11-06,Tomato,Uttara Kannada,1352
+2024-11-07,Tomato,Uttara Kannada,1333
+2024-11-08,Tomato,Uttara Kannada,1322
+2024-11-09,Tomato,Uttara Kannada,1296
+2024-11-10,Tomato,Uttara Kannada,1302
+2024-11-11,Tomato,Uttara Kannada,1309
+2024-11-12,Tomato,Uttara Kannada,1308
+2024-11-13,Tomato,Uttara Kannada,1286
+2024-11-14,Tomato,Uttara Kannada,1289
+2024-11-15,Tomato,Uttara Kannada,1311
+2024-11-16,Tomato,Uttara Kannada,1324
+2024-11-17,Tomato,Uttara Kannada,1328
+2024-11-18,Tomato,Uttara Kannada,1349
+2024-11-19,Tomato,Uttara Kannada,1376
+2024-11-20,Tomato,Uttara Kannada,1367
+2024-11-21,Tomato,Uttara Kannada,1380
+2024-11-22,Tomato,Uttara Kannada,1373
+2024-11-23,Tomato,Uttara Kannada,1359
+2024-11-24,Tomato,Uttara Kannada,1338
+2024-11-25,Tomato,Uttara Kannada,1337
+2024-11-26,Tomato,Uttara Kannada,1362
+2024-11-27,Tomato,Uttara Kannada,1390
+2024-11-28,Tomato,Uttara Kannada,1405
+2024-11-29,Tomato,Uttara Kannada,1397
+2024-10-01,Tomato,Vijayapura,1528
+2024-10-02,Tomato,Vijayapura,1514
+2024-10-03,Tomato,Vijayapura,1533
+2024-10-04,Tomato,Vijayapura,1553
+2024-10-05,Tomato,Vijayapura,1539
+2024-10-06,Tomato,Vijayapura,1522
+2024-10-07,Tomato,Vijayapura,1500
+2024-10-08,Tomato,Vijayapura,1509
+2024-10-09,Tomato,Vijayapura,1480
+2024-10-10,Tomato,Vijayapura,1494
+2024-10-11,Tomato,Vijayapura,1488
+2024-10-12,Tomato,Vijayapura,1496
+2024-10-13,Tomato,Vijayapura,1474
+2024-10-14,Tomato,Vijayapura,1497
+2024-10-15,Tomato,Vijayapura,1488
+2024-10-16,Tomato,Vijayapura,1500
+2024-10-17,Tomato,Vijayapura,1515
+2024-10-18,Tomato,Vijayapura,1488
+2024-10-19,Tomato,Vijayapura,1483
+2024-10-20,Tomato,Vijayapura,1510
+2024-10-21,Tomato,Vijayapura,1508
+2024-10-22,Tomato,Vijayapura,1522
+2024-10-23,Tomato,Vijayapura,1525
+2024-10-24,Tomato,Vijayapura,1517
+2024-10-25,Tomato,Vijayapura,1523
+2024-10-26,Tomato,Vijayapura,1503
+2024-10-27,Tomato,Vijayapura,1478
+2024-10-28,Tomato,Vijayapura,1465
+2024-10-29,Tomato,Vijayapura,1455
+2024-10-30,Tomato,Vijayapura,1466
+2024-10-31,Tomato,Vijayapura,1471
+2024-11-01,Tomato,Vijayapura,1481
+2024-11-02,Tomato,Vijayapura,1488
+2024-11-03,Tomato,Vijayapura,1491
+2024-11-04,Tomato,Vijayapura,1477
+2024-11-05,Tomato,Vijayapura,1483
+2024-11-06,Tomato,Vijayapura,1477
+2024-11-07,Tomato,Vijayapura,1484
+2024-11-08,Tomato,Vijayapura,1511
+2024-11-09,Tomato,Vijayapura,1492
+2024-11-10,Tomato,Vijayapura,1484
+2024-11-11,Tomato,Vijayapura,1506
+2024-11-12,Tomato,Vijayapura,1517
+2024-11-13,Tomato,Vijayapura,1508
+2024-11-14,Tomato,Vijayapura,1498
+2024-11-15,Tomato,Vijayapura,1494
+2024-11-16,Tomato,Vijayapura,1520
+2024-11-17,Tomato,Vijayapura,1520
+2024-11-18,Tomato,Vijayapura,1495
+2024-11-19,Tomato,Vijayapura,1491
+2024-11-20,Tomato,Vijayapura,1500
+2024-11-21,Tomato,Vijayapura,1503
+2024-11-22,Tomato,Vijayapura,1484
+2024-11-23,Tomato,Vijayapura,1498
+2024-11-24,Tomato,Vijayapura,1524
+2024-11-25,Tomato,Vijayapura,1546
+2024-11-26,Tomato,Vijayapura,1522
+2024-11-27,Tomato,Vijayapura,1501
+2024-11-28,Tomato,Vijayapura,1515
+2024-11-29,Tomato,Vijayapura,1501
+2024-10-01,Tomato,Yadgir,1543
+2024-10-02,Tomato,Yadgir,1540
+2024-10-03,Tomato,Yadgir,1567
+2024-10-04,Tomato,Yadgir,1582
+2024-10-05,Tomato,Yadgir,1553
+2024-10-06,Tomato,Yadgir,1582
+2024-10-07,Tomato,Yadgir,1605
+2024-10-08,Tomato,Yadgir,1617
+2024-10-09,Tomato,Yadgir,1587
+2024-10-10,Tomato,Yadgir,1607
+2024-10-11,Tomato,Yadgir,1629
+2024-10-12,Tomato,Yadgir,1634
+2024-10-13,Tomato,Yadgir,1654
+2024-10-14,Tomato,Yadgir,1649
+2024-10-15,Tomato,Yadgir,1647
+2024-10-16,Tomato,Yadgir,1637
+2024-10-17,Tomato,Yadgir,1617
+2024-10-18,Tomato,Yadgir,1626
+2024-10-19,Tomato,Yadgir,1606
+2024-10-20,Tomato,Yadgir,1611
+2024-10-21,Tomato,Yadgir,1629
+2024-10-22,Tomato,Yadgir,1657
+2024-10-23,Tomato,Yadgir,1665
+2024-10-24,Tomato,Yadgir,1674
+2024-10-25,Tomato,Yadgir,1678
+2024-10-26,Tomato,Yadgir,1701
+2024-10-27,Tomato,Yadgir,1704
+2024-10-28,Tomato,Yadgir,1728
+2024-10-29,Tomato,Yadgir,1744
+2024-10-30,Tomato,Yadgir,1737
+2024-10-31,Tomato,Yadgir,1760
+2024-11-01,Tomato,Yadgir,1751
+2024-11-02,Tomato,Yadgir,1725
+2024-11-03,Tomato,Yadgir,1750
+2024-11-04,Tomato,Yadgir,1752
+2024-11-05,Tomato,Yadgir,1779
+2024-11-06,Tomato,Yadgir,1784
+2024-11-07,Tomato,Yadgir,1800
+2024-11-08,Tomato,Yadgir,1789
+2024-11-09,Tomato,Yadgir,1777
+2024-11-10,Tomato,Yadgir,1781
+2024-11-11,Tomato,Yadgir,1802
+2024-11-12,Tomato,Yadgir,1814
+2024-11-13,Tomato,Yadgir,1800
+2024-11-14,Tomato,Yadgir,1828
+2024-11-15,Tomato,Yadgir,1842
+2024-11-16,Tomato,Yadgir,1854
+2024-11-17,Tomato,Yadgir,1857
+2024-11-18,Tomato,Yadgir,1835
+2024-11-19,Tomato,Yadgir,1830
+2024-11-20,Tomato,Yadgir,1801
+2024-11-21,Tomato,Yadgir,1823
+2024-11-22,Tomato,Yadgir,1801
+2024-11-23,Tomato,Yadgir,1779
+2024-11-24,Tomato,Yadgir,1788
+2024-11-25,Tomato,Yadgir,1774
+2024-11-26,Tomato,Yadgir,1744
+2024-11-27,Tomato,Yadgir,1738
+2024-11-28,Tomato,Yadgir,1750
+2024-11-29,Tomato,Yadgir,1759
+2024-10-01,Tomato,Vijayanagara,1435
+2024-10-02,Tomato,Vijayanagara,1443
+2024-10-03,Tomato,Vijayanagara,1447
+2024-10-04,Tomato,Vijayanagara,1419
+2024-10-05,Tomato,Vijayanagara,1438
+2024-10-06,Tomato,Vijayanagara,1444
+2024-10-07,Tomato,Vijayanagara,1457
+2024-10-08,Tomato,Vijayanagara,1470
+2024-10-09,Tomato,Vijayanagara,1490
+2024-10-10,Tomato,Vijayanagara,1489
+2024-10-11,Tomato,Vijayanagara,1496
+2024-10-12,Tomato,Vijayanagara,1499
+2024-10-13,Tomato,Vijayanagara,1480
+2024-10-14,Tomato,Vijayanagara,1468
+2024-10-15,Tomato,Vijayanagara,1474
+2024-10-16,Tomato,Vijayanagara,1487
+2024-10-17,Tomato,Vijayanagara,1515
+2024-10-18,Tomato,Vijayanagara,1543
+2024-10-19,Tomato,Vijayanagara,1561
+2024-10-20,Tomato,Vijayanagara,1547
+2024-10-21,Tomato,Vijayanagara,1526
+2024-10-22,Tomato,Vijayanagara,1552
+2024-10-23,Tomato,Vijayanagara,1576
+2024-10-24,Tomato,Vijayanagara,1594
+2024-10-25,Tomato,Vijayanagara,1610
+2024-10-26,Tomato,Vijayanagara,1591
+2024-10-27,Tomato,Vijayanagara,1576
+2024-10-28,Tomato,Vijayanagara,1569
+2024-10-29,Tomato,Vijayanagara,1557
+2024-10-30,Tomato,Vijayanagara,1534
+2024-10-31,Tomato,Vijayanagara,1534
+2024-11-01,Tomato,Vijayanagara,1524
+2024-11-02,Tomato,Vijayanagara,1510
+2024-11-03,Tomato,Vijayanagara,1502
+2024-11-04,Tomato,Vijayanagara,1508
+2024-11-05,Tomato,Vijayanagara,1531
+2024-11-06,Tomato,Vijayanagara,1516
+2024-11-07,Tomato,Vijayanagara,1491
+2024-11-08,Tomato,Vijayanagara,1468
+2024-11-09,Tomato,Vijayanagara,1462
+2024-11-10,Tomato,Vijayanagara,1449
+2024-11-11,Tomato,Vijayanagara,1443
+2024-11-12,Tomato,Vijayanagara,1424
+2024-11-13,Tomato,Vijayanagara,1408
+2024-11-14,Tomato,Vijayanagara,1436
+2024-11-15,Tomato,Vijayanagara,1431
+2024-11-16,Tomato,Vijayanagara,1441
+2024-11-17,Tomato,Vijayanagara,1455
+2024-11-18,Tomato,Vijayanagara,1450
+2024-11-19,Tomato,Vijayanagara,1466
+2024-11-20,Tomato,Vijayanagara,1467
+2024-11-21,Tomato,Vijayanagara,1446
+2024-11-22,Tomato,Vijayanagara,1431
+2024-11-23,Tomato,Vijayanagara,1407
+2024-11-24,Tomato,Vijayanagara,1393
+2024-11-25,Tomato,Vijayanagara,1385
+2024-11-26,Tomato,Vijayanagara,1380
+2024-11-27,Tomato,Vijayanagara,1370
+2024-11-28,Tomato,Vijayanagara,1361
+2024-11-29,Tomato,Vijayanagara,1388
+2024-10-01,Tomato,Chikkodi,1517
+2024-10-02,Tomato,Chikkodi,1501
+2024-10-03,Tomato,Chikkodi,1523
+2024-10-04,Tomato,Chikkodi,1499
+2024-10-05,Tomato,Chikkodi,1477
+2024-10-06,Tomato,Chikkodi,1497
+2024-10-07,Tomato,Chikkodi,1514
+2024-10-08,Tomato,Chikkodi,1491
+2024-10-09,Tomato,Chikkodi,1510
+2024-10-10,Tomato,Chikkodi,1538
+2024-10-11,Tomato,Chikkodi,1530
+2024-10-12,Tomato,Chikkodi,1528
+2024-10-13,Tomato,Chikkodi,1515
+2024-10-14,Tomato,Chikkodi,1515
+2024-10-15,Tomato,Chikkodi,1514
+2024-10-16,Tomato,Chikkodi,1535
+2024-10-17,Tomato,Chikkodi,1543
+2024-10-18,Tomato,Chikkodi,1547
+2024-10-19,Tomato,Chikkodi,1534
+2024-10-20,Tomato,Chikkodi,1562
+2024-10-21,Tomato,Chikkodi,1573
+2024-10-22,Tomato,Chikkodi,1581
+2024-10-23,Tomato,Chikkodi,1567
+2024-10-24,Tomato,Chikkodi,1550
+2024-10-25,Tomato,Chikkodi,1550
+2024-10-26,Tomato,Chikkodi,1543
+2024-10-27,Tomato,Chikkodi,1547
+2024-10-28,Tomato,Chikkodi,1560
+2024-10-29,Tomato,Chikkodi,1589
+2024-10-30,Tomato,Chikkodi,1603
+2024-10-31,Tomato,Chikkodi,1606
+2024-11-01,Tomato,Chikkodi,1578
+2024-11-02,Tomato,Chikkodi,1584
+2024-11-03,Tomato,Chikkodi,1596
+2024-11-04,Tomato,Chikkodi,1605
+2024-11-05,Tomato,Chikkodi,1600
+2024-11-06,Tomato,Chikkodi,1624
+2024-11-07,Tomato,Chikkodi,1616
+2024-11-08,Tomato,Chikkodi,1629
+2024-11-09,Tomato,Chikkodi,1637
+2024-11-10,Tomato,Chikkodi,1621
+2024-11-11,Tomato,Chikkodi,1646
+2024-11-12,Tomato,Chikkodi,1664
+2024-11-13,Tomato,Chikkodi,1637
+2024-11-14,Tomato,Chikkodi,1635
+2024-11-15,Tomato,Chikkodi,1626
+2024-11-16,Tomato,Chikkodi,1620
+2024-11-17,Tomato,Chikkodi,1602
+2024-11-18,Tomato,Chikkodi,1589
+2024-11-19,Tomato,Chikkodi,1591
+2024-11-20,Tomato,Chikkodi,1576
+2024-11-21,Tomato,Chikkodi,1590
+2024-11-22,Tomato,Chikkodi,1601
+2024-11-23,Tomato,Chikkodi,1614
+2024-11-24,Tomato,Chikkodi,1585
+2024-11-25,Tomato,Chikkodi,1609
+2024-11-26,Tomato,Chikkodi,1613
+2024-11-27,Tomato,Chikkodi,1624
+2024-11-28,Tomato,Chikkodi,1627
+2024-11-29,Tomato,Chikkodi,1626
+2024-10-01,Onion,Bagalkote,1094
+2024-10-02,Onion,Bagalkote,1081
+2024-10-03,Onion,Bagalkote,1082
+2024-10-04,Onion,Bagalkote,1083
+2024-10-05,Onion,Bagalkote,1087
+2024-10-06,Onion,Bagalkote,1115
+2024-10-07,Onion,Bagalkote,1123
+2024-10-08,Onion,Bagalkote,1138
+2024-10-09,Onion,Bagalkote,1159
+2024-10-10,Onion,Bagalkote,1157
+2024-10-11,Onion,Bagalkote,1175
+2024-10-12,Onion,Bagalkote,1173
+2024-10-13,Onion,Bagalkote,1195
+2024-10-14,Onion,Bagalkote,1208
+2024-10-15,Onion,Bagalkote,1234
+2024-10-16,Onion,Bagalkote,1219
+2024-10-17,Onion,Bagalkote,1244
+2024-10-18,Onion,Bagalkote,1257
+2024-10-19,Onion,Bagalkote,1273
+2024-10-20,Onion,Bagalkote,1299
+2024-10-21,Onion,Bagalkote,1278
+2024-10-22,Onion,Bagalkote,1277
+2024-10-23,Onion,Bagalkote,1271
+2024-10-24,Onion,Bagalkote,1279
+2024-10-25,Onion,Bagalkote,1268
+2024-10-26,Onion,Bagalkote,1242
+2024-10-27,Onion,Bagalkote,1212
+2024-10-28,Onion,Bagalkote,1211
+2024-10-29,Onion,Bagalkote,1229
+2024-10-30,Onion,Bagalkote,1201
+2024-10-31,Onion,Bagalkote,1215
+2024-11-01,Onion,Bagalkote,1198
+2024-11-02,Onion,Bagalkote,1223
+2024-11-03,Onion,Bagalkote,1222
+2024-11-04,Onion,Bagalkote,1241
+2024-11-05,Onion,Bagalkote,1214
+2024-11-06,Onion,Bagalkote,1201
+2024-11-07,Onion,Bagalkote,1207
+2024-11-08,Onion,Bagalkote,1201
+2024-11-09,Onion,Bagalkote,1218
+2024-11-10,Onion,Bagalkote,1188
+2024-11-11,Onion,Bagalkote,1210
+2024-11-12,Onion,Bagalkote,1225
+2024-11-13,Onion,Bagalkote,1209
+2024-11-14,Onion,Bagalkote,1187
+2024-11-15,Onion,Bagalkote,1171
+2024-11-16,Onion,Bagalkote,1189
+2024-11-17,Onion,Bagalkote,1215
+2024-11-18,Onion,Bagalkote,1208
+2024-11-19,Onion,Bagalkote,1181
+2024-11-20,Onion,Bagalkote,1162
+2024-11-21,Onion,Bagalkote,1190
+2024-11-22,Onion,Bagalkote,1217
+2024-11-23,Onion,Bagalkote,1223
+2024-11-24,Onion,Bagalkote,1229
+2024-11-25,Onion,Bagalkote,1241
+2024-11-26,Onion,Bagalkote,1270
+2024-11-27,Onion,Bagalkote,1245
+2024-11-28,Onion,Bagalkote,1253
+2024-11-29,Onion,Bagalkote,1278
+2024-10-01,Onion,Ballari,1177
+2024-10-02,Onion,Ballari,1170
+2024-10-03,Onion,Ballari,1150
+2024-10-04,Onion,Ballari,1132
+2024-10-05,Onion,Ballari,1135
+2024-10-06,Onion,Ballari,1129
+2024-10-07,Onion,Ballari,1105
+2024-10-08,Onion,Ballari,1126
+2024-10-09,Onion,Ballari,1099
+2024-10-10,Onion,Ballari,1127
+2024-10-11,Onion,Ballari,1104
+2024-10-12,Onion,Ballari,1093
+2024-10-13,Onion,Ballari,1091
+2024-10-14,Onion,Ballari,1114
+2024-10-15,Onion,Ballari,1136
+2024-10-16,Onion,Ballari,1156
+2024-10-17,Onion,Ballari,1170
+2024-10-18,Onion,Ballari,1185
+2024-10-19,Onion,Ballari,1164
+2024-10-20,Onion,Ballari,1176
+2024-10-21,Onion,Ballari,1179
+2024-10-22,Onion,Ballari,1205
+2024-10-23,Onion,Ballari,1200
+2024-10-24,Onion,Ballari,1210
+2024-10-25,Onion,Ballari,1228
+2024-10-26,Onion,Ballari,1255
+2024-10-27,Onion,Ballari,1227
+2024-10-28,Onion,Ballari,1252
+2024-10-29,Onion,Ballari,1227
+2024-10-30,Onion,Ballari,1201
+2024-10-31,Onion,Ballari,1175
+2024-11-01,Onion,Ballari,1198
+2024-11-02,Onion,Ballari,1214
+2024-11-03,Onion,Ballari,1206
+2024-11-04,Onion,Ballari,1224
+2024-11-05,Onion,Ballari,1202
+2024-11-06,Onion,Ballari,1206
+2024-11-07,Onion,Ballari,1195
+2024-11-08,Onion,Ballari,1222
+2024-11-09,Onion,Ballari,1240
+2024-11-10,Onion,Ballari,1268
+2024-11-11,Onion,Ballari,1279
+2024-11-12,Onion,Ballari,1283
+2024-11-13,Onion,Ballari,1302
+2024-11-14,Onion,Ballari,1289
+2024-11-15,Onion,Ballari,1275
+2024-11-16,Onion,Ballari,1268
+2024-11-17,Onion,Ballari,1240
+2024-11-18,Onion,Ballari,1241
+2024-11-19,Onion,Ballari,1245
+2024-11-20,Onion,Ballari,1252
+2024-11-21,Onion,Ballari,1234
+2024-11-22,Onion,Ballari,1259
+2024-11-23,Onion,Ballari,1275
+2024-11-24,Onion,Ballari,1269
+2024-11-25,Onion,Ballari,1247
+2024-11-26,Onion,Ballari,1220
+2024-11-27,Onion,Ballari,1203
+2024-11-28,Onion,Ballari,1209
+2024-11-29,Onion,Ballari,1212
+2024-10-01,Onion,Belagavi,1120
+2024-10-02,Onion,Belagavi,1145
+2024-10-03,Onion,Belagavi,1117
+2024-10-04,Onion,Belagavi,1145
+2024-10-05,Onion,Belagavi,1142
+2024-10-06,Onion,Belagavi,1140
+2024-10-07,Onion,Belagavi,1118
+2024-10-08,Onion,Belagavi,1090
+2024-10-09,Onion,Belagavi,1084
+2024-10-10,Onion,Belagavi,1087
+2024-10-11,Onion,Belagavi,1068
+2024-10-12,Onion,Belagavi,1079
+2024-10-13,Onion,Belagavi,1057
+2024-10-14,Onion,Belagavi,1041
+2024-10-15,Onion,Belagavi,1050
+2024-10-16,Onion,Belagavi,1044
+2024-10-17,Onion,Belagavi,1018
+2024-10-18,Onion,Belagavi,998
+2024-10-19,Onion,Belagavi,1026
+2024-10-20,Onion,Belagavi,1029
+2024-10-21,Onion,Belagavi,1022
+2024-10-22,Onion,Belagavi,1051
+2024-10-23,Onion,Belagavi,1035
+2024-10-24,Onion,Belagavi,1042
+2024-10-25,Onion,Belagavi,1019
+2024-10-26,Onion,Belagavi,1047
+2024-10-27,Onion,Belagavi,1021
+2024-10-28,Onion,Belagavi,1038
+2024-10-29,Onion,Belagavi,1033
+2024-10-30,Onion,Belagavi,1020
+2024-10-31,Onion,Belagavi,995
+2024-11-01,Onion,Belagavi,1001
+2024-11-02,Onion,Belagavi,1030
+2024-11-03,Onion,Belagavi,1047
+2024-11-04,Onion,Belagavi,1029
+2024-11-05,Onion,Belagavi,1026
+2024-11-06,Onion,Belagavi,1000
+2024-11-07,Onion,Belagavi,982
+2024-11-08,Onion,Belagavi,968
+2024-11-09,Onion,Belagavi,987
+2024-11-10,Onion,Belagavi,996
+2024-11-11,Onion,Belagavi,1010
+2024-11-12,Onion,Belagavi,1011
+2024-11-13,Onion,Belagavi,1009
+2024-11-14,Onion,Belagavi,1029
+2024-11-15,Onion,Belagavi,1056
+2024-11-16,Onion,Belagavi,1028
+2024-11-17,Onion,Belagavi,1053
+2024-11-18,Onion,Belagavi,1062
+2024-11-19,Onion,Belagavi,1065
+2024-11-20,Onion,Belagavi,1074
+2024-11-21,Onion,Belagavi,1070
+2024-11-22,Onion,Belagavi,1052
+2024-11-23,Onion,Belagavi,1066
+2024-11-24,Onion,Belagavi,1068
+2024-11-25,Onion,Belagavi,1043
+2024-11-26,Onion,Belagavi,1036
+2024-11-27,Onion,Belagavi,1024
+2024-11-28,Onion,Belagavi,1009
+2024-11-29,Onion,Belagavi,1018
+2024-10-01,Onion,Bengaluru Rural,1193
+2024-10-02,Onion,Bengaluru Rural,1221
+2024-10-03,Onion,Bengaluru Rural,1249
+2024-10-04,Onion,Bengaluru Rural,1266
+2024-10-05,Onion,Bengaluru Rural,1276
+2024-10-06,Onion,Bengaluru Rural,1258
+2024-10-07,Onion,Bengaluru Rural,1270
+2024-10-08,Onion,Bengaluru Rural,1284
+2024-10-09,Onion,Bengaluru Rural,1278
+2024-10-10,Onion,Bengaluru Rural,1300
+2024-10-11,Onion,Bengaluru Rural,1311
+2024-10-12,Onion,Bengaluru Rural,1316
+2024-10-13,Onion,Bengaluru Rural,1312
+2024-10-14,Onion,Bengaluru Rural,1319
+2024-10-15,Onion,Bengaluru Rural,1348
+2024-10-16,Onion,Bengaluru Rural,1324
+2024-10-17,Onion,Bengaluru Rural,1298
+2024-10-18,Onion,Bengaluru Rural,1310
+2024-10-19,Onion,Bengaluru Rural,1324
+2024-10-20,Onion,Bengaluru Rural,1351
+2024-10-21,Onion,Bengaluru Rural,1377
+2024-10-22,Onion,Bengaluru Rural,1397
+2024-10-23,Onion,Bengaluru Rural,1397
+2024-10-24,Onion,Bengaluru Rural,1389
+2024-10-25,Onion,Bengaluru Rural,1400
+2024-10-26,Onion,Bengaluru Rural,1379
+2024-10-27,Onion,Bengaluru Rural,1380
+2024-10-28,Onion,Bengaluru Rural,1392
+2024-10-29,Onion,Bengaluru Rural,1414
+2024-10-30,Onion,Bengaluru Rural,1413
+2024-10-31,Onion,Bengaluru Rural,1421
+2024-11-01,Onion,Bengaluru Rural,1421
+2024-11-02,Onion,Bengaluru Rural,1408
+2024-11-03,Onion,Bengaluru Rural,1413
+2024-11-04,Onion,Bengaluru Rural,1384
+2024-11-05,Onion,Bengaluru Rural,1367
+2024-11-06,Onion,Bengaluru Rural,1349
+2024-11-07,Onion,Bengaluru Rural,1347
+2024-11-08,Onion,Bengaluru Rural,1328
+2024-11-09,Onion,Bengaluru Rural,1336
+2024-11-10,Onion,Bengaluru Rural,1307
+2024-11-11,Onion,Bengaluru Rural,1308
+2024-11-12,Onion,Bengaluru Rural,1290
+2024-11-13,Onion,Bengaluru Rural,1305
+2024-11-14,Onion,Bengaluru Rural,1301
+2024-11-15,Onion,Bengaluru Rural,1319
+2024-11-16,Onion,Bengaluru Rural,1329
+2024-11-17,Onion,Bengaluru Rural,1315
+2024-11-18,Onion,Bengaluru Rural,1324
+2024-11-19,Onion,Bengaluru Rural,1324
+2024-11-20,Onion,Bengaluru Rural,1327
+2024-11-21,Onion,Bengaluru Rural,1356
+2024-11-22,Onion,Bengaluru Rural,1349
+2024-11-23,Onion,Bengaluru Rural,1363
+2024-11-24,Onion,Bengaluru Rural,1367
+2024-11-25,Onion,Bengaluru Rural,1384
+2024-11-26,Onion,Bengaluru Rural,1359
+2024-11-27,Onion,Bengaluru Rural,1347
+2024-11-28,Onion,Bengaluru Rural,1346
+2024-11-29,Onion,Bengaluru Rural,1322
+2024-10-01,Onion,Bengaluru Urban,1183
+2024-10-02,Onion,Bengaluru Urban,1184
+2024-10-03,Onion,Bengaluru Urban,1187
+2024-10-04,Onion,Bengaluru Urban,1184
+2024-10-05,Onion,Bengaluru Urban,1213
+2024-10-06,Onion,Bengaluru Urban,1197
+2024-10-07,Onion,Bengaluru Urban,1196
+2024-10-08,Onion,Bengaluru Urban,1202
+2024-10-09,Onion,Bengaluru Urban,1200
+2024-10-10,Onion,Bengaluru Urban,1191
+2024-10-11,Onion,Bengaluru Urban,1164
+2024-10-12,Onion,Bengaluru Urban,1153
+2024-10-13,Onion,Bengaluru Urban,1154
+2024-10-14,Onion,Bengaluru Urban,1159
+2024-10-15,Onion,Bengaluru Urban,1178
+2024-10-16,Onion,Bengaluru Urban,1151
+2024-10-17,Onion,Bengaluru Urban,1147
+2024-10-18,Onion,Bengaluru Urban,1133
+2024-10-19,Onion,Bengaluru Urban,1114
+2024-10-20,Onion,Bengaluru Urban,1105
+2024-10-21,Onion,Bengaluru Urban,1091
+2024-10-22,Onion,Bengaluru Urban,1070
+2024-10-23,Onion,Bengaluru Urban,1093
+2024-10-24,Onion,Bengaluru Urban,1063
+2024-10-25,Onion,Bengaluru Urban,1054
+2024-10-26,Onion,Bengaluru Urban,1049
+2024-10-27,Onion,Bengaluru Urban,1074
+2024-10-28,Onion,Bengaluru Urban,1102
+2024-10-29,Onion,Bengaluru Urban,1089
+2024-10-30,Onion,Bengaluru Urban,1108
+2024-10-31,Onion,Bengaluru Urban,1091
+2024-11-01,Onion,Bengaluru Urban,1107
+2024-11-02,Onion,Bengaluru Urban,1105
+2024-11-03,Onion,Bengaluru Urban,1086
+2024-11-04,Onion,Bengaluru Urban,1091
+2024-11-05,Onion,Bengaluru Urban,1119
+2024-11-06,Onion,Bengaluru Urban,1123
+2024-11-07,Onion,Bengaluru Urban,1144
+2024-11-08,Onion,Bengaluru Urban,1125
+2024-11-09,Onion,Bengaluru Urban,1101
+2024-11-10,Onion,Bengaluru Urban,1099
+2024-11-11,Onion,Bengaluru Urban,1079
+2024-11-12,Onion,Bengaluru Urban,1081
+2024-11-13,Onion,Bengaluru Urban,1056
+2024-11-14,Onion,Bengaluru Urban,1072
+2024-11-15,Onion,Bengaluru Urban,1056
+2024-11-16,Onion,Bengaluru Urban,1057
+2024-11-17,Onion,Bengaluru Urban,1077
+2024-11-18,Onion,Bengaluru Urban,1057
+2024-11-19,Onion,Bengaluru Urban,1084
+2024-11-20,Onion,Bengaluru Urban,1076
+2024-11-21,Onion,Bengaluru Urban,1071
+2024-11-22,Onion,Bengaluru Urban,1074
+2024-11-23,Onion,Bengaluru Urban,1089
+2024-11-24,Onion,Bengaluru Urban,1092
+2024-11-25,Onion,Bengaluru Urban,1090
+2024-11-26,Onion,Bengaluru Urban,1063
+2024-11-27,Onion,Bengaluru Urban,1049
+2024-11-28,Onion,Bengaluru Urban,1053
+2024-11-29,Onion,Bengaluru Urban,1035
+2024-10-01,Onion,Bidar,1122
+2024-10-02,Onion,Bidar,1146
+2024-10-03,Onion,Bidar,1144
+2024-10-04,Onion,Bidar,1142
+2024-10-05,Onion,Bidar,1122
+2024-10-06,Onion,Bidar,1143
+2024-10-07,Onion,Bidar,1144
+2024-10-08,Onion,Bidar,1115
+2024-10-09,Onion,Bidar,1131
+2024-10-10,Onion,Bidar,1114
+2024-10-11,Onion,Bidar,1103
+2024-10-12,Onion,Bidar,1094
+2024-10-13,Onion,Bidar,1074
+2024-10-14,Onion,Bidar,1070
+2024-10-15,Onion,Bidar,1042
+2024-10-16,Onion,Bidar,1028
+2024-10-17,Onion,Bidar,1041
+2024-10-18,Onion,Bidar,1066
+2024-10-19,Onion,Bidar,1063
+2024-10-20,Onion,Bidar,1061
+2024-10-21,Onion,Bidar,1051
+2024-10-22,Onion,Bidar,1067
+2024-10-23,Onion,Bidar,1052
+2024-10-24,Onion,Bidar,1058
+2024-10-25,Onion,Bidar,1086
+2024-10-26,Onion,Bidar,1075
+2024-10-27,Onion,Bidar,1050
+2024-10-28,Onion,Bidar,1038
+2024-10-29,Onion,Bidar,1064
+2024-10-30,Onion,Bidar,1038
+2024-10-31,Onion,Bidar,1010
+2024-11-01,Onion,Bidar,1038
+2024-11-02,Onion,Bidar,1008
+2024-11-03,Onion,Bidar,1035
+2024-11-04,Onion,Bidar,1064
+2024-11-05,Onion,Bidar,1071
+2024-11-06,Onion,Bidar,1055
+2024-11-07,Onion,Bidar,1058
+2024-11-08,Onion,Bidar,1062
+2024-11-09,Onion,Bidar,1080
+2024-11-10,Onion,Bidar,1074
+2024-11-11,Onion,Bidar,1067
+2024-11-12,Onion,Bidar,1048
+2024-11-13,Onion,Bidar,1035
+2024-11-14,Onion,Bidar,1019
+2024-11-15,Onion,Bidar,1032
+2024-11-16,Onion,Bidar,1017
+2024-11-17,Onion,Bidar,1013
+2024-11-18,Onion,Bidar,990
+2024-11-19,Onion,Bidar,1019
+2024-11-20,Onion,Bidar,1034
+2024-11-21,Onion,Bidar,1028
+2024-11-22,Onion,Bidar,1014
+2024-11-23,Onion,Bidar,1012
+2024-11-24,Onion,Bidar,1034
+2024-11-25,Onion,Bidar,1011
+2024-11-26,Onion,Bidar,995
+2024-11-27,Onion,Bidar,991
+2024-11-28,Onion,Bidar,1006
+2024-11-29,Onion,Bidar,1025
+2024-10-01,Onion,Chamarajanagar,1270
+2024-10-02,Onion,Chamarajanagar,1268
+2024-10-03,Onion,Chamarajanagar,1281
+2024-10-04,Onion,Chamarajanagar,1303
+2024-10-05,Onion,Chamarajanagar,1296
+2024-10-06,Onion,Chamarajanagar,1325
+2024-10-07,Onion,Chamarajanagar,1352
+2024-10-08,Onion,Chamarajanagar,1324
+2024-10-09,Onion,Chamarajanagar,1313
+2024-10-10,Onion,Chamarajanagar,1328
+2024-10-11,Onion,Chamarajanagar,1312
+2024-10-12,Onion,Chamarajanagar,1306
+2024-10-13,Onion,Chamarajanagar,1305
+2024-10-14,Onion,Chamarajanagar,1288
+2024-10-15,Onion,Chamarajanagar,1264
+2024-10-16,Onion,Chamarajanagar,1250
+2024-10-17,Onion,Chamarajanagar,1263
+2024-10-18,Onion,Chamarajanagar,1252
+2024-10-19,Onion,Chamarajanagar,1257
+2024-10-20,Onion,Chamarajanagar,1235
+2024-10-21,Onion,Chamarajanagar,1242
+2024-10-22,Onion,Chamarajanagar,1259
+2024-10-23,Onion,Chamarajanagar,1285
+2024-10-24,Onion,Chamarajanagar,1314
+2024-10-25,Onion,Chamarajanagar,1305
+2024-10-26,Onion,Chamarajanagar,1328
+2024-10-27,Onion,Chamarajanagar,1350
+2024-10-28,Onion,Chamarajanagar,1372
+2024-10-29,Onion,Chamarajanagar,1343
+2024-10-30,Onion,Chamarajanagar,1336
+2024-10-31,Onion,Chamarajanagar,1313
+2024-11-01,Onion,Chamarajanagar,1293
+2024-11-02,Onion,Chamarajanagar,1275
+2024-11-03,Onion,Chamarajanagar,1261
+2024-11-04,Onion,Chamarajanagar,1238
+2024-11-05,Onion,Chamarajanagar,1228
+2024-11-06,Onion,Chamarajanagar,1215
+2024-11-07,Onion,Chamarajanagar,1214
+2024-11-08,Onion,Chamarajanagar,1201
+2024-11-09,Onion,Chamarajanagar,1216
+2024-11-10,Onion,Chamarajanagar,1232
+2024-11-11,Onion,Chamarajanagar,1232
+2024-11-12,Onion,Chamarajanagar,1239
+2024-11-13,Onion,Chamarajanagar,1240
+2024-11-14,Onion,Chamarajanagar,1220
+2024-11-15,Onion,Chamarajanagar,1234
+2024-11-16,Onion,Chamarajanagar,1228
+2024-11-17,Onion,Chamarajanagar,1230
+2024-11-18,Onion,Chamarajanagar,1259
+2024-11-19,Onion,Chamarajanagar,1266
+2024-11-20,Onion,Chamarajanagar,1276
+2024-11-21,Onion,Chamarajanagar,1253
+2024-11-22,Onion,Chamarajanagar,1233
+2024-11-23,Onion,Chamarajanagar,1224
+2024-11-24,Onion,Chamarajanagar,1244
+2024-11-25,Onion,Chamarajanagar,1237
+2024-11-26,Onion,Chamarajanagar,1247
+2024-11-27,Onion,Chamarajanagar,1233
+2024-11-28,Onion,Chamarajanagar,1214
+2024-11-29,Onion,Chamarajanagar,1240
+2024-10-01,Onion,Chikkaballapur,1146
+2024-10-02,Onion,Chikkaballapur,1130
+2024-10-03,Onion,Chikkaballapur,1115
+2024-10-04,Onion,Chikkaballapur,1138
+2024-10-05,Onion,Chikkaballapur,1129
+2024-10-06,Onion,Chikkaballapur,1126
+2024-10-07,Onion,Chikkaballapur,1115
+2024-10-08,Onion,Chikkaballapur,1117
+2024-10-09,Onion,Chikkaballapur,1096
+2024-10-10,Onion,Chikkaballapur,1105
+2024-10-11,Onion,Chikkaballapur,1106
+2024-10-12,Onion,Chikkaballapur,1125
+2024-10-13,Onion,Chikkaballapur,1154
+2024-10-14,Onion,Chikkaballapur,1156
+2024-10-15,Onion,Chikkaballapur,1127
+2024-10-16,Onion,Chikkaballapur,1129
+2024-10-17,Onion,Chikkaballapur,1131
+2024-10-18,Onion,Chikkaballapur,1141
+2024-10-19,Onion,Chikkaballapur,1123
+2024-10-20,Onion,Chikkaballapur,1122
+2024-10-21,Onion,Chikkaballapur,1124
+2024-10-22,Onion,Chikkaballapur,1106
+2024-10-23,Onion,Chikkaballapur,1127
+2024-10-24,Onion,Chikkaballapur,1122
+2024-10-25,Onion,Chikkaballapur,1113
+2024-10-26,Onion,Chikkaballapur,1121
+2024-10-27,Onion,Chikkaballapur,1092
+2024-10-28,Onion,Chikkaballapur,1099
+2024-10-29,Onion,Chikkaballapur,1107
+2024-10-30,Onion,Chikkaballapur,1102
+2024-10-31,Onion,Chikkaballapur,1117
+2024-11-01,Onion,Chikkaballapur,1144
+2024-11-02,Onion,Chikkaballapur,1163
+2024-11-03,Onion,Chikkaballapur,1147
+2024-11-04,Onion,Chikkaballapur,1150
+2024-11-05,Onion,Chikkaballapur,1161
+2024-11-06,Onion,Chikkaballapur,1185
+2024-11-07,Onion,Chikkaballapur,1198
+2024-11-08,Onion,Chikkaballapur,1216
+2024-11-09,Onion,Chikkaballapur,1225
+2024-11-10,Onion,Chikkaballapur,1205
+2024-11-11,Onion,Chikkaballapur,1177
+2024-11-12,Onion,Chikkaballapur,1205
+2024-11-13,Onion,Chikkaballapur,1180
+2024-11-14,Onion,Chikkaballapur,1158
+2024-11-15,Onion,Chikkaballapur,1133
+2024-11-16,Onion,Chikkaballapur,1111
+2024-11-17,Onion,Chikkaballapur,1119
+2024-11-18,Onion,Chikkaballapur,1119
+2024-11-19,Onion,Chikkaballapur,1120
+2024-11-20,Onion,Chikkaballapur,1130
+2024-11-21,Onion,Chikkaballapur,1149
+2024-11-22,Onion,Chikkaballapur,1130
+2024-11-23,Onion,Chikkaballapur,1107
+2024-11-24,Onion,Chikkaballapur,1084
+2024-11-25,Onion,Chikkaballapur,1103
+2024-11-26,Onion,Chikkaballapur,1100
+2024-11-27,Onion,Chikkaballapur,1089
+2024-11-28,Onion,Chikkaballapur,1105
+2024-11-29,Onion,Chikkaballapur,1133
+2024-10-01,Onion,Chikkamagaluru,1202
+2024-10-02,Onion,Chikkamagaluru,1182
+2024-10-03,Onion,Chikkamagaluru,1171
+2024-10-04,Onion,Chikkamagaluru,1156
+2024-10-05,Onion,Chikkamagaluru,1129
+2024-10-06,Onion,Chikkamagaluru,1104
+2024-10-07,Onion,Chikkamagaluru,1131
+2024-10-08,Onion,Chikkamagaluru,1122
+2024-10-09,Onion,Chikkamagaluru,1117
+2024-10-10,Onion,Chikkamagaluru,1089
+2024-10-11,Onion,Chikkamagaluru,1099
+2024-10-12,Onion,Chikkamagaluru,1128
+2024-10-13,Onion,Chikkamagaluru,1139
+2024-10-14,Onion,Chikkamagaluru,1122
+2024-10-15,Onion,Chikkamagaluru,1102
+2024-10-16,Onion,Chikkamagaluru,1089
+2024-10-17,Onion,Chikkamagaluru,1112
+2024-10-18,Onion,Chikkamagaluru,1093
+2024-10-19,Onion,Chikkamagaluru,1085
+2024-10-20,Onion,Chikkamagaluru,1066
+2024-10-21,Onion,Chikkamagaluru,1048
+2024-10-22,Onion,Chikkamagaluru,1042
+2024-10-23,Onion,Chikkamagaluru,1056
+2024-10-24,Onion,Chikkamagaluru,1076
+2024-10-25,Onion,Chikkamagaluru,1103
+2024-10-26,Onion,Chikkamagaluru,1091
+2024-10-27,Onion,Chikkamagaluru,1115
+2024-10-28,Onion,Chikkamagaluru,1130
+2024-10-29,Onion,Chikkamagaluru,1135
+2024-10-30,Onion,Chikkamagaluru,1149
+2024-10-31,Onion,Chikkamagaluru,1126
+2024-11-01,Onion,Chikkamagaluru,1124
+2024-11-02,Onion,Chikkamagaluru,1148
+2024-11-03,Onion,Chikkamagaluru,1170
+2024-11-04,Onion,Chikkamagaluru,1194
+2024-11-05,Onion,Chikkamagaluru,1195
+2024-11-06,Onion,Chikkamagaluru,1215
+2024-11-07,Onion,Chikkamagaluru,1228
+2024-11-08,Onion,Chikkamagaluru,1215
+2024-11-09,Onion,Chikkamagaluru,1190
+2024-11-10,Onion,Chikkamagaluru,1177
+2024-11-11,Onion,Chikkamagaluru,1165
+2024-11-12,Onion,Chikkamagaluru,1156
+2024-11-13,Onion,Chikkamagaluru,1162
+2024-11-14,Onion,Chikkamagaluru,1163
+2024-11-15,Onion,Chikkamagaluru,1188
+2024-11-16,Onion,Chikkamagaluru,1198
+2024-11-17,Onion,Chikkamagaluru,1226
+2024-11-18,Onion,Chikkamagaluru,1198
+2024-11-19,Onion,Chikkamagaluru,1195
+2024-11-20,Onion,Chikkamagaluru,1174
+2024-11-21,Onion,Chikkamagaluru,1194
+2024-11-22,Onion,Chikkamagaluru,1198
+2024-11-23,Onion,Chikkamagaluru,1196
+2024-11-24,Onion,Chikkamagaluru,1219
+2024-11-25,Onion,Chikkamagaluru,1203
+2024-11-26,Onion,Chikkamagaluru,1205
+2024-11-27,Onion,Chikkamagaluru,1181
+2024-11-28,Onion,Chikkamagaluru,1162
+2024-11-29,Onion,Chikkamagaluru,1180
+2024-10-01,Onion,Chitradurga,1183
+2024-10-02,Onion,Chitradurga,1183
+2024-10-03,Onion,Chitradurga,1210
+2024-10-04,Onion,Chitradurga,1203
+2024-10-05,Onion,Chitradurga,1192
+2024-10-06,Onion,Chitradurga,1198
+2024-10-07,Onion,Chitradurga,1171
+2024-10-08,Onion,Chitradurga,1168
+2024-10-09,Onion,Chitradurga,1181
+2024-10-10,Onion,Chitradurga,1170
+2024-10-11,Onion,Chitradurga,1199
+2024-10-12,Onion,Chitradurga,1192
+2024-10-13,Onion,Chitradurga,1211
+2024-10-14,Onion,Chitradurga,1229
+2024-10-15,Onion,Chitradurga,1249
+2024-10-16,Onion,Chitradurga,1250
+2024-10-17,Onion,Chitradurga,1260
+2024-10-18,Onion,Chitradurga,1265
+2024-10-19,Onion,Chitradurga,1292
+2024-10-20,Onion,Chitradurga,1314
+2024-10-21,Onion,Chitradurga,1317
+2024-10-22,Onion,Chitradurga,1322
+2024-10-23,Onion,Chitradurga,1293
+2024-10-24,Onion,Chitradurga,1277
+2024-10-25,Onion,Chitradurga,1280
+2024-10-26,Onion,Chitradurga,1285
+2024-10-27,Onion,Chitradurga,1260
+2024-10-28,Onion,Chitradurga,1268
+2024-10-29,Onion,Chitradurga,1279
+2024-10-30,Onion,Chitradurga,1299
+2024-10-31,Onion,Chitradurga,1319
+2024-11-01,Onion,Chitradurga,1346
+2024-11-02,Onion,Chitradurga,1369
+2024-11-03,Onion,Chitradurga,1350
+2024-11-04,Onion,Chitradurga,1322
+2024-11-05,Onion,Chitradurga,1336
+2024-11-06,Onion,Chitradurga,1323
+2024-11-07,Onion,Chitradurga,1332
+2024-11-08,Onion,Chitradurga,1322
+2024-11-09,Onion,Chitradurga,1306
+2024-11-10,Onion,Chitradurga,1308
+2024-11-11,Onion,Chitradurga,1312
+2024-11-12,Onion,Chitradurga,1307
+2024-11-13,Onion,Chitradurga,1284
+2024-11-14,Onion,Chitradurga,1289
+2024-11-15,Onion,Chitradurga,1306
+2024-11-16,Onion,Chitradurga,1305
+2024-11-17,Onion,Chitradurga,1297
+2024-11-18,Onion,Chitradurga,1308
+2024-11-19,Onion,Chitradurga,1321
+2024-11-20,Onion,Chitradurga,1304
+2024-11-21,Onion,Chitradurga,1287
+2024-11-22,Onion,Chitradurga,1258
+2024-11-23,Onion,Chitradurga,1282
+2024-11-24,Onion,Chitradurga,1288
+2024-11-25,Onion,Chitradurga,1262
+2024-11-26,Onion,Chitradurga,1269
+2024-11-27,Onion,Chitradurga,1283
+2024-11-28,Onion,Chitradurga,1293
+2024-11-29,Onion,Chitradurga,1316
+2024-10-01,Onion,Dakshina Kannada,1175
+2024-10-02,Onion,Dakshina Kannada,1158
+2024-10-03,Onion,Dakshina Kannada,1183
+2024-10-04,Onion,Dakshina Kannada,1191
+2024-10-05,Onion,Dakshina Kannada,1185
+2024-10-06,Onion,Dakshina Kannada,1174
+2024-10-07,Onion,Dakshina Kannada,1145
+2024-10-08,Onion,Dakshina Kannada,1153
+2024-10-09,Onion,Dakshina Kannada,1128
+2024-10-10,Onion,Dakshina Kannada,1114
+2024-10-11,Onion,Dakshina Kannada,1142
+2024-10-12,Onion,Dakshina Kannada,1136
+2024-10-13,Onion,Dakshina Kannada,1162
+2024-10-14,Onion,Dakshina Kannada,1159
+2024-10-15,Onion,Dakshina Kannada,1130
+2024-10-16,Onion,Dakshina Kannada,1134
+2024-10-17,Onion,Dakshina Kannada,1140
+2024-10-18,Onion,Dakshina Kannada,1114
+2024-10-19,Onion,Dakshina Kannada,1084
+2024-10-20,Onion,Dakshina Kannada,1093
+2024-10-21,Onion,Dakshina Kannada,1074
+2024-10-22,Onion,Dakshina Kannada,1099
+2024-10-23,Onion,Dakshina Kannada,1104
+2024-10-24,Onion,Dakshina Kannada,1118
+2024-10-25,Onion,Dakshina Kannada,1110
+2024-10-26,Onion,Dakshina Kannada,1126
+2024-10-27,Onion,Dakshina Kannada,1126
+2024-10-28,Onion,Dakshina Kannada,1106
+2024-10-29,Onion,Dakshina Kannada,1085
+2024-10-30,Onion,Dakshina Kannada,1057
+2024-10-31,Onion,Dakshina Kannada,1080
+2024-11-01,Onion,Dakshina Kannada,1063
+2024-11-02,Onion,Dakshina Kannada,1048
+2024-11-03,Onion,Dakshina Kannada,1027
+2024-11-04,Onion,Dakshina Kannada,1025
+2024-11-05,Onion,Dakshina Kannada,1004
+2024-11-06,Onion,Dakshina Kannada,985
+2024-11-07,Onion,Dakshina Kannada,984
+2024-11-08,Onion,Dakshina Kannada,994
+2024-11-09,Onion,Dakshina Kannada,964
+2024-11-10,Onion,Dakshina Kannada,938
+2024-11-11,Onion,Dakshina Kannada,927
+2024-11-12,Onion,Dakshina Kannada,904
+2024-11-13,Onion,Dakshina Kannada,916
+2024-11-14,Onion,Dakshina Kannada,897
+2024-11-15,Onion,Dakshina Kannada,867
+2024-11-16,Onion,Dakshina Kannada,893
+2024-11-17,Onion,Dakshina Kannada,916
+2024-11-18,Onion,Dakshina Kannada,905
+2024-11-19,Onion,Dakshina Kannada,902
+2024-11-20,Onion,Dakshina Kannada,928
+2024-11-21,Onion,Dakshina Kannada,940
+2024-11-22,Onion,Dakshina Kannada,946
+2024-11-23,Onion,Dakshina Kannada,962
+2024-11-24,Onion,Dakshina Kannada,968
+2024-11-25,Onion,Dakshina Kannada,949
+2024-11-26,Onion,Dakshina Kannada,955
+2024-11-27,Onion,Dakshina Kannada,973
+2024-11-28,Onion,Dakshina Kannada,991
+2024-11-29,Onion,Dakshina Kannada,1016
+2024-10-01,Onion,Davanagere,1168
+2024-10-02,Onion,Davanagere,1165
+2024-10-03,Onion,Davanagere,1181
+2024-10-04,Onion,Davanagere,1165
+2024-10-05,Onion,Davanagere,1140
+2024-10-06,Onion,Davanagere,1153
+2024-10-07,Onion,Davanagere,1181
+2024-10-08,Onion,Davanagere,1170
+2024-10-09,Onion,Davanagere,1189
+2024-10-10,Onion,Davanagere,1172
+2024-10-11,Onion,Davanagere,1143
+2024-10-12,Onion,Davanagere,1121
+2024-10-13,Onion,Davanagere,1127
+2024-10-14,Onion,Davanagere,1116
+2024-10-15,Onion,Davanagere,1111
+2024-10-16,Onion,Davanagere,1109
+2024-10-17,Onion,Davanagere,1079
+2024-10-18,Onion,Davanagere,1103
+2024-10-19,Onion,Davanagere,1107
+2024-10-20,Onion,Davanagere,1082
+2024-10-21,Onion,Davanagere,1088
+2024-10-22,Onion,Davanagere,1110
+2024-10-23,Onion,Davanagere,1138
+2024-10-24,Onion,Davanagere,1112
+2024-10-25,Onion,Davanagere,1114
+2024-10-26,Onion,Davanagere,1132
+2024-10-27,Onion,Davanagere,1152
+2024-10-28,Onion,Davanagere,1135
+2024-10-29,Onion,Davanagere,1116
+2024-10-30,Onion,Davanagere,1127
+2024-10-31,Onion,Davanagere,1116
+2024-11-01,Onion,Davanagere,1138
+2024-11-02,Onion,Davanagere,1157
+2024-11-03,Onion,Davanagere,1150
+2024-11-04,Onion,Davanagere,1178
+2024-11-05,Onion,Davanagere,1190
+2024-11-06,Onion,Davanagere,1193
+2024-11-07,Onion,Davanagere,1187
+2024-11-08,Onion,Davanagere,1206
+2024-11-09,Onion,Davanagere,1204
+2024-11-10,Onion,Davanagere,1230
+2024-11-11,Onion,Davanagere,1238
+2024-11-12,Onion,Davanagere,1238
+2024-11-13,Onion,Davanagere,1263
+2024-11-14,Onion,Davanagere,1279
+2024-11-15,Onion,Davanagere,1291
+2024-11-16,Onion,Davanagere,1310
+2024-11-17,Onion,Davanagere,1302
+2024-11-18,Onion,Davanagere,1315
+2024-11-19,Onion,Davanagere,1322
+2024-11-20,Onion,Davanagere,1311
+2024-11-21,Onion,Davanagere,1303
+2024-11-22,Onion,Davanagere,1317
+2024-11-23,Onion,Davanagere,1338
+2024-11-24,Onion,Davanagere,1323
+2024-11-25,Onion,Davanagere,1342
+2024-11-26,Onion,Davanagere,1353
+2024-11-27,Onion,Davanagere,1382
+2024-11-28,Onion,Davanagere,1406
+2024-11-29,Onion,Davanagere,1383
+2024-10-01,Onion,Dharwad,1154
+2024-10-02,Onion,Dharwad,1178
+2024-10-03,Onion,Dharwad,1155
+2024-10-04,Onion,Dharwad,1153
+2024-10-05,Onion,Dharwad,1154
+2024-10-06,Onion,Dharwad,1161
+2024-10-07,Onion,Dharwad,1135
+2024-10-08,Onion,Dharwad,1151
+2024-10-09,Onion,Dharwad,1142
+2024-10-10,Onion,Dharwad,1158
+2024-10-11,Onion,Dharwad,1161
+2024-10-12,Onion,Dharwad,1131
+2024-10-13,Onion,Dharwad,1155
+2024-10-14,Onion,Dharwad,1179
+2024-10-15,Onion,Dharwad,1174
+2024-10-16,Onion,Dharwad,1186
+2024-10-17,Onion,Dharwad,1165
+2024-10-18,Onion,Dharwad,1164
+2024-10-19,Onion,Dharwad,1183
+2024-10-20,Onion,Dharwad,1170
+2024-10-21,Onion,Dharwad,1156
+2024-10-22,Onion,Dharwad,1151
+2024-10-23,Onion,Dharwad,1128
+2024-10-24,Onion,Dharwad,1144
+2024-10-25,Onion,Dharwad,1153
+2024-10-26,Onion,Dharwad,1171
+2024-10-27,Onion,Dharwad,1152
+2024-10-28,Onion,Dharwad,1148
+2024-10-29,Onion,Dharwad,1125
+2024-10-30,Onion,Dharwad,1119
+2024-10-31,Onion,Dharwad,1134
+2024-11-01,Onion,Dharwad,1107
+2024-11-02,Onion,Dharwad,1109
+2024-11-03,Onion,Dharwad,1079
+2024-11-04,Onion,Dharwad,1067
+2024-11-05,Onion,Dharwad,1067
+2024-11-06,Onion,Dharwad,1052
+2024-11-07,Onion,Dharwad,1035
+2024-11-08,Onion,Dharwad,1057
+2024-11-09,Onion,Dharwad,1074
+2024-11-10,Onion,Dharwad,1048
+2024-11-11,Onion,Dharwad,1058
+2024-11-12,Onion,Dharwad,1053
+2024-11-13,Onion,Dharwad,1050
+2024-11-14,Onion,Dharwad,1021
+2024-11-15,Onion,Dharwad,1040
+2024-11-16,Onion,Dharwad,1015
+2024-11-17,Onion,Dharwad,993
+2024-11-18,Onion,Dharwad,995
+2024-11-19,Onion,Dharwad,1005
+2024-11-20,Onion,Dharwad,999
+2024-11-21,Onion,Dharwad,1016
+2024-11-22,Onion,Dharwad,998
+2024-11-23,Onion,Dharwad,976
+2024-11-24,Onion,Dharwad,998
+2024-11-25,Onion,Dharwad,980
+2024-11-26,Onion,Dharwad,980
+2024-11-27,Onion,Dharwad,990
+2024-11-28,Onion,Dharwad,970
+2024-11-29,Onion,Dharwad,943
+2024-10-01,Onion,Gadag,1204
+2024-10-02,Onion,Gadag,1219
+2024-10-03,Onion,Gadag,1192
+2024-10-04,Onion,Gadag,1199
+2024-10-05,Onion,Gadag,1187
+2024-10-06,Onion,Gadag,1162
+2024-10-07,Onion,Gadag,1165
+2024-10-08,Onion,Gadag,1152
+2024-10-09,Onion,Gadag,1134
+2024-10-10,Onion,Gadag,1144
+2024-10-11,Onion,Gadag,1136
+2024-10-12,Onion,Gadag,1124
+2024-10-13,Onion,Gadag,1138
+2024-10-14,Onion,Gadag,1118
+2024-10-15,Onion,Gadag,1088
+2024-10-16,Onion,Gadag,1081
+2024-10-17,Onion,Gadag,1104
+2024-10-18,Onion,Gadag,1080
+2024-10-19,Onion,Gadag,1074
+2024-10-20,Onion,Gadag,1064
+2024-10-21,Onion,Gadag,1048
+2024-10-22,Onion,Gadag,1018
+2024-10-23,Onion,Gadag,999
+2024-10-24,Onion,Gadag,1026
+2024-10-25,Onion,Gadag,1002
+2024-10-26,Onion,Gadag,986
+2024-10-27,Onion,Gadag,976
+2024-10-28,Onion,Gadag,964
+2024-10-29,Onion,Gadag,993
+2024-10-30,Onion,Gadag,991
+2024-10-31,Onion,Gadag,985
+2024-11-01,Onion,Gadag,987
+2024-11-02,Onion,Gadag,1005
+2024-11-03,Onion,Gadag,1006
+2024-11-04,Onion,Gadag,1024
+2024-11-05,Onion,Gadag,1028
+2024-11-06,Onion,Gadag,1041
+2024-11-07,Onion,Gadag,1048
+2024-11-08,Onion,Gadag,1043
+2024-11-09,Onion,Gadag,1023
+2024-11-10,Onion,Gadag,1027
+2024-11-11,Onion,Gadag,1004
+2024-11-12,Onion,Gadag,1019
+2024-11-13,Onion,Gadag,1002
+2024-11-14,Onion,Gadag,981
+2024-11-15,Onion,Gadag,952
+2024-11-16,Onion,Gadag,967
+2024-11-17,Onion,Gadag,945
+2024-11-18,Onion,Gadag,917
+2024-11-19,Onion,Gadag,907
+2024-11-20,Onion,Gadag,902
+2024-11-21,Onion,Gadag,879
+2024-11-22,Onion,Gadag,896
+2024-11-23,Onion,Gadag,867
+2024-11-24,Onion,Gadag,842
+2024-11-25,Onion,Gadag,839
+2024-11-26,Onion,Gadag,861
+2024-11-27,Onion,Gadag,859
+2024-11-28,Onion,Gadag,854
+2024-11-29,Onion,Gadag,848
+2024-10-01,Onion,Hassan,1085
+2024-10-02,Onion,Hassan,1088
+2024-10-03,Onion,Hassan,1105
+2024-10-04,Onion,Hassan,1111
+2024-10-05,Onion,Hassan,1095
+2024-10-06,Onion,Hassan,1108
+2024-10-07,Onion,Hassan,1113
+2024-10-08,Onion,Hassan,1097
+2024-10-09,Onion,Hassan,1109
+2024-10-10,Onion,Hassan,1126
+2024-10-11,Onion,Hassan,1118
+2024-10-12,Onion,Hassan,1093
+2024-10-13,Onion,Hassan,1108
+2024-10-14,Onion,Hassan,1127
+2024-10-15,Onion,Hassan,1140
+2024-10-16,Onion,Hassan,1168
+2024-10-17,Onion,Hassan,1180
+2024-10-18,Onion,Hassan,1194
+2024-10-19,Onion,Hassan,1184
+2024-10-20,Onion,Hassan,1176
+2024-10-21,Onion,Hassan,1188
+2024-10-22,Onion,Hassan,1212
+2024-10-23,Onion,Hassan,1197
+2024-10-24,Onion,Hassan,1213
+2024-10-25,Onion,Hassan,1235
+2024-10-26,Onion,Hassan,1264
+2024-10-27,Onion,Hassan,1248
+2024-10-28,Onion,Hassan,1242
+2024-10-29,Onion,Hassan,1247
+2024-10-30,Onion,Hassan,1227
+2024-10-31,Onion,Hassan,1247
+2024-11-01,Onion,Hassan,1231
+2024-11-02,Onion,Hassan,1204
+2024-11-03,Onion,Hassan,1194
+2024-11-04,Onion,Hassan,1176
+2024-11-05,Onion,Hassan,1167
+2024-11-06,Onion,Hassan,1155
+2024-11-07,Onion,Hassan,1158
+2024-11-08,Onion,Hassan,1141
+2024-11-09,Onion,Hassan,1114
+2024-11-10,Onion,Hassan,1131
+2024-11-11,Onion,Hassan,1153
+2024-11-12,Onion,Hassan,1174
+2024-11-13,Onion,Hassan,1189
+2024-11-14,Onion,Hassan,1185
+2024-11-15,Onion,Hassan,1183
+2024-11-16,Onion,Hassan,1199
+2024-11-17,Onion,Hassan,1196
+2024-11-18,Onion,Hassan,1200
+2024-11-19,Onion,Hassan,1177
+2024-11-20,Onion,Hassan,1162
+2024-11-21,Onion,Hassan,1173
+2024-11-22,Onion,Hassan,1178
+2024-11-23,Onion,Hassan,1177
+2024-11-24,Onion,Hassan,1164
+2024-11-25,Onion,Hassan,1135
+2024-11-26,Onion,Hassan,1153
+2024-11-27,Onion,Hassan,1135
+2024-11-28,Onion,Hassan,1108
+2024-11-29,Onion,Hassan,1103
+2024-10-01,Onion,Haveri,1187
+2024-10-02,Onion,Haveri,1167
+2024-10-03,Onion,Haveri,1143
+2024-10-04,Onion,Haveri,1143
+2024-10-05,Onion,Haveri,1156
+2024-10-06,Onion,Haveri,1135
+2024-10-07,Onion,Haveri,1143
+2024-10-08,Onion,Haveri,1125
+2024-10-09,Onion,Haveri,1125
+2024-10-10,Onion,Haveri,1101
+2024-10-11,Onion,Haveri,1126
+2024-10-12,Onion,Haveri,1144
+2024-10-13,Onion,Haveri,1155
+2024-10-14,Onion,Haveri,1166
+2024-10-15,Onion,Haveri,1191
+2024-10-16,Onion,Haveri,1196
+2024-10-17,Onion,Haveri,1185
+2024-10-18,Onion,Haveri,1158
+2024-10-19,Onion,Haveri,1181
+2024-10-20,Onion,Haveri,1157
+2024-10-21,Onion,Haveri,1180
+2024-10-22,Onion,Haveri,1150
+2024-10-23,Onion,Haveri,1163
+2024-10-24,Onion,Haveri,1188
+2024-10-25,Onion,Haveri,1202
+2024-10-26,Onion,Haveri,1213
+2024-10-27,Onion,Haveri,1229
+2024-10-28,Onion,Haveri,1257
+2024-10-29,Onion,Haveri,1239
+2024-10-30,Onion,Haveri,1263
+2024-10-31,Onion,Haveri,1254
+2024-11-01,Onion,Haveri,1277
+2024-11-02,Onion,Haveri,1267
+2024-11-03,Onion,Haveri,1258
+2024-11-04,Onion,Haveri,1255
+2024-11-05,Onion,Haveri,1233
+2024-11-06,Onion,Haveri,1228
+2024-11-07,Onion,Haveri,1206
+2024-11-08,Onion,Haveri,1190
+2024-11-09,Onion,Haveri,1169
+2024-11-10,Onion,Haveri,1162
+2024-11-11,Onion,Haveri,1189
+2024-11-12,Onion,Haveri,1215
+2024-11-13,Onion,Haveri,1226
+2024-11-14,Onion,Haveri,1203
+2024-11-15,Onion,Haveri,1196
+2024-11-16,Onion,Haveri,1181
+2024-11-17,Onion,Haveri,1199
+2024-11-18,Onion,Haveri,1194
+2024-11-19,Onion,Haveri,1190
+2024-11-20,Onion,Haveri,1196
+2024-11-21,Onion,Haveri,1169
+2024-11-22,Onion,Haveri,1188
+2024-11-23,Onion,Haveri,1181
+2024-11-24,Onion,Haveri,1169
+2024-11-25,Onion,Haveri,1174
+2024-11-26,Onion,Haveri,1203
+2024-11-27,Onion,Haveri,1211
+2024-11-28,Onion,Haveri,1190
+2024-11-29,Onion,Haveri,1184
+2024-10-01,Onion,Kalaburagi,1233
+2024-10-02,Onion,Kalaburagi,1238
+2024-10-03,Onion,Kalaburagi,1217
+2024-10-04,Onion,Kalaburagi,1219
+2024-10-05,Onion,Kalaburagi,1243
+2024-10-06,Onion,Kalaburagi,1262
+2024-10-07,Onion,Kalaburagi,1236
+2024-10-08,Onion,Kalaburagi,1252
+2024-10-09,Onion,Kalaburagi,1270
+2024-10-10,Onion,Kalaburagi,1274
+2024-10-11,Onion,Kalaburagi,1287
+2024-10-12,Onion,Kalaburagi,1290
+2024-10-13,Onion,Kalaburagi,1292
+2024-10-14,Onion,Kalaburagi,1316
+2024-10-15,Onion,Kalaburagi,1306
+2024-10-16,Onion,Kalaburagi,1292
+2024-10-17,Onion,Kalaburagi,1283
+2024-10-18,Onion,Kalaburagi,1300
+2024-10-19,Onion,Kalaburagi,1306
+2024-10-20,Onion,Kalaburagi,1290
+2024-10-21,Onion,Kalaburagi,1294
+2024-10-22,Onion,Kalaburagi,1291
+2024-10-23,Onion,Kalaburagi,1267
+2024-10-24,Onion,Kalaburagi,1268
+2024-10-25,Onion,Kalaburagi,1248
+2024-10-26,Onion,Kalaburagi,1227
+2024-10-27,Onion,Kalaburagi,1205
+2024-10-28,Onion,Kalaburagi,1188
+2024-10-29,Onion,Kalaburagi,1170
+2024-10-30,Onion,Kalaburagi,1196
+2024-10-31,Onion,Kalaburagi,1190
+2024-11-01,Onion,Kalaburagi,1161
+2024-11-02,Onion,Kalaburagi,1165
+2024-11-03,Onion,Kalaburagi,1141
+2024-11-04,Onion,Kalaburagi,1131
+2024-11-05,Onion,Kalaburagi,1118
+2024-11-06,Onion,Kalaburagi,1090
+2024-11-07,Onion,Kalaburagi,1101
+2024-11-08,Onion,Kalaburagi,1124
+2024-11-09,Onion,Kalaburagi,1132
+2024-11-10,Onion,Kalaburagi,1142
+2024-11-11,Onion,Kalaburagi,1160
+2024-11-12,Onion,Kalaburagi,1140
+2024-11-13,Onion,Kalaburagi,1148
+2024-11-14,Onion,Kalaburagi,1141
+2024-11-15,Onion,Kalaburagi,1170
+2024-11-16,Onion,Kalaburagi,1185
+2024-11-17,Onion,Kalaburagi,1173
+2024-11-18,Onion,Kalaburagi,1146
+2024-11-19,Onion,Kalaburagi,1141
+2024-11-20,Onion,Kalaburagi,1148
+2024-11-21,Onion,Kalaburagi,1159
+2024-11-22,Onion,Kalaburagi,1160
+2024-11-23,Onion,Kalaburagi,1168
+2024-11-24,Onion,Kalaburagi,1182
+2024-11-25,Onion,Kalaburagi,1197
+2024-11-26,Onion,Kalaburagi,1202
+2024-11-27,Onion,Kalaburagi,1211
+2024-11-28,Onion,Kalaburagi,1217
+2024-11-29,Onion,Kalaburagi,1219
+2024-10-01,Onion,Kodagu,1235
+2024-10-02,Onion,Kodagu,1213
+2024-10-03,Onion,Kodagu,1190
+2024-10-04,Onion,Kodagu,1192
+2024-10-05,Onion,Kodagu,1220
+2024-10-06,Onion,Kodagu,1195
+2024-10-07,Onion,Kodagu,1205
+2024-10-08,Onion,Kodagu,1213
+2024-10-09,Onion,Kodagu,1186
+2024-10-10,Onion,Kodagu,1168
+2024-10-11,Onion,Kodagu,1186
+2024-10-12,Onion,Kodagu,1215
+2024-10-13,Onion,Kodagu,1186
+2024-10-14,Onion,Kodagu,1215
+2024-10-15,Onion,Kodagu,1189
+2024-10-16,Onion,Kodagu,1202
+2024-10-17,Onion,Kodagu,1198
+2024-10-18,Onion,Kodagu,1199
+2024-10-19,Onion,Kodagu,1189
+2024-10-20,Onion,Kodagu,1166
+2024-10-21,Onion,Kodagu,1173
+2024-10-22,Onion,Kodagu,1150
+2024-10-23,Onion,Kodagu,1169
+2024-10-24,Onion,Kodagu,1141
+2024-10-25,Onion,Kodagu,1164
+2024-10-26,Onion,Kodagu,1177
+2024-10-27,Onion,Kodagu,1204
+2024-10-28,Onion,Kodagu,1176
+2024-10-29,Onion,Kodagu,1167
+2024-10-30,Onion,Kodagu,1142
+2024-10-31,Onion,Kodagu,1113
+2024-11-01,Onion,Kodagu,1105
+2024-11-02,Onion,Kodagu,1118
+2024-11-03,Onion,Kodagu,1089
+2024-11-04,Onion,Kodagu,1096
+2024-11-05,Onion,Kodagu,1082
+2024-11-06,Onion,Kodagu,1086
+2024-11-07,Onion,Kodagu,1089
+2024-11-08,Onion,Kodagu,1081
+2024-11-09,Onion,Kodagu,1080
+2024-11-10,Onion,Kodagu,1101
+2024-11-11,Onion,Kodagu,1078
+2024-11-12,Onion,Kodagu,1069
+2024-11-13,Onion,Kodagu,1082
+2024-11-14,Onion,Kodagu,1109
+2024-11-15,Onion,Kodagu,1114
+2024-11-16,Onion,Kodagu,1088
+2024-11-17,Onion,Kodagu,1070
+2024-11-18,Onion,Kodagu,1068
+2024-11-19,Onion,Kodagu,1068
+2024-11-20,Onion,Kodagu,1084
+2024-11-21,Onion,Kodagu,1110
+2024-11-22,Onion,Kodagu,1134
+2024-11-23,Onion,Kodagu,1119
+2024-11-24,Onion,Kodagu,1130
+2024-11-25,Onion,Kodagu,1129
+2024-11-26,Onion,Kodagu,1155
+2024-11-27,Onion,Kodagu,1179
+2024-11-28,Onion,Kodagu,1164
+2024-11-29,Onion,Kodagu,1145
+2024-10-01,Onion,Kolar,1229
+2024-10-02,Onion,Kolar,1210
+2024-10-03,Onion,Kolar,1187
+2024-10-04,Onion,Kolar,1176
+2024-10-05,Onion,Kolar,1148
+2024-10-06,Onion,Kolar,1133
+2024-10-07,Onion,Kolar,1132
+2024-10-08,Onion,Kolar,1146
+2024-10-09,Onion,Kolar,1138
+2024-10-10,Onion,Kolar,1135
+2024-10-11,Onion,Kolar,1155
+2024-10-12,Onion,Kolar,1164
+2024-10-13,Onion,Kolar,1187
+2024-10-14,Onion,Kolar,1161
+2024-10-15,Onion,Kolar,1150
+2024-10-16,Onion,Kolar,1159
+2024-10-17,Onion,Kolar,1184
+2024-10-18,Onion,Kolar,1197
+2024-10-19,Onion,Kolar,1167
+2024-10-20,Onion,Kolar,1193
+2024-10-21,Onion,Kolar,1192
+2024-10-22,Onion,Kolar,1182
+2024-10-23,Onion,Kolar,1171
+2024-10-24,Onion,Kolar,1146
+2024-10-25,Onion,Kolar,1137
+2024-10-26,Onion,Kolar,1124
+2024-10-27,Onion,Kolar,1101
+2024-10-28,Onion,Kolar,1109
+2024-10-29,Onion,Kolar,1110
+2024-10-30,Onion,Kolar,1112
+2024-10-31,Onion,Kolar,1134
+2024-11-01,Onion,Kolar,1119
+2024-11-02,Onion,Kolar,1100
+2024-11-03,Onion,Kolar,1107
+2024-11-04,Onion,Kolar,1128
+2024-11-05,Onion,Kolar,1131
+2024-11-06,Onion,Kolar,1114
+2024-11-07,Onion,Kolar,1119
+2024-11-08,Onion,Kolar,1121
+2024-11-09,Onion,Kolar,1113
+2024-11-10,Onion,Kolar,1132
+2024-11-11,Onion,Kolar,1146
+2024-11-12,Onion,Kolar,1117
+2024-11-13,Onion,Kolar,1127
+2024-11-14,Onion,Kolar,1117
+2024-11-15,Onion,Kolar,1088
+2024-11-16,Onion,Kolar,1084
+2024-11-17,Onion,Kolar,1110
+2024-11-18,Onion,Kolar,1088
+2024-11-19,Onion,Kolar,1058
+2024-11-20,Onion,Kolar,1038
+2024-11-21,Onion,Kolar,1010
+2024-11-22,Onion,Kolar,1031
+2024-11-23,Onion,Kolar,1023
+2024-11-24,Onion,Kolar,1018
+2024-11-25,Onion,Kolar,991
+2024-11-26,Onion,Kolar,978
+2024-11-27,Onion,Kolar,1002
+2024-11-28,Onion,Kolar,977
+2024-11-29,Onion,Kolar,981
+2024-10-01,Onion,Koppal,1261
+2024-10-02,Onion,Koppal,1245
+2024-10-03,Onion,Koppal,1236
+2024-10-04,Onion,Koppal,1265
+2024-10-05,Onion,Koppal,1271
+2024-10-06,Onion,Koppal,1292
+2024-10-07,Onion,Koppal,1303
+2024-10-08,Onion,Koppal,1284
+2024-10-09,Onion,Koppal,1300
+2024-10-10,Onion,Koppal,1318
+2024-10-11,Onion,Koppal,1329
+2024-10-12,Onion,Koppal,1336
+2024-10-13,Onion,Koppal,1323
+2024-10-14,Onion,Koppal,1337
+2024-10-15,Onion,Koppal,1341
+2024-10-16,Onion,Koppal,1340
+2024-10-17,Onion,Koppal,1333
+2024-10-18,Onion,Koppal,1344
+2024-10-19,Onion,Koppal,1343
+2024-10-20,Onion,Koppal,1326
+2024-10-21,Onion,Koppal,1301
+2024-10-22,Onion,Koppal,1273
+2024-10-23,Onion,Koppal,1258
+2024-10-24,Onion,Koppal,1234
+2024-10-25,Onion,Koppal,1255
+2024-10-26,Onion,Koppal,1238
+2024-10-27,Onion,Koppal,1216
+2024-10-28,Onion,Koppal,1200
+2024-10-29,Onion,Koppal,1190
+2024-10-30,Onion,Koppal,1194
+2024-10-31,Onion,Koppal,1165
+2024-11-01,Onion,Koppal,1161
+2024-11-02,Onion,Koppal,1132
+2024-11-03,Onion,Koppal,1136
+2024-11-04,Onion,Koppal,1123
+2024-11-05,Onion,Koppal,1106
+2024-11-06,Onion,Koppal,1095
+2024-11-07,Onion,Koppal,1082
+2024-11-08,Onion,Koppal,1061
+2024-11-09,Onion,Koppal,1055
+2024-11-10,Onion,Koppal,1026
+2024-11-11,Onion,Koppal,1020
+2024-11-12,Onion,Koppal,1043
+2024-11-13,Onion,Koppal,1045
+2024-11-14,Onion,Koppal,1050
+2024-11-15,Onion,Koppal,1050
+2024-11-16,Onion,Koppal,1033
+2024-11-17,Onion,Koppal,1003
+2024-11-18,Onion,Koppal,1018
+2024-11-19,Onion,Koppal,1003
+2024-11-20,Onion,Koppal,1026
+2024-11-21,Onion,Koppal,1041
+2024-11-22,Onion,Koppal,1062
+2024-11-23,Onion,Koppal,1034
+2024-11-24,Onion,Koppal,1038
+2024-11-25,Onion,Koppal,1048
+2024-11-26,Onion,Koppal,1023
+2024-11-27,Onion,Koppal,1017
+2024-11-28,Onion,Koppal,999
+2024-11-29,Onion,Koppal,1021
+2024-10-01,Onion,Mandya,1225
+2024-10-02,Onion,Mandya,1228
+2024-10-03,Onion,Mandya,1201
+2024-10-04,Onion,Mandya,1195
+2024-10-05,Onion,Mandya,1179
+2024-10-06,Onion,Mandya,1152
+2024-10-07,Onion,Mandya,1166
+2024-10-08,Onion,Mandya,1195
+2024-10-09,Onion,Mandya,1176
+2024-10-10,Onion,Mandya,1177
+2024-10-11,Onion,Mandya,1178
+2024-10-12,Onion,Mandya,1175
+2024-10-13,Onion,Mandya,1157
+2024-10-14,Onion,Mandya,1157
+2024-10-15,Onion,Mandya,1140
+2024-10-16,Onion,Mandya,1129
+2024-10-17,Onion,Mandya,1116
+2024-10-18,Onion,Mandya,1114
+2024-10-19,Onion,Mandya,1143
+2024-10-20,Onion,Mandya,1118
+2024-10-21,Onion,Mandya,1119
+2024-10-22,Onion,Mandya,1117
+2024-10-23,Onion,Mandya,1129
+2024-10-24,Onion,Mandya,1100
+2024-10-25,Onion,Mandya,1129
+2024-10-26,Onion,Mandya,1121
+2024-10-27,Onion,Mandya,1109
+2024-10-28,Onion,Mandya,1109
+2024-10-29,Onion,Mandya,1129
+2024-10-30,Onion,Mandya,1103
+2024-10-31,Onion,Mandya,1091
+2024-11-01,Onion,Mandya,1094
+2024-11-02,Onion,Mandya,1073
+2024-11-03,Onion,Mandya,1067
+2024-11-04,Onion,Mandya,1038
+2024-11-05,Onion,Mandya,1018
+2024-11-06,Onion,Mandya,1037
+2024-11-07,Onion,Mandya,1037
+2024-11-08,Onion,Mandya,1062
+2024-11-09,Onion,Mandya,1046
+2024-11-10,Onion,Mandya,1024
+2024-11-11,Onion,Mandya,1016
+2024-11-12,Onion,Mandya,1004
+2024-11-13,Onion,Mandya,982
+2024-11-14,Onion,Mandya,986
+2024-11-15,Onion,Mandya,976
+2024-11-16,Onion,Mandya,954
+2024-11-17,Onion,Mandya,951
+2024-11-18,Onion,Mandya,966
+2024-11-19,Onion,Mandya,986
+2024-11-20,Onion,Mandya,962
+2024-11-21,Onion,Mandya,947
+2024-11-22,Onion,Mandya,932
+2024-11-23,Onion,Mandya,961
+2024-11-24,Onion,Mandya,963
+2024-11-25,Onion,Mandya,936
+2024-11-26,Onion,Mandya,909
+2024-11-27,Onion,Mandya,917
+2024-11-28,Onion,Mandya,926
+2024-11-29,Onion,Mandya,912
+2024-10-01,Onion,Mysuru,1208
+2024-10-02,Onion,Mysuru,1237
+2024-10-03,Onion,Mysuru,1258
+2024-10-04,Onion,Mysuru,1256
+2024-10-05,Onion,Mysuru,1277
+2024-10-06,Onion,Mysuru,1282
+2024-10-07,Onion,Mysuru,1311
+2024-10-08,Onion,Mysuru,1318
+2024-10-09,Onion,Mysuru,1326
+2024-10-10,Onion,Mysuru,1345
+2024-10-11,Onion,Mysuru,1351
+2024-10-12,Onion,Mysuru,1372
+2024-10-13,Onion,Mysuru,1376
+2024-10-14,Onion,Mysuru,1352
+2024-10-15,Onion,Mysuru,1348
+2024-10-16,Onion,Mysuru,1345
+2024-10-17,Onion,Mysuru,1336
+2024-10-18,Onion,Mysuru,1319
+2024-10-19,Onion,Mysuru,1295
+2024-10-20,Onion,Mysuru,1301
+2024-10-21,Onion,Mysuru,1292
+2024-10-22,Onion,Mysuru,1266
+2024-10-23,Onion,Mysuru,1290
+2024-10-24,Onion,Mysuru,1261
+2024-10-25,Onion,Mysuru,1257
+2024-10-26,Onion,Mysuru,1247
+2024-10-27,Onion,Mysuru,1270
+2024-10-28,Onion,Mysuru,1277
+2024-10-29,Onion,Mysuru,1261
+2024-10-30,Onion,Mysuru,1251
+2024-10-31,Onion,Mysuru,1230
+2024-11-01,Onion,Mysuru,1222
+2024-11-02,Onion,Mysuru,1249
+2024-11-03,Onion,Mysuru,1274
+2024-11-04,Onion,Mysuru,1282
+2024-11-05,Onion,Mysuru,1256
+2024-11-06,Onion,Mysuru,1226
+2024-11-07,Onion,Mysuru,1208
+2024-11-08,Onion,Mysuru,1198
+2024-11-09,Onion,Mysuru,1193
+2024-11-10,Onion,Mysuru,1212
+2024-11-11,Onion,Mysuru,1226
+2024-11-12,Onion,Mysuru,1216
+2024-11-13,Onion,Mysuru,1238
+2024-11-14,Onion,Mysuru,1225
+2024-11-15,Onion,Mysuru,1231
+2024-11-16,Onion,Mysuru,1245
+2024-11-17,Onion,Mysuru,1246
+2024-11-18,Onion,Mysuru,1251
+2024-11-19,Onion,Mysuru,1237
+2024-11-20,Onion,Mysuru,1241
+2024-11-21,Onion,Mysuru,1259
+2024-11-22,Onion,Mysuru,1288
+2024-11-23,Onion,Mysuru,1268
+2024-11-24,Onion,Mysuru,1258
+2024-11-25,Onion,Mysuru,1279
+2024-11-26,Onion,Mysuru,1303
+2024-11-27,Onion,Mysuru,1325
+2024-11-28,Onion,Mysuru,1320
+2024-11-29,Onion,Mysuru,1293
+2024-10-01,Onion,Raichur,1154
+2024-10-02,Onion,Raichur,1171
+2024-10-03,Onion,Raichur,1200
+2024-10-04,Onion,Raichur,1187
+2024-10-05,Onion,Raichur,1196
+2024-10-06,Onion,Raichur,1200
+2024-10-07,Onion,Raichur,1210
+2024-10-08,Onion,Raichur,1208
+2024-10-09,Onion,Raichur,1229
+2024-10-10,Onion,Raichur,1227
+2024-10-11,Onion,Raichur,1234
+2024-10-12,Onion,Raichur,1245
+2024-10-13,Onion,Raichur,1235
+2024-10-14,Onion,Raichur,1246
+2024-10-15,Onion,Raichur,1228
+2024-10-16,Onion,Raichur,1246
+2024-10-17,Onion,Raichur,1256
+2024-10-18,Onion,Raichur,1242
+2024-10-19,Onion,Raichur,1267
+2024-10-20,Onion,Raichur,1245
+2024-10-21,Onion,Raichur,1255
+2024-10-22,Onion,Raichur,1225
+2024-10-23,Onion,Raichur,1196
+2024-10-24,Onion,Raichur,1225
+2024-10-25,Onion,Raichur,1242
+2024-10-26,Onion,Raichur,1240
+2024-10-27,Onion,Raichur,1242
+2024-10-28,Onion,Raichur,1221
+2024-10-29,Onion,Raichur,1240
+2024-10-30,Onion,Raichur,1267
+2024-10-31,Onion,Raichur,1296
+2024-11-01,Onion,Raichur,1305
+2024-11-02,Onion,Raichur,1295
+2024-11-03,Onion,Raichur,1292
+2024-11-04,Onion,Raichur,1272
+2024-11-05,Onion,Raichur,1296
+2024-11-06,Onion,Raichur,1299
+2024-11-07,Onion,Raichur,1276
+2024-11-08,Onion,Raichur,1304
+2024-11-09,Onion,Raichur,1295
+2024-11-10,Onion,Raichur,1272
+2024-11-11,Onion,Raichur,1290
+2024-11-12,Onion,Raichur,1274
+2024-11-13,Onion,Raichur,1260
+2024-11-14,Onion,Raichur,1289
+2024-11-15,Onion,Raichur,1281
+2024-11-16,Onion,Raichur,1274
+2024-11-17,Onion,Raichur,1288
+2024-11-18,Onion,Raichur,1276
+2024-11-19,Onion,Raichur,1250
+2024-11-20,Onion,Raichur,1251
+2024-11-21,Onion,Raichur,1264
+2024-11-22,Onion,Raichur,1234
+2024-11-23,Onion,Raichur,1226
+2024-11-24,Onion,Raichur,1232
+2024-11-25,Onion,Raichur,1209
+2024-11-26,Onion,Raichur,1191
+2024-11-27,Onion,Raichur,1168
+2024-11-28,Onion,Raichur,1194
+2024-11-29,Onion,Raichur,1186
+2024-10-01,Onion,Ramanagara,1112
+2024-10-02,Onion,Ramanagara,1126
+2024-10-03,Onion,Ramanagara,1146
+2024-10-04,Onion,Ramanagara,1139
+2024-10-05,Onion,Ramanagara,1143
+2024-10-06,Onion,Ramanagara,1136
+2024-10-07,Onion,Ramanagara,1122
+2024-10-08,Onion,Ramanagara,1096
+2024-10-09,Onion,Ramanagara,1085
+2024-10-10,Onion,Ramanagara,1075
+2024-10-11,Onion,Ramanagara,1084
+2024-10-12,Onion,Ramanagara,1111
+2024-10-13,Onion,Ramanagara,1111
+2024-10-14,Onion,Ramanagara,1126
+2024-10-15,Onion,Ramanagara,1131
+2024-10-16,Onion,Ramanagara,1111
+2024-10-17,Onion,Ramanagara,1132
+2024-10-18,Onion,Ramanagara,1116
+2024-10-19,Onion,Ramanagara,1104
+2024-10-20,Onion,Ramanagara,1080
+2024-10-21,Onion,Ramanagara,1100
+2024-10-22,Onion,Ramanagara,1097
+2024-10-23,Onion,Ramanagara,1117
+2024-10-24,Onion,Ramanagara,1129
+2024-10-25,Onion,Ramanagara,1156
+2024-10-26,Onion,Ramanagara,1130
+2024-10-27,Onion,Ramanagara,1104
+2024-10-28,Onion,Ramanagara,1103
+2024-10-29,Onion,Ramanagara,1126
+2024-10-30,Onion,Ramanagara,1127
+2024-10-31,Onion,Ramanagara,1104
+2024-11-01,Onion,Ramanagara,1083
+2024-11-02,Onion,Ramanagara,1090
+2024-11-03,Onion,Ramanagara,1106
+2024-11-04,Onion,Ramanagara,1107
+2024-11-05,Onion,Ramanagara,1124
+2024-11-06,Onion,Ramanagara,1121
+2024-11-07,Onion,Ramanagara,1107
+2024-11-08,Onion,Ramanagara,1107
+2024-11-09,Onion,Ramanagara,1084
+2024-11-10,Onion,Ramanagara,1093
+2024-11-11,Onion,Ramanagara,1087
+2024-11-12,Onion,Ramanagara,1065
+2024-11-13,Onion,Ramanagara,1036
+2024-11-14,Onion,Ramanagara,1020
+2024-11-15,Onion,Ramanagara,1039
+2024-11-16,Onion,Ramanagara,1011
+2024-11-17,Onion,Ramanagara,1029
+2024-11-18,Onion,Ramanagara,1034
+2024-11-19,Onion,Ramanagara,1007
+2024-11-20,Onion,Ramanagara,990
+2024-11-21,Onion,Ramanagara,1000
+2024-11-22,Onion,Ramanagara,1010
+2024-11-23,Onion,Ramanagara,1004
+2024-11-24,Onion,Ramanagara,1031
+2024-11-25,Onion,Ramanagara,1055
+2024-11-26,Onion,Ramanagara,1074
+2024-11-27,Onion,Ramanagara,1053
+2024-11-28,Onion,Ramanagara,1043
+2024-11-29,Onion,Ramanagara,1048
+2024-10-01,Onion,Shivamogga,1235
+2024-10-02,Onion,Shivamogga,1244
+2024-10-03,Onion,Shivamogga,1215
+2024-10-04,Onion,Shivamogga,1238
+2024-10-05,Onion,Shivamogga,1220
+2024-10-06,Onion,Shivamogga,1242
+2024-10-07,Onion,Shivamogga,1243
+2024-10-08,Onion,Shivamogga,1243
+2024-10-09,Onion,Shivamogga,1228
+2024-10-10,Onion,Shivamogga,1229
+2024-10-11,Onion,Shivamogga,1230
+2024-10-12,Onion,Shivamogga,1259
+2024-10-13,Onion,Shivamogga,1262
+2024-10-14,Onion,Shivamogga,1242
+2024-10-15,Onion,Shivamogga,1221
+2024-10-16,Onion,Shivamogga,1205
+2024-10-17,Onion,Shivamogga,1191
+2024-10-18,Onion,Shivamogga,1200
+2024-10-19,Onion,Shivamogga,1187
+2024-10-20,Onion,Shivamogga,1211
+2024-10-21,Onion,Shivamogga,1189
+2024-10-22,Onion,Shivamogga,1183
+2024-10-23,Onion,Shivamogga,1192
+2024-10-24,Onion,Shivamogga,1220
+2024-10-25,Onion,Shivamogga,1203
+2024-10-26,Onion,Shivamogga,1232
+2024-10-27,Onion,Shivamogga,1259
+2024-10-28,Onion,Shivamogga,1253
+2024-10-29,Onion,Shivamogga,1272
+2024-10-30,Onion,Shivamogga,1263
+2024-10-31,Onion,Shivamogga,1284
+2024-11-01,Onion,Shivamogga,1283
+2024-11-02,Onion,Shivamogga,1272
+2024-11-03,Onion,Shivamogga,1262
+2024-11-04,Onion,Shivamogga,1275
+2024-11-05,Onion,Shivamogga,1276
+2024-11-06,Onion,Shivamogga,1296
+2024-11-07,Onion,Shivamogga,1311
+2024-11-08,Onion,Shivamogga,1329
+2024-11-09,Onion,Shivamogga,1354
+2024-11-10,Onion,Shivamogga,1344
+2024-11-11,Onion,Shivamogga,1348
+2024-11-12,Onion,Shivamogga,1375
+2024-11-13,Onion,Shivamogga,1376
+2024-11-14,Onion,Shivamogga,1375
+2024-11-15,Onion,Shivamogga,1399
+2024-11-16,Onion,Shivamogga,1407
+2024-11-17,Onion,Shivamogga,1425
+2024-11-18,Onion,Shivamogga,1406
+2024-11-19,Onion,Shivamogga,1416
+2024-11-20,Onion,Shivamogga,1432
+2024-11-21,Onion,Shivamogga,1419
+2024-11-22,Onion,Shivamogga,1409
+2024-11-23,Onion,Shivamogga,1391
+2024-11-24,Onion,Shivamogga,1381
+2024-11-25,Onion,Shivamogga,1358
+2024-11-26,Onion,Shivamogga,1373
+2024-11-27,Onion,Shivamogga,1382
+2024-11-28,Onion,Shivamogga,1397
+2024-11-29,Onion,Shivamogga,1373
+2024-10-01,Onion,Tumakuru,1263
+2024-10-02,Onion,Tumakuru,1264
+2024-10-03,Onion,Tumakuru,1244
+2024-10-04,Onion,Tumakuru,1235
+2024-10-05,Onion,Tumakuru,1226
+2024-10-06,Onion,Tumakuru,1238
+2024-10-07,Onion,Tumakuru,1232
+2024-10-08,Onion,Tumakuru,1223
+2024-10-09,Onion,Tumakuru,1220
+2024-10-10,Onion,Tumakuru,1218
+2024-10-11,Onion,Tumakuru,1200
+2024-10-12,Onion,Tumakuru,1187
+2024-10-13,Onion,Tumakuru,1158
+2024-10-14,Onion,Tumakuru,1156
+2024-10-15,Onion,Tumakuru,1146
+2024-10-16,Onion,Tumakuru,1130
+2024-10-17,Onion,Tumakuru,1151
+2024-10-18,Onion,Tumakuru,1147
+2024-10-19,Onion,Tumakuru,1166
+2024-10-20,Onion,Tumakuru,1166
+2024-10-21,Onion,Tumakuru,1150
+2024-10-22,Onion,Tumakuru,1170
+2024-10-23,Onion,Tumakuru,1162
+2024-10-24,Onion,Tumakuru,1155
+2024-10-25,Onion,Tumakuru,1168
+2024-10-26,Onion,Tumakuru,1150
+2024-10-27,Onion,Tumakuru,1141
+2024-10-28,Onion,Tumakuru,1153
+2024-10-29,Onion,Tumakuru,1159
+2024-10-30,Onion,Tumakuru,1161
+2024-10-31,Onion,Tumakuru,1186
+2024-11-01,Onion,Tumakuru,1158
+2024-11-02,Onion,Tumakuru,1181
+2024-11-03,Onion,Tumakuru,1169
+2024-11-04,Onion,Tumakuru,1161
+2024-11-05,Onion,Tumakuru,1159
+2024-11-06,Onion,Tumakuru,1158
+2024-11-07,Onion,Tumakuru,1166
+2024-11-08,Onion,Tumakuru,1179
+2024-11-09,Onion,Tumakuru,1195
+2024-11-10,Onion,Tumakuru,1189
+2024-11-11,Onion,Tumakuru,1195
+2024-11-12,Onion,Tumakuru,1211
+2024-11-13,Onion,Tumakuru,1188
+2024-11-14,Onion,Tumakuru,1199
+2024-11-15,Onion,Tumakuru,1226
+2024-11-16,Onion,Tumakuru,1211
+2024-11-17,Onion,Tumakuru,1188
+2024-11-18,Onion,Tumakuru,1158
+2024-11-19,Onion,Tumakuru,1171
+2024-11-20,Onion,Tumakuru,1145
+2024-11-21,Onion,Tumakuru,1117
+2024-11-22,Onion,Tumakuru,1087
+2024-11-23,Onion,Tumakuru,1060
+2024-11-24,Onion,Tumakuru,1069
+2024-11-25,Onion,Tumakuru,1073
+2024-11-26,Onion,Tumakuru,1074
+2024-11-27,Onion,Tumakuru,1085
+2024-11-28,Onion,Tumakuru,1088
+2024-11-29,Onion,Tumakuru,1100
+2024-10-01,Onion,Udupi,1099
+2024-10-02,Onion,Udupi,1114
+2024-10-03,Onion,Udupi,1122
+2024-10-04,Onion,Udupi,1118
+2024-10-05,Onion,Udupi,1114
+2024-10-06,Onion,Udupi,1085
+2024-10-07,Onion,Udupi,1095
+2024-10-08,Onion,Udupi,1112
+2024-10-09,Onion,Udupi,1094
+2024-10-10,Onion,Udupi,1072
+2024-10-11,Onion,Udupi,1093
+2024-10-12,Onion,Udupi,1098
+2024-10-13,Onion,Udupi,1089
+2024-10-14,Onion,Udupi,1100
+2024-10-15,Onion,Udupi,1095
+2024-10-16,Onion,Udupi,1122
+2024-10-17,Onion,Udupi,1145
+2024-10-18,Onion,Udupi,1126
+2024-10-19,Onion,Udupi,1112
+2024-10-20,Onion,Udupi,1095
+2024-10-21,Onion,Udupi,1078
+2024-10-22,Onion,Udupi,1104
+2024-10-23,Onion,Udupi,1107
+2024-10-24,Onion,Udupi,1129
+2024-10-25,Onion,Udupi,1155
+2024-10-26,Onion,Udupi,1144
+2024-10-27,Onion,Udupi,1124
+2024-10-28,Onion,Udupi,1109
+2024-10-29,Onion,Udupi,1129
+2024-10-30,Onion,Udupi,1129
+2024-10-31,Onion,Udupi,1153
+2024-11-01,Onion,Udupi,1128
+2024-11-02,Onion,Udupi,1153
+2024-11-03,Onion,Udupi,1141
+2024-11-04,Onion,Udupi,1147
+2024-11-05,Onion,Udupi,1174
+2024-11-06,Onion,Udupi,1147
+2024-11-07,Onion,Udupi,1163
+2024-11-08,Onion,Udupi,1136
+2024-11-09,Onion,Udupi,1125
+2024-11-10,Onion,Udupi,1104
+2024-11-11,Onion,Udupi,1097
+2024-11-12,Onion,Udupi,1120
+2024-11-13,Onion,Udupi,1124
+2024-11-14,Onion,Udupi,1119
+2024-11-15,Onion,Udupi,1125
+2024-11-16,Onion,Udupi,1132
+2024-11-17,Onion,Udupi,1122
+2024-11-18,Onion,Udupi,1145
+2024-11-19,Onion,Udupi,1154
+2024-11-20,Onion,Udupi,1162
+2024-11-21,Onion,Udupi,1152
+2024-11-22,Onion,Udupi,1131
+2024-11-23,Onion,Udupi,1138
+2024-11-24,Onion,Udupi,1153
+2024-11-25,Onion,Udupi,1126
+2024-11-26,Onion,Udupi,1155
+2024-11-27,Onion,Udupi,1181
+2024-11-28,Onion,Udupi,1195
+2024-11-29,Onion,Udupi,1184
+2024-10-01,Onion,Uttara Kannada,1140
+2024-10-02,Onion,Uttara Kannada,1116
+2024-10-03,Onion,Uttara Kannada,1089
+2024-10-04,Onion,Uttara Kannada,1087
+2024-10-05,Onion,Uttara Kannada,1070
+2024-10-06,Onion,Uttara Kannada,1042
+2024-10-07,Onion,Uttara Kannada,1035
+2024-10-08,Onion,Uttara Kannada,1041
+2024-10-09,Onion,Uttara Kannada,1026
+2024-10-10,Onion,Uttara Kannada,1053
+2024-10-11,Onion,Uttara Kannada,1077
+2024-10-12,Onion,Uttara Kannada,1098
+2024-10-13,Onion,Uttara Kannada,1071
+2024-10-14,Onion,Uttara Kannada,1096
+2024-10-15,Onion,Uttara Kannada,1089
+2024-10-16,Onion,Uttara Kannada,1092
+2024-10-17,Onion,Uttara Kannada,1091
+2024-10-18,Onion,Uttara Kannada,1078
+2024-10-19,Onion,Uttara Kannada,1066
+2024-10-20,Onion,Uttara Kannada,1066
+2024-10-21,Onion,Uttara Kannada,1095
+2024-10-22,Onion,Uttara Kannada,1124
+2024-10-23,Onion,Uttara Kannada,1112
+2024-10-24,Onion,Uttara Kannada,1130
+2024-10-25,Onion,Uttara Kannada,1145
+2024-10-26,Onion,Uttara Kannada,1133
+2024-10-27,Onion,Uttara Kannada,1124
+2024-10-28,Onion,Uttara Kannada,1117
+2024-10-29,Onion,Uttara Kannada,1131
+2024-10-30,Onion,Uttara Kannada,1112
+2024-10-31,Onion,Uttara Kannada,1111
+2024-11-01,Onion,Uttara Kannada,1138
+2024-11-02,Onion,Uttara Kannada,1145
+2024-11-03,Onion,Uttara Kannada,1167
+2024-11-04,Onion,Uttara Kannada,1167
+2024-11-05,Onion,Uttara Kannada,1172
+2024-11-06,Onion,Uttara Kannada,1160
+2024-11-07,Onion,Uttara Kannada,1177
+2024-11-08,Onion,Uttara Kannada,1191
+2024-11-09,Onion,Uttara Kannada,1196
+2024-11-10,Onion,Uttara Kannada,1195
+2024-11-11,Onion,Uttara Kannada,1219
+2024-11-12,Onion,Uttara Kannada,1237
+2024-11-13,Onion,Uttara Kannada,1261
+2024-11-14,Onion,Uttara Kannada,1263
+2024-11-15,Onion,Uttara Kannada,1250
+2024-11-16,Onion,Uttara Kannada,1271
+2024-11-17,Onion,Uttara Kannada,1289
+2024-11-18,Onion,Uttara Kannada,1317
+2024-11-19,Onion,Uttara Kannada,1314
+2024-11-20,Onion,Uttara Kannada,1342
+2024-11-21,Onion,Uttara Kannada,1358
+2024-11-22,Onion,Uttara Kannada,1338
+2024-11-23,Onion,Uttara Kannada,1364
+2024-11-24,Onion,Uttara Kannada,1393
+2024-11-25,Onion,Uttara Kannada,1416
+2024-11-26,Onion,Uttara Kannada,1430
+2024-11-27,Onion,Uttara Kannada,1432
+2024-11-28,Onion,Uttara Kannada,1418
+2024-11-29,Onion,Uttara Kannada,1393
+2024-10-01,Onion,Vijayapura,1092
+2024-10-02,Onion,Vijayapura,1109
+2024-10-03,Onion,Vijayapura,1125
+2024-10-04,Onion,Vijayapura,1121
+2024-10-05,Onion,Vijayapura,1105
+2024-10-06,Onion,Vijayapura,1080
+2024-10-07,Onion,Vijayapura,1096
+2024-10-08,Onion,Vijayapura,1079
+2024-10-09,Onion,Vijayapura,1108
+2024-10-10,Onion,Vijayapura,1088
+2024-10-11,Onion,Vijayapura,1096
+2024-10-12,Onion,Vijayapura,1074
+2024-10-13,Onion,Vijayapura,1069
+2024-10-14,Onion,Vijayapura,1054
+2024-10-15,Onion,Vijayapura,1028
+2024-10-16,Onion,Vijayapura,1054
+2024-10-17,Onion,Vijayapura,1075
+2024-10-18,Onion,Vijayapura,1054
+2024-10-19,Onion,Vijayapura,1073
+2024-10-20,Onion,Vijayapura,1045
+2024-10-21,Onion,Vijayapura,1027
+2024-10-22,Onion,Vijayapura,1039
+2024-10-23,Onion,Vijayapura,1057
+2024-10-24,Onion,Vijayapura,1056
+2024-10-25,Onion,Vijayapura,1079
+2024-10-26,Onion,Vijayapura,1093
+2024-10-27,Onion,Vijayapura,1068
+2024-10-28,Onion,Vijayapura,1054
+2024-10-29,Onion,Vijayapura,1082
+2024-10-30,Onion,Vijayapura,1096
+2024-10-31,Onion,Vijayapura,1116
+2024-11-01,Onion,Vijayapura,1138
+2024-11-02,Onion,Vijayapura,1126
+2024-11-03,Onion,Vijayapura,1137
+2024-11-04,Onion,Vijayapura,1141
+2024-11-05,Onion,Vijayapura,1156
+2024-11-06,Onion,Vijayapura,1151
+2024-11-07,Onion,Vijayapura,1171
+2024-11-08,Onion,Vijayapura,1145
+2024-11-09,Onion,Vijayapura,1143
+2024-11-10,Onion,Vijayapura,1149
+2024-11-11,Onion,Vijayapura,1138
+2024-11-12,Onion,Vijayapura,1156
+2024-11-13,Onion,Vijayapura,1146
+2024-11-14,Onion,Vijayapura,1125
+2024-11-15,Onion,Vijayapura,1099
+2024-11-16,Onion,Vijayapura,1104
+2024-11-17,Onion,Vijayapura,1079
+2024-11-18,Onion,Vijayapura,1074
+2024-11-19,Onion,Vijayapura,1047
+2024-11-20,Onion,Vijayapura,1055
+2024-11-21,Onion,Vijayapura,1063
+2024-11-22,Onion,Vijayapura,1082
+2024-11-23,Onion,Vijayapura,1086
+2024-11-24,Onion,Vijayapura,1056
+2024-11-25,Onion,Vijayapura,1049
+2024-11-26,Onion,Vijayapura,1075
+2024-11-27,Onion,Vijayapura,1080
+2024-11-28,Onion,Vijayapura,1055
+2024-11-29,Onion,Vijayapura,1065
+2024-10-01,Onion,Yadgir,1296
+2024-10-02,Onion,Yadgir,1325
+2024-10-03,Onion,Yadgir,1338
+2024-10-04,Onion,Yadgir,1367
+2024-10-05,Onion,Yadgir,1393
+2024-10-06,Onion,Yadgir,1393
+2024-10-07,Onion,Yadgir,1382
+2024-10-08,Onion,Yadgir,1375
+2024-10-09,Onion,Yadgir,1369
+2024-10-10,Onion,Yadgir,1374
+2024-10-11,Onion,Yadgir,1364
+2024-10-12,Onion,Yadgir,1363
+2024-10-13,Onion,Yadgir,1356
+2024-10-14,Onion,Yadgir,1369
+2024-10-15,Onion,Yadgir,1380
+2024-10-16,Onion,Yadgir,1379
+2024-10-17,Onion,Yadgir,1370
+2024-10-18,Onion,Yadgir,1367
+2024-10-19,Onion,Yadgir,1343
+2024-10-20,Onion,Yadgir,1347
+2024-10-21,Onion,Yadgir,1371
+2024-10-22,Onion,Yadgir,1368
+2024-10-23,Onion,Yadgir,1351
+2024-10-24,Onion,Yadgir,1376
+2024-10-25,Onion,Yadgir,1355
+2024-10-26,Onion,Yadgir,1340
+2024-10-27,Onion,Yadgir,1325
+2024-10-28,Onion,Yadgir,1348
+2024-10-29,Onion,Yadgir,1348
+2024-10-30,Onion,Yadgir,1359
+2024-10-31,Onion,Yadgir,1353
+2024-11-01,Onion,Yadgir,1335
+2024-11-02,Onion,Yadgir,1310
+2024-11-03,Onion,Yadgir,1323
+2024-11-04,Onion,Yadgir,1301
+2024-11-05,Onion,Yadgir,1315
+2024-11-06,Onion,Yadgir,1320
+2024-11-07,Onion,Yadgir,1345
+2024-11-08,Onion,Yadgir,1357
+2024-11-09,Onion,Yadgir,1346
+2024-11-10,Onion,Yadgir,1333
+2024-11-11,Onion,Yadgir,1360
+2024-11-12,Onion,Yadgir,1372
+2024-11-13,Onion,Yadgir,1398
+2024-11-14,Onion,Yadgir,1388
+2024-11-15,Onion,Yadgir,1361
+2024-11-16,Onion,Yadgir,1380
+2024-11-17,Onion,Yadgir,1382
+2024-11-18,Onion,Yadgir,1378
+2024-11-19,Onion,Yadgir,1354
+2024-11-20,Onion,Yadgir,1329
+2024-11-21,Onion,Yadgir,1313
+2024-11-22,Onion,Yadgir,1300
+2024-11-23,Onion,Yadgir,1301
+2024-11-24,Onion,Yadgir,1326
+2024-11-25,Onion,Yadgir,1306
+2024-11-26,Onion,Yadgir,1295
+2024-11-27,Onion,Yadgir,1288
+2024-11-28,Onion,Yadgir,1272
+2024-11-29,Onion,Yadgir,1289
+2024-10-01,Onion,Vijayanagara,1288
+2024-10-02,Onion,Vijayanagara,1299
+2024-10-03,Onion,Vijayanagara,1294
+2024-10-04,Onion,Vijayanagara,1307
+2024-10-05,Onion,Vijayanagara,1332
+2024-10-06,Onion,Vijayanagara,1315
+2024-10-07,Onion,Vijayanagara,1341
+2024-10-08,Onion,Vijayanagara,1347
+2024-10-09,Onion,Vijayanagara,1374
+2024-10-10,Onion,Vijayanagara,1364
+2024-10-11,Onion,Vijayanagara,1351
+2024-10-12,Onion,Vijayanagara,1325
+2024-10-13,Onion,Vijayanagara,1297
+2024-10-14,Onion,Vijayanagara,1289
+2024-10-15,Onion,Vijayanagara,1284
+2024-10-16,Onion,Vijayanagara,1290
+2024-10-17,Onion,Vijayanagara,1283
+2024-10-18,Onion,Vijayanagara,1301
+2024-10-19,Onion,Vijayanagara,1289
+2024-10-20,Onion,Vijayanagara,1309
+2024-10-21,Onion,Vijayanagara,1303
+2024-10-22,Onion,Vijayanagara,1293
+2024-10-23,Onion,Vijayanagara,1274
+2024-10-24,Onion,Vijayanagara,1300
+2024-10-25,Onion,Vijayanagara,1310
+2024-10-26,Onion,Vijayanagara,1312
+2024-10-27,Onion,Vijayanagara,1331
+2024-10-28,Onion,Vijayanagara,1353
+2024-10-29,Onion,Vijayanagara,1326
+2024-10-30,Onion,Vijayanagara,1337
+2024-10-31,Onion,Vijayanagara,1363
+2024-11-01,Onion,Vijayanagara,1339
+2024-11-02,Onion,Vijayanagara,1330
+2024-11-03,Onion,Vijayanagara,1354
+2024-11-04,Onion,Vijayanagara,1356
+2024-11-05,Onion,Vijayanagara,1342
+2024-11-06,Onion,Vijayanagara,1335
+2024-11-07,Onion,Vijayanagara,1338
+2024-11-08,Onion,Vijayanagara,1335
+2024-11-09,Onion,Vijayanagara,1362
+2024-11-10,Onion,Vijayanagara,1374
+2024-11-11,Onion,Vijayanagara,1384
+2024-11-12,Onion,Vijayanagara,1392
+2024-11-13,Onion,Vijayanagara,1383
+2024-11-14,Onion,Vijayanagara,1401
+2024-11-15,Onion,Vijayanagara,1387
+2024-11-16,Onion,Vijayanagara,1390
+2024-11-17,Onion,Vijayanagara,1365
+2024-11-18,Onion,Vijayanagara,1380
+2024-11-19,Onion,Vijayanagara,1355
+2024-11-20,Onion,Vijayanagara,1358
+2024-11-21,Onion,Vijayanagara,1328
+2024-11-22,Onion,Vijayanagara,1307
+2024-11-23,Onion,Vijayanagara,1297
+2024-11-24,Onion,Vijayanagara,1271
+2024-11-25,Onion,Vijayanagara,1242
+2024-11-26,Onion,Vijayanagara,1233
+2024-11-27,Onion,Vijayanagara,1250
+2024-11-28,Onion,Vijayanagara,1276
+2024-11-29,Onion,Vijayanagara,1247
+2024-10-01,Onion,Chikkodi,1176
+2024-10-02,Onion,Chikkodi,1161
+2024-10-03,Onion,Chikkodi,1178
+2024-10-04,Onion,Chikkodi,1198
+2024-10-05,Onion,Chikkodi,1206
+2024-10-06,Onion,Chikkodi,1197
+2024-10-07,Onion,Chikkodi,1178
+2024-10-08,Onion,Chikkodi,1171
+2024-10-09,Onion,Chikkodi,1187
+2024-10-10,Onion,Chikkodi,1196
+2024-10-11,Onion,Chikkodi,1203
+2024-10-12,Onion,Chikkodi,1232
+2024-10-13,Onion,Chikkodi,1260
+2024-10-14,Onion,Chikkodi,1239
+2024-10-15,Onion,Chikkodi,1243
+2024-10-16,Onion,Chikkodi,1263
+2024-10-17,Onion,Chikkodi,1281
+2024-10-18,Onion,Chikkodi,1282
+2024-10-19,Onion,Chikkodi,1258
+2024-10-20,Onion,Chikkodi,1248
+2024-10-21,Onion,Chikkodi,1237
+2024-10-22,Onion,Chikkodi,1232
+2024-10-23,Onion,Chikkodi,1205
+2024-10-24,Onion,Chikkodi,1220
+2024-10-25,Onion,Chikkodi,1241
+2024-10-26,Onion,Chikkodi,1232
+2024-10-27,Onion,Chikkodi,1216
+2024-10-28,Onion,Chikkodi,1241
+2024-10-29,Onion,Chikkodi,1250
+2024-10-30,Onion,Chikkodi,1240
+2024-10-31,Onion,Chikkodi,1224
+2024-11-01,Onion,Chikkodi,1215
+2024-11-02,Onion,Chikkodi,1236
+2024-11-03,Onion,Chikkodi,1233
+2024-11-04,Onion,Chikkodi,1216
+2024-11-05,Onion,Chikkodi,1212
+2024-11-06,Onion,Chikkodi,1222
+2024-11-07,Onion,Chikkodi,1231
+2024-11-08,Onion,Chikkodi,1258
+2024-11-09,Onion,Chikkodi,1255
+2024-11-10,Onion,Chikkodi,1250
+2024-11-11,Onion,Chikkodi,1268
+2024-11-12,Onion,Chikkodi,1239
+2024-11-13,Onion,Chikkodi,1233
+2024-11-14,Onion,Chikkodi,1258
+2024-11-15,Onion,Chikkodi,1230
+2024-11-16,Onion,Chikkodi,1207
+2024-11-17,Onion,Chikkodi,1220
+2024-11-18,Onion,Chikkodi,1222
+2024-11-19,Onion,Chikkodi,1233
+2024-11-20,Onion,Chikkodi,1254
+2024-11-21,Onion,Chikkodi,1258
+2024-11-22,Onion,Chikkodi,1233
+2024-11-23,Onion,Chikkodi,1241
+2024-11-24,Onion,Chikkodi,1262
+2024-11-25,Onion,Chikkodi,1254
+2024-11-26,Onion,Chikkodi,1248
+2024-11-27,Onion,Chikkodi,1276
+2024-11-28,Onion,Chikkodi,1295
+2024-11-29,Onion,Chikkodi,1307
+2024-10-01,Potato,Bagalkote,1120
+2024-10-02,Potato,Bagalkote,1140
+2024-10-03,Potato,Bagalkote,1120
+2024-10-04,Potato,Bagalkote,1145
+2024-10-05,Potato,Bagalkote,1126
+2024-10-06,Potato,Bagalkote,1105
+2024-10-07,Potato,Bagalkote,1082
+2024-10-08,Potato,Bagalkote,1075
+2024-10-09,Potato,Bagalkote,1104
+2024-10-10,Potato,Bagalkote,1101
+2024-10-11,Potato,Bagalkote,1111
+2024-10-12,Potato,Bagalkote,1116
+2024-10-13,Potato,Bagalkote,1122
+2024-10-14,Potato,Bagalkote,1112
+2024-10-15,Potato,Bagalkote,1089
+2024-10-16,Potato,Bagalkote,1113
+2024-10-17,Potato,Bagalkote,1091
+2024-10-18,Potato,Bagalkote,1107
+2024-10-19,Potato,Bagalkote,1091
+2024-10-20,Potato,Bagalkote,1108
+2024-10-21,Potato,Bagalkote,1123
+2024-10-22,Potato,Bagalkote,1132
+2024-10-23,Potato,Bagalkote,1119
+2024-10-24,Potato,Bagalkote,1130
+2024-10-25,Potato,Bagalkote,1159
+2024-10-26,Potato,Bagalkote,1148
+2024-10-27,Potato,Bagalkote,1123
+2024-10-28,Potato,Bagalkote,1104
+2024-10-29,Potato,Bagalkote,1075
+2024-10-30,Potato,Bagalkote,1051
+2024-10-31,Potato,Bagalkote,1036
+2024-11-01,Potato,Bagalkote,1008
+2024-11-02,Potato,Bagalkote,1022
+2024-11-03,Potato,Bagalkote,994
+2024-11-04,Potato,Bagalkote,990
+2024-11-05,Potato,Bagalkote,1009
+2024-11-06,Potato,Bagalkote,1021
+2024-11-07,Potato,Bagalkote,1030
+2024-11-08,Potato,Bagalkote,1037
+2024-11-09,Potato,Bagalkote,1039
+2024-11-10,Potato,Bagalkote,1036
+2024-11-11,Potato,Bagalkote,1006
+2024-11-12,Potato,Bagalkote,1030
+2024-11-13,Potato,Bagalkote,1007
+2024-11-14,Potato,Bagalkote,1013
+2024-11-15,Potato,Bagalkote,1014
+2024-11-16,Potato,Bagalkote,1043
+2024-11-17,Potato,Bagalkote,1060
+2024-11-18,Potato,Bagalkote,1072
+2024-11-19,Potato,Bagalkote,1078
+2024-11-20,Potato,Bagalkote,1051
+2024-11-21,Potato,Bagalkote,1050
+2024-11-22,Potato,Bagalkote,1025
+2024-11-23,Potato,Bagalkote,1040
+2024-11-24,Potato,Bagalkote,1063
+2024-11-25,Potato,Bagalkote,1051
+2024-11-26,Potato,Bagalkote,1052
+2024-11-27,Potato,Bagalkote,1030
+2024-11-28,Potato,Bagalkote,1011
+2024-11-29,Potato,Bagalkote,991
+2024-10-01,Potato,Ballari,1069
+2024-10-02,Potato,Ballari,1054
+2024-10-03,Potato,Ballari,1024
+2024-10-04,Potato,Ballari,1038
+2024-10-05,Potato,Ballari,1062
+2024-10-06,Potato,Ballari,1084
+2024-10-07,Potato,Ballari,1074
+2024-10-08,Potato,Ballari,1073
+2024-10-09,Potato,Ballari,1055
+2024-10-10,Potato,Ballari,1058
+2024-10-11,Potato,Ballari,1031
+2024-10-12,Potato,Ballari,1028
+2024-10-13,Potato,Ballari,1035
+2024-10-14,Potato,Ballari,1062
+2024-10-15,Potato,Ballari,1062
+2024-10-16,Potato,Ballari,1090
+2024-10-17,Potato,Ballari,1114
+2024-10-18,Potato,Ballari,1110
+2024-10-19,Potato,Ballari,1084
+2024-10-20,Potato,Ballari,1078
+2024-10-21,Potato,Ballari,1050
+2024-10-22,Potato,Ballari,1052
+2024-10-23,Potato,Ballari,1025
+2024-10-24,Potato,Ballari,1019
+2024-10-25,Potato,Ballari,1008
+2024-10-26,Potato,Ballari,1011
+2024-10-27,Potato,Ballari,1006
+2024-10-28,Potato,Ballari,980
+2024-10-29,Potato,Ballari,984
+2024-10-30,Potato,Ballari,981
+2024-10-31,Potato,Ballari,979
+2024-11-01,Potato,Ballari,957
+2024-11-02,Potato,Ballari,978
+2024-11-03,Potato,Ballari,985
+2024-11-04,Potato,Ballari,1004
+2024-11-05,Potato,Ballari,979
+2024-11-06,Potato,Ballari,967
+2024-11-07,Potato,Ballari,996
+2024-11-08,Potato,Ballari,1009
+2024-11-09,Potato,Ballari,1035
+2024-11-10,Potato,Ballari,1015
+2024-11-11,Potato,Ballari,986
+2024-11-12,Potato,Ballari,1002
+2024-11-13,Potato,Ballari,1015
+2024-11-14,Potato,Ballari,1028
+2024-11-15,Potato,Ballari,1006
+2024-11-16,Potato,Ballari,996
+2024-11-17,Potato,Ballari,989
+2024-11-18,Potato,Ballari,992
+2024-11-19,Potato,Ballari,983
+2024-11-20,Potato,Ballari,955
+2024-11-21,Potato,Ballari,936
+2024-11-22,Potato,Ballari,933
+2024-11-23,Potato,Ballari,932
+2024-11-24,Potato,Ballari,927
+2024-11-25,Potato,Ballari,944
+2024-11-26,Potato,Ballari,934
+2024-11-27,Potato,Ballari,931
+2024-11-28,Potato,Ballari,956
+2024-11-29,Potato,Ballari,951
+2024-10-01,Potato,Belagavi,1191
+2024-10-02,Potato,Belagavi,1181
+2024-10-03,Potato,Belagavi,1185
+2024-10-04,Potato,Belagavi,1206
+2024-10-05,Potato,Belagavi,1209
+2024-10-06,Potato,Belagavi,1219
+2024-10-07,Potato,Belagavi,1239
+2024-10-08,Potato,Belagavi,1255
+2024-10-09,Potato,Belagavi,1242
+2024-10-10,Potato,Belagavi,1269
+2024-10-11,Potato,Belagavi,1249
+2024-10-12,Potato,Belagavi,1275
+2024-10-13,Potato,Belagavi,1267
+2024-10-14,Potato,Belagavi,1284
+2024-10-15,Potato,Belagavi,1275
+2024-10-16,Potato,Belagavi,1261
+2024-10-17,Potato,Belagavi,1235
+2024-10-18,Potato,Belagavi,1248
+2024-10-19,Potato,Belagavi,1228
+2024-10-20,Potato,Belagavi,1227
+2024-10-21,Potato,Belagavi,1211
+2024-10-22,Potato,Belagavi,1207
+2024-10-23,Potato,Belagavi,1211
+2024-10-24,Potato,Belagavi,1213
+2024-10-25,Potato,Belagavi,1202
+2024-10-26,Potato,Belagavi,1187
+2024-10-27,Potato,Belagavi,1190
+2024-10-28,Potato,Belagavi,1161
+2024-10-29,Potato,Belagavi,1165
+2024-10-30,Potato,Belagavi,1174
+2024-10-31,Potato,Belagavi,1199
+2024-11-01,Potato,Belagavi,1196
+2024-11-02,Potato,Belagavi,1212
+2024-11-03,Potato,Belagavi,1220
+2024-11-04,Potato,Belagavi,1195
+2024-11-05,Potato,Belagavi,1173
+2024-11-06,Potato,Belagavi,1162
+2024-11-07,Potato,Belagavi,1191
+2024-11-08,Potato,Belagavi,1161
+2024-11-09,Potato,Belagavi,1138
+2024-11-10,Potato,Belagavi,1162
+2024-11-11,Potato,Belagavi,1154
+2024-11-12,Potato,Belagavi,1126
+2024-11-13,Potato,Belagavi,1099
+2024-11-14,Potato,Belagavi,1126
+2024-11-15,Potato,Belagavi,1120
+2024-11-16,Potato,Belagavi,1136
+2024-11-17,Potato,Belagavi,1143
+2024-11-18,Potato,Belagavi,1127
+2024-11-19,Potato,Belagavi,1117
+2024-11-20,Potato,Belagavi,1121
+2024-11-21,Potato,Belagavi,1147
+2024-11-22,Potato,Belagavi,1169
+2024-11-23,Potato,Belagavi,1191
+2024-11-24,Potato,Belagavi,1206
+2024-11-25,Potato,Belagavi,1227
+2024-11-26,Potato,Belagavi,1210
+2024-11-27,Potato,Belagavi,1215
+2024-11-28,Potato,Belagavi,1196
+2024-11-29,Potato,Belagavi,1182
+2024-10-01,Potato,Bengaluru Rural,1016
+2024-10-02,Potato,Bengaluru Rural,1020
+2024-10-03,Potato,Bengaluru Rural,1049
+2024-10-04,Potato,Bengaluru Rural,1031
+2024-10-05,Potato,Bengaluru Rural,1015
+2024-10-06,Potato,Bengaluru Rural,1002
+2024-10-07,Potato,Bengaluru Rural,1022
+2024-10-08,Potato,Bengaluru Rural,1024
+2024-10-09,Potato,Bengaluru Rural,999
+2024-10-10,Potato,Bengaluru Rural,1027
+2024-10-11,Potato,Bengaluru Rural,1023
+2024-10-12,Potato,Bengaluru Rural,1015
+2024-10-13,Potato,Bengaluru Rural,1043
+2024-10-14,Potato,Bengaluru Rural,1039
+2024-10-15,Potato,Bengaluru Rural,1042
+2024-10-16,Potato,Bengaluru Rural,1067
+2024-10-17,Potato,Bengaluru Rural,1082
+2024-10-18,Potato,Bengaluru Rural,1089
+2024-10-19,Potato,Bengaluru Rural,1072
+2024-10-20,Potato,Bengaluru Rural,1077
+2024-10-21,Potato,Bengaluru Rural,1099
+2024-10-22,Potato,Bengaluru Rural,1076
+2024-10-23,Potato,Bengaluru Rural,1080
+2024-10-24,Potato,Bengaluru Rural,1068
+2024-10-25,Potato,Bengaluru Rural,1067
+2024-10-26,Potato,Bengaluru Rural,1050
+2024-10-27,Potato,Bengaluru Rural,1078
+2024-10-28,Potato,Bengaluru Rural,1067
+2024-10-29,Potato,Bengaluru Rural,1085
+2024-10-30,Potato,Bengaluru Rural,1079
+2024-10-31,Potato,Bengaluru Rural,1088
+2024-11-01,Potato,Bengaluru Rural,1081
+2024-11-02,Potato,Bengaluru Rural,1064
+2024-11-03,Potato,Bengaluru Rural,1059
+2024-11-04,Potato,Bengaluru Rural,1066
+2024-11-05,Potato,Bengaluru Rural,1058
+2024-11-06,Potato,Bengaluru Rural,1049
+2024-11-07,Potato,Bengaluru Rural,1066
+2024-11-08,Potato,Bengaluru Rural,1092
+2024-11-09,Potato,Bengaluru Rural,1080
+2024-11-10,Potato,Bengaluru Rural,1095
+2024-11-11,Potato,Bengaluru Rural,1115
+2024-11-12,Potato,Bengaluru Rural,1087
+2024-11-13,Potato,Bengaluru Rural,1098
+2024-11-14,Potato,Bengaluru Rural,1086
+2024-11-15,Potato,Bengaluru Rural,1064
+2024-11-16,Potato,Bengaluru Rural,1061
+2024-11-17,Potato,Bengaluru Rural,1050
+2024-11-18,Potato,Bengaluru Rural,1064
+2024-11-19,Potato,Bengaluru Rural,1040
+2024-11-20,Potato,Bengaluru Rural,1023
+2024-11-21,Potato,Bengaluru Rural,1001
+2024-11-22,Potato,Bengaluru Rural,1029
+2024-11-23,Potato,Bengaluru Rural,1058
+2024-11-24,Potato,Bengaluru Rural,1082
+2024-11-25,Potato,Bengaluru Rural,1108
+2024-11-26,Potato,Bengaluru Rural,1137
+2024-11-27,Potato,Bengaluru Rural,1125
+2024-11-28,Potato,Bengaluru Rural,1141
+2024-11-29,Potato,Bengaluru Rural,1162
+2024-10-01,Potato,Bengaluru Urban,1166
+2024-10-02,Potato,Bengaluru Urban,1173
+2024-10-03,Potato,Bengaluru Urban,1195
+2024-10-04,Potato,Bengaluru Urban,1200
+2024-10-05,Potato,Bengaluru Urban,1209
+2024-10-06,Potato,Bengaluru Urban,1195
+2024-10-07,Potato,Bengaluru Urban,1194
+2024-10-08,Potato,Bengaluru Urban,1172
+2024-10-09,Potato,Bengaluru Urban,1174
+2024-10-10,Potato,Bengaluru Urban,1199
+2024-10-11,Potato,Bengaluru Urban,1220
+2024-10-12,Potato,Bengaluru Urban,1214
+2024-10-13,Potato,Bengaluru Urban,1197
+2024-10-14,Potato,Bengaluru Urban,1177
+2024-10-15,Potato,Bengaluru Urban,1199
+2024-10-16,Potato,Bengaluru Urban,1203
+2024-10-17,Potato,Bengaluru Urban,1213
+2024-10-18,Potato,Bengaluru Urban,1241
+2024-10-19,Potato,Bengaluru Urban,1224
+2024-10-20,Potato,Bengaluru Urban,1223
+2024-10-21,Potato,Bengaluru Urban,1233
+2024-10-22,Potato,Bengaluru Urban,1206
+2024-10-23,Potato,Bengaluru Urban,1234
+2024-10-24,Potato,Bengaluru Urban,1207
+2024-10-25,Potato,Bengaluru Urban,1204
+2024-10-26,Potato,Bengaluru Urban,1181
+2024-10-27,Potato,Bengaluru Urban,1152
+2024-10-28,Potato,Bengaluru Urban,1162
+2024-10-29,Potato,Bengaluru Urban,1177
+2024-10-30,Potato,Bengaluru Urban,1168
+2024-10-31,Potato,Bengaluru Urban,1178
+2024-11-01,Potato,Bengaluru Urban,1203
+2024-11-02,Potato,Bengaluru Urban,1227
+2024-11-03,Potato,Bengaluru Urban,1212
+2024-11-04,Potato,Bengaluru Urban,1210
+2024-11-05,Potato,Bengaluru Urban,1228
+2024-11-06,Potato,Bengaluru Urban,1245
+2024-11-07,Potato,Bengaluru Urban,1244
+2024-11-08,Potato,Bengaluru Urban,1225
+2024-11-09,Potato,Bengaluru Urban,1229
+2024-11-10,Potato,Bengaluru Urban,1209
+2024-11-11,Potato,Bengaluru Urban,1224
+2024-11-12,Potato,Bengaluru Urban,1243
+2024-11-13,Potato,Bengaluru Urban,1233
+2024-11-14,Potato,Bengaluru Urban,1223
+2024-11-15,Potato,Bengaluru Urban,1197
+2024-11-16,Potato,Bengaluru Urban,1214
+2024-11-17,Potato,Bengaluru Urban,1203
+2024-11-18,Potato,Bengaluru Urban,1209
+2024-11-19,Potato,Bengaluru Urban,1181
+2024-11-20,Potato,Bengaluru Urban,1194
+2024-11-21,Potato,Bengaluru Urban,1196
+2024-11-22,Potato,Bengaluru Urban,1218
+2024-11-23,Potato,Bengaluru Urban,1196
+2024-11-24,Potato,Bengaluru Urban,1174
+2024-11-25,Potato,Bengaluru Urban,1147
+2024-11-26,Potato,Bengaluru Urban,1151
+2024-11-27,Potato,Bengaluru Urban,1137
+2024-11-28,Potato,Bengaluru Urban,1140
+2024-11-29,Potato,Bengaluru Urban,1133
+2024-10-01,Potato,Bidar,1041
+2024-10-02,Potato,Bidar,1055
+2024-10-03,Potato,Bidar,1047
+2024-10-04,Potato,Bidar,1063
+2024-10-05,Potato,Bidar,1072
+2024-10-06,Potato,Bidar,1053
+2024-10-07,Potato,Bidar,1076
+2024-10-08,Potato,Bidar,1057
+2024-10-09,Potato,Bidar,1072
+2024-10-10,Potato,Bidar,1088
+2024-10-11,Potato,Bidar,1072
+2024-10-12,Potato,Bidar,1082
+2024-10-13,Potato,Bidar,1070
+2024-10-14,Potato,Bidar,1065
+2024-10-15,Potato,Bidar,1086
+2024-10-16,Potato,Bidar,1084
+2024-10-17,Potato,Bidar,1075
+2024-10-18,Potato,Bidar,1084
+2024-10-19,Potato,Bidar,1074
+2024-10-20,Potato,Bidar,1094
+2024-10-21,Potato,Bidar,1101
+2024-10-22,Potato,Bidar,1090
+2024-10-23,Potato,Bidar,1116
+2024-10-24,Potato,Bidar,1114
+2024-10-25,Potato,Bidar,1134
+2024-10-26,Potato,Bidar,1107
+2024-10-27,Potato,Bidar,1131
+2024-10-28,Potato,Bidar,1107
+2024-10-29,Potato,Bidar,1104
+2024-10-30,Potato,Bidar,1101
+2024-10-31,Potato,Bidar,1074
+2024-11-01,Potato,Bidar,1065
+2024-11-02,Potato,Bidar,1046
+2024-11-03,Potato,Bidar,1060
+2024-11-04,Potato,Bidar,1032
+2024-11-05,Potato,Bidar,1023
+2024-11-06,Potato,Bidar,1036
+2024-11-07,Potato,Bidar,1007
+2024-11-08,Potato,Bidar,1000
+2024-11-09,Potato,Bidar,1003
+2024-11-10,Potato,Bidar,999
+2024-11-11,Potato,Bidar,1023
+2024-11-12,Potato,Bidar,1033
+2024-11-13,Potato,Bidar,1003
+2024-11-14,Potato,Bidar,980
+2024-11-15,Potato,Bidar,972
+2024-11-16,Potato,Bidar,979
+2024-11-17,Potato,Bidar,954
+2024-11-18,Potato,Bidar,945
+2024-11-19,Potato,Bidar,939
+2024-11-20,Potato,Bidar,926
+2024-11-21,Potato,Bidar,912
+2024-11-22,Potato,Bidar,893
+2024-11-23,Potato,Bidar,868
+2024-11-24,Potato,Bidar,863
+2024-11-25,Potato,Bidar,859
+2024-11-26,Potato,Bidar,836
+2024-11-27,Potato,Bidar,824
+2024-11-28,Potato,Bidar,853
+2024-11-29,Potato,Bidar,864
+2024-10-01,Potato,Chamarajanagar,1218
+2024-10-02,Potato,Chamarajanagar,1216
+2024-10-03,Potato,Chamarajanagar,1230
+2024-10-04,Potato,Chamarajanagar,1248
+2024-10-05,Potato,Chamarajanagar,1252
+2024-10-06,Potato,Chamarajanagar,1261
+2024-10-07,Potato,Chamarajanagar,1244
+2024-10-08,Potato,Chamarajanagar,1248
+2024-10-09,Potato,Chamarajanagar,1265
+2024-10-10,Potato,Chamarajanagar,1279
+2024-10-11,Potato,Chamarajanagar,1268
+2024-10-12,Potato,Chamarajanagar,1293
+2024-10-13,Potato,Chamarajanagar,1311
+2024-10-14,Potato,Chamarajanagar,1293
+2024-10-15,Potato,Chamarajanagar,1300
+2024-10-16,Potato,Chamarajanagar,1318
+2024-10-17,Potato,Chamarajanagar,1333
+2024-10-18,Potato,Chamarajanagar,1351
+2024-10-19,Potato,Chamarajanagar,1328
+2024-10-20,Potato,Chamarajanagar,1340
+2024-10-21,Potato,Chamarajanagar,1329
+2024-10-22,Potato,Chamarajanagar,1358
+2024-10-23,Potato,Chamarajanagar,1360
+2024-10-24,Potato,Chamarajanagar,1355
+2024-10-25,Potato,Chamarajanagar,1363
+2024-10-26,Potato,Chamarajanagar,1353
+2024-10-27,Potato,Chamarajanagar,1375
+2024-10-28,Potato,Chamarajanagar,1393
+2024-10-29,Potato,Chamarajanagar,1404
+2024-10-30,Potato,Chamarajanagar,1416
+2024-10-31,Potato,Chamarajanagar,1439
+2024-11-01,Potato,Chamarajanagar,1449
+2024-11-02,Potato,Chamarajanagar,1427
+2024-11-03,Potato,Chamarajanagar,1420
+2024-11-04,Potato,Chamarajanagar,1426
+2024-11-05,Potato,Chamarajanagar,1444
+2024-11-06,Potato,Chamarajanagar,1454
+2024-11-07,Potato,Chamarajanagar,1440
+2024-11-08,Potato,Chamarajanagar,1433
+2024-11-09,Potato,Chamarajanagar,1423
+2024-11-10,Potato,Chamarajanagar,1443
+2024-11-11,Potato,Chamarajanagar,1471
+2024-11-12,Potato,Chamarajanagar,1479
+2024-11-13,Potato,Chamarajanagar,1503
+2024-11-14,Potato,Chamarajanagar,1513
+2024-11-15,Potato,Chamarajanagar,1521
+2024-11-16,Potato,Chamarajanagar,1503
+2024-11-17,Potato,Chamarajanagar,1483
+2024-11-18,Potato,Chamarajanagar,1498
+2024-11-19,Potato,Chamarajanagar,1486
+2024-11-20,Potato,Chamarajanagar,1466
+2024-11-21,Potato,Chamarajanagar,1448
+2024-11-22,Potato,Chamarajanagar,1463
+2024-11-23,Potato,Chamarajanagar,1477
+2024-11-24,Potato,Chamarajanagar,1447
+2024-11-25,Potato,Chamarajanagar,1456
+2024-11-26,Potato,Chamarajanagar,1469
+2024-11-27,Potato,Chamarajanagar,1457
+2024-11-28,Potato,Chamarajanagar,1438
+2024-11-29,Potato,Chamarajanagar,1415
+2024-10-01,Potato,Chikkaballapur,1221
+2024-10-02,Potato,Chikkaballapur,1235
+2024-10-03,Potato,Chikkaballapur,1216
+2024-10-04,Potato,Chikkaballapur,1233
+2024-10-05,Potato,Chikkaballapur,1235
+2024-10-06,Potato,Chikkaballapur,1249
+2024-10-07,Potato,Chikkaballapur,1244
+2024-10-08,Potato,Chikkaballapur,1252
+2024-10-09,Potato,Chikkaballapur,1249
+2024-10-10,Potato,Chikkaballapur,1276
+2024-10-11,Potato,Chikkaballapur,1250
+2024-10-12,Potato,Chikkaballapur,1227
+2024-10-13,Potato,Chikkaballapur,1221
+2024-10-14,Potato,Chikkaballapur,1217
+2024-10-15,Potato,Chikkaballapur,1232
+2024-10-16,Potato,Chikkaballapur,1224
+2024-10-17,Potato,Chikkaballapur,1223
+2024-10-18,Potato,Chikkaballapur,1237
+2024-10-19,Potato,Chikkaballapur,1253
+2024-10-20,Potato,Chikkaballapur,1245
+2024-10-21,Potato,Chikkaballapur,1263
+2024-10-22,Potato,Chikkaballapur,1279
+2024-10-23,Potato,Chikkaballapur,1268
+2024-10-24,Potato,Chikkaballapur,1255
+2024-10-25,Potato,Chikkaballapur,1242
+2024-10-26,Potato,Chikkaballapur,1213
+2024-10-27,Potato,Chikkaballapur,1186
+2024-10-28,Potato,Chikkaballapur,1185
+2024-10-29,Potato,Chikkaballapur,1187
+2024-10-30,Potato,Chikkaballapur,1192
+2024-10-31,Potato,Chikkaballapur,1179
+2024-11-01,Potato,Chikkaballapur,1185
+2024-11-02,Potato,Chikkaballapur,1173
+2024-11-03,Potato,Chikkaballapur,1189
+2024-11-04,Potato,Chikkaballapur,1186
+2024-11-05,Potato,Chikkaballapur,1195
+2024-11-06,Potato,Chikkaballapur,1184
+2024-11-07,Potato,Chikkaballapur,1202
+2024-11-08,Potato,Chikkaballapur,1204
+2024-11-09,Potato,Chikkaballapur,1185
+2024-11-10,Potato,Chikkaballapur,1212
+2024-11-11,Potato,Chikkaballapur,1232
+2024-11-12,Potato,Chikkaballapur,1216
+2024-11-13,Potato,Chikkaballapur,1226
+2024-11-14,Potato,Chikkaballapur,1234
+2024-11-15,Potato,Chikkaballapur,1205
+2024-11-16,Potato,Chikkaballapur,1203
+2024-11-17,Potato,Chikkaballapur,1213
+2024-11-18,Potato,Chikkaballapur,1192
+2024-11-19,Potato,Chikkaballapur,1163
+2024-11-20,Potato,Chikkaballapur,1183
+2024-11-21,Potato,Chikkaballapur,1163
+2024-11-22,Potato,Chikkaballapur,1145
+2024-11-23,Potato,Chikkaballapur,1124
+2024-11-24,Potato,Chikkaballapur,1107
+2024-11-25,Potato,Chikkaballapur,1094
+2024-11-26,Potato,Chikkaballapur,1114
+2024-11-27,Potato,Chikkaballapur,1137
+2024-11-28,Potato,Chikkaballapur,1115
+2024-11-29,Potato,Chikkaballapur,1141
+2024-10-01,Potato,Chikkamagaluru,1035
+2024-10-02,Potato,Chikkamagaluru,1007
+2024-10-03,Potato,Chikkamagaluru,996
+2024-10-04,Potato,Chikkamagaluru,971
+2024-10-05,Potato,Chikkamagaluru,967
+2024-10-06,Potato,Chikkamagaluru,989
+2024-10-07,Potato,Chikkamagaluru,960
+2024-10-08,Potato,Chikkamagaluru,958
+2024-10-09,Potato,Chikkamagaluru,965
+2024-10-10,Potato,Chikkamagaluru,937
+2024-10-11,Potato,Chikkamagaluru,922
+2024-10-12,Potato,Chikkamagaluru,921
+2024-10-13,Potato,Chikkamagaluru,930
+2024-10-14,Potato,Chikkamagaluru,901
+2024-10-15,Potato,Chikkamagaluru,887
+2024-10-16,Potato,Chikkamagaluru,897
+2024-10-17,Potato,Chikkamagaluru,878
+2024-10-18,Potato,Chikkamagaluru,882
+2024-10-19,Potato,Chikkamagaluru,894
+2024-10-20,Potato,Chikkamagaluru,864
+2024-10-21,Potato,Chikkamagaluru,888
+2024-10-22,Potato,Chikkamagaluru,902
+2024-10-23,Potato,Chikkamagaluru,886
+2024-10-24,Potato,Chikkamagaluru,881
+2024-10-25,Potato,Chikkamagaluru,887
+2024-10-26,Potato,Chikkamagaluru,877
+2024-10-27,Potato,Chikkamagaluru,895
+2024-10-28,Potato,Chikkamagaluru,895
+2024-10-29,Potato,Chikkamagaluru,889
+2024-10-30,Potato,Chikkamagaluru,881
+2024-10-31,Potato,Chikkamagaluru,874
+2024-11-01,Potato,Chikkamagaluru,900
+2024-11-02,Potato,Chikkamagaluru,907
+2024-11-03,Potato,Chikkamagaluru,904
+2024-11-04,Potato,Chikkamagaluru,894
+2024-11-05,Potato,Chikkamagaluru,917
+2024-11-06,Potato,Chikkamagaluru,929
+2024-11-07,Potato,Chikkamagaluru,916
+2024-11-08,Potato,Chikkamagaluru,921
+2024-11-09,Potato,Chikkamagaluru,925
+2024-11-10,Potato,Chikkamagaluru,939
+2024-11-11,Potato,Chikkamagaluru,963
+2024-11-12,Potato,Chikkamagaluru,941
+2024-11-13,Potato,Chikkamagaluru,963
+2024-11-14,Potato,Chikkamagaluru,970
+2024-11-15,Potato,Chikkamagaluru,997
+2024-11-16,Potato,Chikkamagaluru,996
+2024-11-17,Potato,Chikkamagaluru,1025
+2024-11-18,Potato,Chikkamagaluru,1038
+2024-11-19,Potato,Chikkamagaluru,1041
+2024-11-20,Potato,Chikkamagaluru,1042
+2024-11-21,Potato,Chikkamagaluru,1014
+2024-11-22,Potato,Chikkamagaluru,986
+2024-11-23,Potato,Chikkamagaluru,983
+2024-11-24,Potato,Chikkamagaluru,996
+2024-11-25,Potato,Chikkamagaluru,980
+2024-11-26,Potato,Chikkamagaluru,990
+2024-11-27,Potato,Chikkamagaluru,982
+2024-11-28,Potato,Chikkamagaluru,991
+2024-11-29,Potato,Chikkamagaluru,971
+2024-10-01,Potato,Chitradurga,1048
+2024-10-02,Potato,Chitradurga,1075
+2024-10-03,Potato,Chitradurga,1103
+2024-10-04,Potato,Chitradurga,1129
+2024-10-05,Potato,Chitradurga,1152
+2024-10-06,Potato,Chitradurga,1157
+2024-10-07,Potato,Chitradurga,1186
+2024-10-08,Potato,Chitradurga,1188
+2024-10-09,Potato,Chitradurga,1181
+2024-10-10,Potato,Chitradurga,1189
+2024-10-11,Potato,Chitradurga,1192
+2024-10-12,Potato,Chitradurga,1217
+2024-10-13,Potato,Chitradurga,1214
+2024-10-14,Potato,Chitradurga,1220
+2024-10-15,Potato,Chitradurga,1196
+2024-10-16,Potato,Chitradurga,1169
+2024-10-17,Potato,Chitradurga,1175
+2024-10-18,Potato,Chitradurga,1200
+2024-10-19,Potato,Chitradurga,1170
+2024-10-20,Potato,Chitradurga,1140
+2024-10-21,Potato,Chitradurga,1156
+2024-10-22,Potato,Chitradurga,1145
+2024-10-23,Potato,Chitradurga,1133
+2024-10-24,Potato,Chitradurga,1131
+2024-10-25,Potato,Chitradurga,1110
+2024-10-26,Potato,Chitradurga,1139
+2024-10-27,Potato,Chitradurga,1126
+2024-10-28,Potato,Chitradurga,1123
+2024-10-29,Potato,Chitradurga,1127
+2024-10-30,Potato,Chitradurga,1139
+2024-10-31,Potato,Chitradurga,1155
+2024-11-01,Potato,Chitradurga,1155
+2024-11-02,Potato,Chitradurga,1151
+2024-11-03,Potato,Chitradurga,1131
+2024-11-04,Potato,Chitradurga,1149
+2024-11-05,Potato,Chitradurga,1167
+2024-11-06,Potato,Chitradurga,1174
+2024-11-07,Potato,Chitradurga,1148
+2024-11-08,Potato,Chitradurga,1125
+2024-11-09,Potato,Chitradurga,1128
+2024-11-10,Potato,Chitradurga,1145
+2024-11-11,Potato,Chitradurga,1166
+2024-11-12,Potato,Chitradurga,1191
+2024-11-13,Potato,Chitradurga,1172
+2024-11-14,Potato,Chitradurga,1179
+2024-11-15,Potato,Chitradurga,1149
+2024-11-16,Potato,Chitradurga,1149
+2024-11-17,Potato,Chitradurga,1122
+2024-11-18,Potato,Chitradurga,1140
+2024-11-19,Potato,Chitradurga,1154
+2024-11-20,Potato,Chitradurga,1173
+2024-11-21,Potato,Chitradurga,1147
+2024-11-22,Potato,Chitradurga,1146
+2024-11-23,Potato,Chitradurga,1171
+2024-11-24,Potato,Chitradurga,1164
+2024-11-25,Potato,Chitradurga,1192
+2024-11-26,Potato,Chitradurga,1164
+2024-11-27,Potato,Chitradurga,1144
+2024-11-28,Potato,Chitradurga,1158
+2024-11-29,Potato,Chitradurga,1131
+2024-10-01,Potato,Dakshina Kannada,1149
+2024-10-02,Potato,Dakshina Kannada,1164
+2024-10-03,Potato,Dakshina Kannada,1187
+2024-10-04,Potato,Dakshina Kannada,1199
+2024-10-05,Potato,Dakshina Kannada,1195
+2024-10-06,Potato,Dakshina Kannada,1206
+2024-10-07,Potato,Dakshina Kannada,1226
+2024-10-08,Potato,Dakshina Kannada,1245
+2024-10-09,Potato,Dakshina Kannada,1220
+2024-10-10,Potato,Dakshina Kannada,1248
+2024-10-11,Potato,Dakshina Kannada,1232
+2024-10-12,Potato,Dakshina Kannada,1254
+2024-10-13,Potato,Dakshina Kannada,1253
+2024-10-14,Potato,Dakshina Kannada,1264
+2024-10-15,Potato,Dakshina Kannada,1270
+2024-10-16,Potato,Dakshina Kannada,1297
+2024-10-17,Potato,Dakshina Kannada,1303
+2024-10-18,Potato,Dakshina Kannada,1314
+2024-10-19,Potato,Dakshina Kannada,1343
+2024-10-20,Potato,Dakshina Kannada,1349
+2024-10-21,Potato,Dakshina Kannada,1353
+2024-10-22,Potato,Dakshina Kannada,1345
+2024-10-23,Potato,Dakshina Kannada,1320
+2024-10-24,Potato,Dakshina Kannada,1293
+2024-10-25,Potato,Dakshina Kannada,1280
+2024-10-26,Potato,Dakshina Kannada,1309
+2024-10-27,Potato,Dakshina Kannada,1287
+2024-10-28,Potato,Dakshina Kannada,1305
+2024-10-29,Potato,Dakshina Kannada,1303
+2024-10-30,Potato,Dakshina Kannada,1285
+2024-10-31,Potato,Dakshina Kannada,1313
+2024-11-01,Potato,Dakshina Kannada,1329
+2024-11-02,Potato,Dakshina Kannada,1350
+2024-11-03,Potato,Dakshina Kannada,1336
+2024-11-04,Potato,Dakshina Kannada,1350
+2024-11-05,Potato,Dakshina Kannada,1351
+2024-11-06,Potato,Dakshina Kannada,1368
+2024-11-07,Potato,Dakshina Kannada,1359
+2024-11-08,Potato,Dakshina Kannada,1332
+2024-11-09,Potato,Dakshina Kannada,1306
+2024-11-10,Potato,Dakshina Kannada,1312
+2024-11-11,Potato,Dakshina Kannada,1322
+2024-11-12,Potato,Dakshina Kannada,1340
+2024-11-13,Potato,Dakshina Kannada,1322
+2024-11-14,Potato,Dakshina Kannada,1325
+2024-11-15,Potato,Dakshina Kannada,1339
+2024-11-16,Potato,Dakshina Kannada,1330
+2024-11-17,Potato,Dakshina Kannada,1352
+2024-11-18,Potato,Dakshina Kannada,1380
+2024-11-19,Potato,Dakshina Kannada,1372
+2024-11-20,Potato,Dakshina Kannada,1392
+2024-11-21,Potato,Dakshina Kannada,1364
+2024-11-22,Potato,Dakshina Kannada,1375
+2024-11-23,Potato,Dakshina Kannada,1378
+2024-11-24,Potato,Dakshina Kannada,1379
+2024-11-25,Potato,Dakshina Kannada,1393
+2024-11-26,Potato,Dakshina Kannada,1413
+2024-11-27,Potato,Dakshina Kannada,1440
+2024-11-28,Potato,Dakshina Kannada,1458
+2024-11-29,Potato,Dakshina Kannada,1448
+2024-10-01,Potato,Davanagere,1186
+2024-10-02,Potato,Davanagere,1176
+2024-10-03,Potato,Davanagere,1189
+2024-10-04,Potato,Davanagere,1169
+2024-10-05,Potato,Davanagere,1177
+2024-10-06,Potato,Davanagere,1150
+2024-10-07,Potato,Davanagere,1170
+2024-10-08,Potato,Davanagere,1140
+2024-10-09,Potato,Davanagere,1137
+2024-10-10,Potato,Davanagere,1130
+2024-10-11,Potato,Davanagere,1134
+2024-10-12,Potato,Davanagere,1116
+2024-10-13,Potato,Davanagere,1132
+2024-10-14,Potato,Davanagere,1135
+2024-10-15,Potato,Davanagere,1115
+2024-10-16,Potato,Davanagere,1120
+2024-10-17,Potato,Davanagere,1140
+2024-10-18,Potato,Davanagere,1126
+2024-10-19,Potato,Davanagere,1130
+2024-10-20,Potato,Davanagere,1159
+2024-10-21,Potato,Davanagere,1146
+2024-10-22,Potato,Davanagere,1155
+2024-10-23,Potato,Davanagere,1146
+2024-10-24,Potato,Davanagere,1172
+2024-10-25,Potato,Davanagere,1165
+2024-10-26,Potato,Davanagere,1192
+2024-10-27,Potato,Davanagere,1180
+2024-10-28,Potato,Davanagere,1186
+2024-10-29,Potato,Davanagere,1194
+2024-10-30,Potato,Davanagere,1184
+2024-10-31,Potato,Davanagere,1161
+2024-11-01,Potato,Davanagere,1158
+2024-11-02,Potato,Davanagere,1132
+2024-11-03,Potato,Davanagere,1118
+2024-11-04,Potato,Davanagere,1124
+2024-11-05,Potato,Davanagere,1129
+2024-11-06,Potato,Davanagere,1152
+2024-11-07,Potato,Davanagere,1140
+2024-11-08,Potato,Davanagere,1136
+2024-11-09,Potato,Davanagere,1158
+2024-11-10,Potato,Davanagere,1161
+2024-11-11,Potato,Davanagere,1141
+2024-11-12,Potato,Davanagere,1164
+2024-11-13,Potato,Davanagere,1178
+2024-11-14,Potato,Davanagere,1194
+2024-11-15,Potato,Davanagere,1175
+2024-11-16,Potato,Davanagere,1198
+2024-11-17,Potato,Davanagere,1188
+2024-11-18,Potato,Davanagere,1211
+2024-11-19,Potato,Davanagere,1191
+2024-11-20,Potato,Davanagere,1199
+2024-11-21,Potato,Davanagere,1196
+2024-11-22,Potato,Davanagere,1170
+2024-11-23,Potato,Davanagere,1156
+2024-11-24,Potato,Davanagere,1181
+2024-11-25,Potato,Davanagere,1170
+2024-11-26,Potato,Davanagere,1180
+2024-11-27,Potato,Davanagere,1195
+2024-11-28,Potato,Davanagere,1222
+2024-11-29,Potato,Davanagere,1203
+2024-10-01,Potato,Dharwad,1055
+2024-10-02,Potato,Dharwad,1075
+2024-10-03,Potato,Dharwad,1063
+2024-10-04,Potato,Dharwad,1058
+2024-10-05,Potato,Dharwad,1075
+2024-10-06,Potato,Dharwad,1088
+2024-10-07,Potato,Dharwad,1101
+2024-10-08,Potato,Dharwad,1122
+2024-10-09,Potato,Dharwad,1123
+2024-10-10,Potato,Dharwad,1098
+2024-10-11,Potato,Dharwad,1122
+2024-10-12,Potato,Dharwad,1149
+2024-10-13,Potato,Dharwad,1154
+2024-10-14,Potato,Dharwad,1161
+2024-10-15,Potato,Dharwad,1141
+2024-10-16,Potato,Dharwad,1143
+2024-10-17,Potato,Dharwad,1136
+2024-10-18,Potato,Dharwad,1128
+2024-10-19,Potato,Dharwad,1112
+2024-10-20,Potato,Dharwad,1108
+2024-10-21,Potato,Dharwad,1088
+2024-10-22,Potato,Dharwad,1114
+2024-10-23,Potato,Dharwad,1134
+2024-10-24,Potato,Dharwad,1153
+2024-10-25,Potato,Dharwad,1139
+2024-10-26,Potato,Dharwad,1159
+2024-10-27,Potato,Dharwad,1181
+2024-10-28,Potato,Dharwad,1164
+2024-10-29,Potato,Dharwad,1160
+2024-10-30,Potato,Dharwad,1147
+2024-10-31,Potato,Dharwad,1144
+2024-11-01,Potato,Dharwad,1164
+2024-11-02,Potato,Dharwad,1180
+2024-11-03,Potato,Dharwad,1196
+2024-11-04,Potato,Dharwad,1169
+2024-11-05,Potato,Dharwad,1145
+2024-11-06,Potato,Dharwad,1159
+2024-11-07,Potato,Dharwad,1163
+2024-11-08,Potato,Dharwad,1180
+2024-11-09,Potato,Dharwad,1158
+2024-11-10,Potato,Dharwad,1135
+2024-11-11,Potato,Dharwad,1156
+2024-11-12,Potato,Dharwad,1170
+2024-11-13,Potato,Dharwad,1156
+2024-11-14,Potato,Dharwad,1142
+2024-11-15,Potato,Dharwad,1160
+2024-11-16,Potato,Dharwad,1162
+2024-11-17,Potato,Dharwad,1163
+2024-11-18,Potato,Dharwad,1140
+2024-11-19,Potato,Dharwad,1128
+2024-11-20,Potato,Dharwad,1135
+2024-11-21,Potato,Dharwad,1107
+2024-11-22,Potato,Dharwad,1135
+2024-11-23,Potato,Dharwad,1109
+2024-11-24,Potato,Dharwad,1091
+2024-11-25,Potato,Dharwad,1107
+2024-11-26,Potato,Dharwad,1122
+2024-11-27,Potato,Dharwad,1122
+2024-11-28,Potato,Dharwad,1146
+2024-11-29,Potato,Dharwad,1131
+2024-10-01,Potato,Gadag,1114
+2024-10-02,Potato,Gadag,1105
+2024-10-03,Potato,Gadag,1103
+2024-10-04,Potato,Gadag,1094
+2024-10-05,Potato,Gadag,1106
+2024-10-06,Potato,Gadag,1078
+2024-10-07,Potato,Gadag,1101
+2024-10-08,Potato,Gadag,1080
+2024-10-09,Potato,Gadag,1091
+2024-10-10,Potato,Gadag,1081
+2024-10-11,Potato,Gadag,1066
+2024-10-12,Potato,Gadag,1047
+2024-10-13,Potato,Gadag,1018
+2024-10-14,Potato,Gadag,1028
+2024-10-15,Potato,Gadag,1021
+2024-10-16,Potato,Gadag,1025
+2024-10-17,Potato,Gadag,1050
+2024-10-18,Potato,Gadag,1049
+2024-10-19,Potato,Gadag,1075
+2024-10-20,Potato,Gadag,1074
+2024-10-21,Potato,Gadag,1090
+2024-10-22,Potato,Gadag,1094
+2024-10-23,Potato,Gadag,1082
+2024-10-24,Potato,Gadag,1101
+2024-10-25,Potato,Gadag,1078
+2024-10-26,Potato,Gadag,1073
+2024-10-27,Potato,Gadag,1091
+2024-10-28,Potato,Gadag,1100
+2024-10-29,Potato,Gadag,1076
+2024-10-30,Potato,Gadag,1075
+2024-10-31,Potato,Gadag,1051
+2024-11-01,Potato,Gadag,1023
+2024-11-02,Potato,Gadag,993
+2024-11-03,Potato,Gadag,998
+2024-11-04,Potato,Gadag,992
+2024-11-05,Potato,Gadag,998
+2024-11-06,Potato,Gadag,968
+2024-11-07,Potato,Gadag,952
+2024-11-08,Potato,Gadag,958
+2024-11-09,Potato,Gadag,940
+2024-11-10,Potato,Gadag,949
+2024-11-11,Potato,Gadag,926
+2024-11-12,Potato,Gadag,900
+2024-11-13,Potato,Gadag,929
+2024-11-14,Potato,Gadag,907
+2024-11-15,Potato,Gadag,877
+2024-11-16,Potato,Gadag,882
+2024-11-17,Potato,Gadag,886
+2024-11-18,Potato,Gadag,857
+2024-11-19,Potato,Gadag,866
+2024-11-20,Potato,Gadag,858
+2024-11-21,Potato,Gadag,836
+2024-11-22,Potato,Gadag,839
+2024-11-23,Potato,Gadag,854
+2024-11-24,Potato,Gadag,837
+2024-11-25,Potato,Gadag,810
+2024-11-26,Potato,Gadag,809
+2024-11-27,Potato,Gadag,809
+2024-11-28,Potato,Gadag,816
+2024-11-29,Potato,Gadag,796
+2024-10-01,Potato,Hassan,1075
+2024-10-02,Potato,Hassan,1047
+2024-10-03,Potato,Hassan,1030
+2024-10-04,Potato,Hassan,1059
+2024-10-05,Potato,Hassan,1041
+2024-10-06,Potato,Hassan,1055
+2024-10-07,Potato,Hassan,1056
+2024-10-08,Potato,Hassan,1059
+2024-10-09,Potato,Hassan,1073
+2024-10-10,Potato,Hassan,1061
+2024-10-11,Potato,Hassan,1089
+2024-10-12,Potato,Hassan,1096
+2024-10-13,Potato,Hassan,1081
+2024-10-14,Potato,Hassan,1052
+2024-10-15,Potato,Hassan,1061
+2024-10-16,Potato,Hassan,1047
+2024-10-17,Potato,Hassan,1071
+2024-10-18,Potato,Hassan,1074
+2024-10-19,Potato,Hassan,1085
+2024-10-20,Potato,Hassan,1114
+2024-10-21,Potato,Hassan,1099
+2024-10-22,Potato,Hassan,1106
+2024-10-23,Potato,Hassan,1135
+2024-10-24,Potato,Hassan,1106
+2024-10-25,Potato,Hassan,1077
+2024-10-26,Potato,Hassan,1072
+2024-10-27,Potato,Hassan,1054
+2024-10-28,Potato,Hassan,1079
+2024-10-29,Potato,Hassan,1095
+2024-10-30,Potato,Hassan,1095
+2024-10-31,Potato,Hassan,1124
+2024-11-01,Potato,Hassan,1127
+2024-11-02,Potato,Hassan,1135
+2024-11-03,Potato,Hassan,1107
+2024-11-04,Potato,Hassan,1084
+2024-11-05,Potato,Hassan,1076
+2024-11-06,Potato,Hassan,1059
+2024-11-07,Potato,Hassan,1084
+2024-11-08,Potato,Hassan,1108
+2024-11-09,Potato,Hassan,1104
+2024-11-10,Potato,Hassan,1127
+2024-11-11,Potato,Hassan,1125
+2024-11-12,Potato,Hassan,1133
+2024-11-13,Potato,Hassan,1155
+2024-11-14,Potato,Hassan,1163
+2024-11-15,Potato,Hassan,1133
+2024-11-16,Potato,Hassan,1119
+2024-11-17,Potato,Hassan,1129
+2024-11-18,Potato,Hassan,1128
+2024-11-19,Potato,Hassan,1150
+2024-11-20,Potato,Hassan,1132
+2024-11-21,Potato,Hassan,1122
+2024-11-22,Potato,Hassan,1110
+2024-11-23,Potato,Hassan,1132
+2024-11-24,Potato,Hassan,1120
+2024-11-25,Potato,Hassan,1146
+2024-11-26,Potato,Hassan,1140
+2024-11-27,Potato,Hassan,1131
+2024-11-28,Potato,Hassan,1131
+2024-11-29,Potato,Hassan,1117
+2024-10-01,Potato,Haveri,1174
+2024-10-02,Potato,Haveri,1175
+2024-10-03,Potato,Haveri,1154
+2024-10-04,Potato,Haveri,1133
+2024-10-05,Potato,Haveri,1138
+2024-10-06,Potato,Haveri,1115
+2024-10-07,Potato,Haveri,1138
+2024-10-08,Potato,Haveri,1159
+2024-10-09,Potato,Haveri,1148
+2024-10-10,Potato,Haveri,1149
+2024-10-11,Potato,Haveri,1168
+2024-10-12,Potato,Haveri,1151
+2024-10-13,Potato,Haveri,1170
+2024-10-14,Potato,Haveri,1167
+2024-10-15,Potato,Haveri,1182
+2024-10-16,Potato,Haveri,1203
+2024-10-17,Potato,Haveri,1225
+2024-10-18,Potato,Haveri,1218
+2024-10-19,Potato,Haveri,1202
+2024-10-20,Potato,Haveri,1193
+2024-10-21,Potato,Haveri,1192
+2024-10-22,Potato,Haveri,1165
+2024-10-23,Potato,Haveri,1147
+2024-10-24,Potato,Haveri,1175
+2024-10-25,Potato,Haveri,1167
+2024-10-26,Potato,Haveri,1144
+2024-10-27,Potato,Haveri,1131
+2024-10-28,Potato,Haveri,1112
+2024-10-29,Potato,Haveri,1136
+2024-10-30,Potato,Haveri,1136
+2024-10-31,Potato,Haveri,1119
+2024-11-01,Potato,Haveri,1122
+2024-11-02,Potato,Haveri,1109
+2024-11-03,Potato,Haveri,1134
+2024-11-04,Potato,Haveri,1137
+2024-11-05,Potato,Haveri,1117
+2024-11-06,Potato,Haveri,1127
+2024-11-07,Potato,Haveri,1108
+2024-11-08,Potato,Haveri,1126
+2024-11-09,Potato,Haveri,1110
+2024-11-10,Potato,Haveri,1136
+2024-11-11,Potato,Haveri,1136
+2024-11-12,Potato,Haveri,1154
+2024-11-13,Potato,Haveri,1181
+2024-11-14,Potato,Haveri,1179
+2024-11-15,Potato,Haveri,1174
+2024-11-16,Potato,Haveri,1161
+2024-11-17,Potato,Haveri,1162
+2024-11-18,Potato,Haveri,1153
+2024-11-19,Potato,Haveri,1160
+2024-11-20,Potato,Haveri,1146
+2024-11-21,Potato,Haveri,1138
+2024-11-22,Potato,Haveri,1131
+2024-11-23,Potato,Haveri,1150
+2024-11-24,Potato,Haveri,1127
+2024-11-25,Potato,Haveri,1137
+2024-11-26,Potato,Haveri,1112
+2024-11-27,Potato,Haveri,1086
+2024-11-28,Potato,Haveri,1099
+2024-11-29,Potato,Haveri,1125
+2024-10-01,Potato,Kalaburagi,1061
+2024-10-02,Potato,Kalaburagi,1058
+2024-10-03,Potato,Kalaburagi,1038
+2024-10-04,Potato,Kalaburagi,1064
+2024-10-05,Potato,Kalaburagi,1034
+2024-10-06,Potato,Kalaburagi,1046
+2024-10-07,Potato,Kalaburagi,1034
+2024-10-08,Potato,Kalaburagi,1012
+2024-10-09,Potato,Kalaburagi,1008
+2024-10-10,Potato,Kalaburagi,1011
+2024-10-11,Potato,Kalaburagi,1024
+2024-10-12,Potato,Kalaburagi,997
+2024-10-13,Potato,Kalaburagi,1002
+2024-10-14,Potato,Kalaburagi,989
+2024-10-15,Potato,Kalaburagi,973
+2024-10-16,Potato,Kalaburagi,993
+2024-10-17,Potato,Kalaburagi,975
+2024-10-18,Potato,Kalaburagi,963
+2024-10-19,Potato,Kalaburagi,981
+2024-10-20,Potato,Kalaburagi,956
+2024-10-21,Potato,Kalaburagi,973
+2024-10-22,Potato,Kalaburagi,998
+2024-10-23,Potato,Kalaburagi,979
+2024-10-24,Potato,Kalaburagi,999
+2024-10-25,Potato,Kalaburagi,1005
+2024-10-26,Potato,Kalaburagi,991
+2024-10-27,Potato,Kalaburagi,1018
+2024-10-28,Potato,Kalaburagi,1010
+2024-10-29,Potato,Kalaburagi,1005
+2024-10-30,Potato,Kalaburagi,1003
+2024-10-31,Potato,Kalaburagi,1005
+2024-11-01,Potato,Kalaburagi,1034
+2024-11-02,Potato,Kalaburagi,1030
+2024-11-03,Potato,Kalaburagi,1024
+2024-11-04,Potato,Kalaburagi,1049
+2024-11-05,Potato,Kalaburagi,1073
+2024-11-06,Potato,Kalaburagi,1052
+2024-11-07,Potato,Kalaburagi,1068
+2024-11-08,Potato,Kalaburagi,1060
+2024-11-09,Potato,Kalaburagi,1050
+2024-11-10,Potato,Kalaburagi,1040
+2024-11-11,Potato,Kalaburagi,1052
+2024-11-12,Potato,Kalaburagi,1034
+2024-11-13,Potato,Kalaburagi,1040
+2024-11-14,Potato,Kalaburagi,1042
+2024-11-15,Potato,Kalaburagi,1035
+2024-11-16,Potato,Kalaburagi,1048
+2024-11-17,Potato,Kalaburagi,1028
+2024-11-18,Potato,Kalaburagi,1014
+2024-11-19,Potato,Kalaburagi,987
+2024-11-20,Potato,Kalaburagi,1003
+2024-11-21,Potato,Kalaburagi,997
+2024-11-22,Potato,Kalaburagi,996
+2024-11-23,Potato,Kalaburagi,974
+2024-11-24,Potato,Kalaburagi,964
+2024-11-25,Potato,Kalaburagi,953
+2024-11-26,Potato,Kalaburagi,941
+2024-11-27,Potato,Kalaburagi,929
+2024-11-28,Potato,Kalaburagi,910
+2024-11-29,Potato,Kalaburagi,916
+2024-10-01,Potato,Kodagu,1027
+2024-10-02,Potato,Kodagu,1033
+2024-10-03,Potato,Kodagu,1056
+2024-10-04,Potato,Kodagu,1073
+2024-10-05,Potato,Kodagu,1081
+2024-10-06,Potato,Kodagu,1078
+2024-10-07,Potato,Kodagu,1088
+2024-10-08,Potato,Kodagu,1092
+2024-10-09,Potato,Kodagu,1108
+2024-10-10,Potato,Kodagu,1125
+2024-10-11,Potato,Kodagu,1112
+2024-10-12,Potato,Kodagu,1095
+2024-10-13,Potato,Kodagu,1099
+2024-10-14,Potato,Kodagu,1112
+2024-10-15,Potato,Kodagu,1122
+2024-10-16,Potato,Kodagu,1151
+2024-10-17,Potato,Kodagu,1127
+2024-10-18,Potato,Kodagu,1137
+2024-10-19,Potato,Kodagu,1119
+2024-10-20,Potato,Kodagu,1106
+2024-10-21,Potato,Kodagu,1112
+2024-10-22,Potato,Kodagu,1094
+2024-10-23,Potato,Kodagu,1099
+2024-10-24,Potato,Kodagu,1099
+2024-10-25,Potato,Kodagu,1070
+2024-10-26,Potato,Kodagu,1055
+2024-10-27,Potato,Kodagu,1033
+2024-10-28,Potato,Kodagu,1011
+2024-10-29,Potato,Kodagu,1018
+2024-10-30,Potato,Kodagu,998
+2024-10-31,Potato,Kodagu,1021
+2024-11-01,Potato,Kodagu,1046
+2024-11-02,Potato,Kodagu,1037
+2024-11-03,Potato,Kodagu,1039
+2024-11-04,Potato,Kodagu,1044
+2024-11-05,Potato,Kodagu,1058
+2024-11-06,Potato,Kodagu,1050
+2024-11-07,Potato,Kodagu,1064
+2024-11-08,Potato,Kodagu,1078
+2024-11-09,Potato,Kodagu,1081
+2024-11-10,Potato,Kodagu,1059
+2024-11-11,Potato,Kodagu,1052
+2024-11-12,Potato,Kodagu,1029
+2024-11-13,Potato,Kodagu,1005
+2024-11-14,Potato,Kodagu,1010
+2024-11-15,Potato,Kodagu,997
+2024-11-16,Potato,Kodagu,969
+2024-11-17,Potato,Kodagu,966
+2024-11-18,Potato,Kodagu,941
+2024-11-19,Potato,Kodagu,954
+2024-11-20,Potato,Kodagu,967
+2024-11-21,Potato,Kodagu,957
+2024-11-22,Potato,Kodagu,954
+2024-11-23,Potato,Kodagu,963
+2024-11-24,Potato,Kodagu,986
+2024-11-25,Potato,Kodagu,1009
+2024-11-26,Potato,Kodagu,979
+2024-11-27,Potato,Kodagu,984
+2024-11-28,Potato,Kodagu,974
+2024-11-29,Potato,Kodagu,1003
+2024-10-01,Potato,Kolar,1038
+2024-10-02,Potato,Kolar,1056
+2024-10-03,Potato,Kolar,1079
+2024-10-04,Potato,Kolar,1102
+2024-10-05,Potato,Kolar,1081
+2024-10-06,Potato,Kolar,1103
+2024-10-07,Potato,Kolar,1116
+2024-10-08,Potato,Kolar,1132
+2024-10-09,Potato,Kolar,1154
+2024-10-10,Potato,Kolar,1133
+2024-10-11,Potato,Kolar,1148
+2024-10-12,Potato,Kolar,1130
+2024-10-13,Potato,Kolar,1136
+2024-10-14,Potato,Kolar,1143
+2024-10-15,Potato,Kolar,1136
+2024-10-16,Potato,Kolar,1107
+2024-10-17,Potato,Kolar,1098
+2024-10-18,Potato,Kolar,1084
+2024-10-19,Potato,Kolar,1089
+2024-10-20,Potato,Kolar,1072
+2024-10-21,Potato,Kolar,1051
+2024-10-22,Potato,Kolar,1055
+2024-10-23,Potato,Kolar,1049
+2024-10-24,Potato,Kolar,1021
+2024-10-25,Potato,Kolar,1037
+2024-10-26,Potato,Kolar,1044
+2024-10-27,Potato,Kolar,1030
+2024-10-28,Potato,Kolar,1011
+2024-10-29,Potato,Kolar,1034
+2024-10-30,Potato,Kolar,1055
+2024-10-31,Potato,Kolar,1048
+2024-11-01,Potato,Kolar,1046
+2024-11-02,Potato,Kolar,1058
+2024-11-03,Potato,Kolar,1052
+2024-11-04,Potato,Kolar,1057
+2024-11-05,Potato,Kolar,1084
+2024-11-06,Potato,Kolar,1113
+2024-11-07,Potato,Kolar,1108
+2024-11-08,Potato,Kolar,1115
+2024-11-09,Potato,Kolar,1085
+2024-11-10,Potato,Kolar,1074
+2024-11-11,Potato,Kolar,1098
+2024-11-12,Potato,Kolar,1095
+2024-11-13,Potato,Kolar,1080
+2024-11-14,Potato,Kolar,1096
+2024-11-15,Potato,Kolar,1082
+2024-11-16,Potato,Kolar,1091
+2024-11-17,Potato,Kolar,1088
+2024-11-18,Potato,Kolar,1115
+2024-11-19,Potato,Kolar,1096
+2024-11-20,Potato,Kolar,1092
+2024-11-21,Potato,Kolar,1115
+2024-11-22,Potato,Kolar,1137
+2024-11-23,Potato,Kolar,1148
+2024-11-24,Potato,Kolar,1176
+2024-11-25,Potato,Kolar,1192
+2024-11-26,Potato,Kolar,1191
+2024-11-27,Potato,Kolar,1201
+2024-11-28,Potato,Kolar,1204
+2024-11-29,Potato,Kolar,1210
+2024-10-01,Potato,Koppal,1109
+2024-10-02,Potato,Koppal,1110
+2024-10-03,Potato,Koppal,1111
+2024-10-04,Potato,Koppal,1133
+2024-10-05,Potato,Koppal,1127
+2024-10-06,Potato,Koppal,1129
+2024-10-07,Potato,Koppal,1153
+2024-10-08,Potato,Koppal,1180
+2024-10-09,Potato,Koppal,1156
+2024-10-10,Potato,Koppal,1177
+2024-10-11,Potato,Koppal,1203
+2024-10-12,Potato,Koppal,1184
+2024-10-13,Potato,Koppal,1169
+2024-10-14,Potato,Koppal,1154
+2024-10-15,Potato,Koppal,1166
+2024-10-16,Potato,Koppal,1188
+2024-10-17,Potato,Koppal,1193
+2024-10-18,Potato,Koppal,1175
+2024-10-19,Potato,Koppal,1151
+2024-10-20,Potato,Koppal,1156
+2024-10-21,Potato,Koppal,1172
+2024-10-22,Potato,Koppal,1192
+2024-10-23,Potato,Koppal,1170
+2024-10-24,Potato,Koppal,1171
+2024-10-25,Potato,Koppal,1151
+2024-10-26,Potato,Koppal,1128
+2024-10-27,Potato,Koppal,1130
+2024-10-28,Potato,Koppal,1122
+2024-10-29,Potato,Koppal,1116
+2024-10-30,Potato,Koppal,1141
+2024-10-31,Potato,Koppal,1118
+2024-11-01,Potato,Koppal,1132
+2024-11-02,Potato,Koppal,1123
+2024-11-03,Potato,Koppal,1151
+2024-11-04,Potato,Koppal,1124
+2024-11-05,Potato,Koppal,1133
+2024-11-06,Potato,Koppal,1105
+2024-11-07,Potato,Koppal,1103
+2024-11-08,Potato,Koppal,1113
+2024-11-09,Potato,Koppal,1111
+2024-11-10,Potato,Koppal,1114
+2024-11-11,Potato,Koppal,1117
+2024-11-12,Potato,Koppal,1114
+2024-11-13,Potato,Koppal,1096
+2024-11-14,Potato,Koppal,1080
+2024-11-15,Potato,Koppal,1109
+2024-11-16,Potato,Koppal,1101
+2024-11-17,Potato,Koppal,1114
+2024-11-18,Potato,Koppal,1109
+2024-11-19,Potato,Koppal,1082
+2024-11-20,Potato,Koppal,1077
+2024-11-21,Potato,Koppal,1086
+2024-11-22,Potato,Koppal,1064
+2024-11-23,Potato,Koppal,1088
+2024-11-24,Potato,Koppal,1062
+2024-11-25,Potato,Koppal,1087
+2024-11-26,Potato,Koppal,1088
+2024-11-27,Potato,Koppal,1077
+2024-11-28,Potato,Koppal,1096
+2024-11-29,Potato,Koppal,1076
+2024-10-01,Potato,Mandya,1143
+2024-10-02,Potato,Mandya,1140
+2024-10-03,Potato,Mandya,1131
+2024-10-04,Potato,Mandya,1141
+2024-10-05,Potato,Mandya,1127
+2024-10-06,Potato,Mandya,1155
+2024-10-07,Potato,Mandya,1150
+2024-10-08,Potato,Mandya,1163
+2024-10-09,Potato,Mandya,1139
+2024-10-10,Potato,Mandya,1150
+2024-10-11,Potato,Mandya,1176
+2024-10-12,Potato,Mandya,1171
+2024-10-13,Potato,Mandya,1165
+2024-10-14,Potato,Mandya,1144
+2024-10-15,Potato,Mandya,1172
+2024-10-16,Potato,Mandya,1186
+2024-10-17,Potato,Mandya,1174
+2024-10-18,Potato,Mandya,1154
+2024-10-19,Potato,Mandya,1136
+2024-10-20,Potato,Mandya,1158
+2024-10-21,Potato,Mandya,1135
+2024-10-22,Potato,Mandya,1144
+2024-10-23,Potato,Mandya,1117
+2024-10-24,Potato,Mandya,1133
+2024-10-25,Potato,Mandya,1133
+2024-10-26,Potato,Mandya,1130
+2024-10-27,Potato,Mandya,1110
+2024-10-28,Potato,Mandya,1122
+2024-10-29,Potato,Mandya,1092
+2024-10-30,Potato,Mandya,1110
+2024-10-31,Potato,Mandya,1126
+2024-11-01,Potato,Mandya,1147
+2024-11-02,Potato,Mandya,1154
+2024-11-03,Potato,Mandya,1147
+2024-11-04,Potato,Mandya,1170
+2024-11-05,Potato,Mandya,1199
+2024-11-06,Potato,Mandya,1225
+2024-11-07,Potato,Mandya,1241
+2024-11-08,Potato,Mandya,1241
+2024-11-09,Potato,Mandya,1251
+2024-11-10,Potato,Mandya,1266
+2024-11-11,Potato,Mandya,1285
+2024-11-12,Potato,Mandya,1280
+2024-11-13,Potato,Mandya,1298
+2024-11-14,Potato,Mandya,1317
+2024-11-15,Potato,Mandya,1291
+2024-11-16,Potato,Mandya,1280
+2024-11-17,Potato,Mandya,1301
+2024-11-18,Potato,Mandya,1311
+2024-11-19,Potato,Mandya,1291
+2024-11-20,Potato,Mandya,1316
+2024-11-21,Potato,Mandya,1339
+2024-11-22,Potato,Mandya,1341
+2024-11-23,Potato,Mandya,1360
+2024-11-24,Potato,Mandya,1367
+2024-11-25,Potato,Mandya,1363
+2024-11-26,Potato,Mandya,1366
+2024-11-27,Potato,Mandya,1350
+2024-11-28,Potato,Mandya,1351
+2024-11-29,Potato,Mandya,1378
+2024-10-01,Potato,Mysuru,1035
+2024-10-02,Potato,Mysuru,1009
+2024-10-03,Potato,Mysuru,984
+2024-10-04,Potato,Mysuru,991
+2024-10-05,Potato,Mysuru,982
+2024-10-06,Potato,Mysuru,969
+2024-10-07,Potato,Mysuru,952
+2024-10-08,Potato,Mysuru,931
+2024-10-09,Potato,Mysuru,946
+2024-10-10,Potato,Mysuru,928
+2024-10-11,Potato,Mysuru,928
+2024-10-12,Potato,Mysuru,927
+2024-10-13,Potato,Mysuru,899
+2024-10-14,Potato,Mysuru,898
+2024-10-15,Potato,Mysuru,873
+2024-10-16,Potato,Mysuru,871
+2024-10-17,Potato,Mysuru,848
+2024-10-18,Potato,Mysuru,861
+2024-10-19,Potato,Mysuru,875
+2024-10-20,Potato,Mysuru,887
+2024-10-21,Potato,Mysuru,900
+2024-10-22,Potato,Mysuru,902
+2024-10-23,Potato,Mysuru,888
+2024-10-24,Potato,Mysuru,905
+2024-10-25,Potato,Mysuru,885
+2024-10-26,Potato,Mysuru,867
+2024-10-27,Potato,Mysuru,886
+2024-10-28,Potato,Mysuru,866
+2024-10-29,Potato,Mysuru,866
+2024-10-30,Potato,Mysuru,863
+2024-10-31,Potato,Mysuru,876
+2024-11-01,Potato,Mysuru,851
+2024-11-02,Potato,Mysuru,861
+2024-11-03,Potato,Mysuru,846
+2024-11-04,Potato,Mysuru,819
+2024-11-05,Potato,Mysuru,823
+2024-11-06,Potato,Mysuru,852
+2024-11-07,Potato,Mysuru,869
+2024-11-08,Potato,Mysuru,894
+2024-11-09,Potato,Mysuru,922
+2024-11-10,Potato,Mysuru,917
+2024-11-11,Potato,Mysuru,943
+2024-11-12,Potato,Mysuru,924
+2024-11-13,Potato,Mysuru,904
+2024-11-14,Potato,Mysuru,910
+2024-11-15,Potato,Mysuru,904
+2024-11-16,Potato,Mysuru,891
+2024-11-17,Potato,Mysuru,879
+2024-11-18,Potato,Mysuru,871
+2024-11-19,Potato,Mysuru,895
+2024-11-20,Potato,Mysuru,902
+2024-11-21,Potato,Mysuru,925
+2024-11-22,Potato,Mysuru,912
+2024-11-23,Potato,Mysuru,907
+2024-11-24,Potato,Mysuru,882
+2024-11-25,Potato,Mysuru,855
+2024-11-26,Potato,Mysuru,868
+2024-11-27,Potato,Mysuru,888
+2024-11-28,Potato,Mysuru,886
+2024-11-29,Potato,Mysuru,914
+2024-10-01,Potato,Raichur,1127
+2024-10-02,Potato,Raichur,1113
+2024-10-03,Potato,Raichur,1125
+2024-10-04,Potato,Raichur,1137
+2024-10-05,Potato,Raichur,1159
+2024-10-06,Potato,Raichur,1144
+2024-10-07,Potato,Raichur,1115
+2024-10-08,Potato,Raichur,1118
+2024-10-09,Potato,Raichur,1142
+2024-10-10,Potato,Raichur,1119
+2024-10-11,Potato,Raichur,1101
+2024-10-12,Potato,Raichur,1112
+2024-10-13,Potato,Raichur,1089
+2024-10-14,Potato,Raichur,1088
+2024-10-15,Potato,Raichur,1089
+2024-10-16,Potato,Raichur,1094
+2024-10-17,Potato,Raichur,1110
+2024-10-18,Potato,Raichur,1109
+2024-10-19,Potato,Raichur,1079
+2024-10-20,Potato,Raichur,1091
+2024-10-21,Potato,Raichur,1099
+2024-10-22,Potato,Raichur,1085
+2024-10-23,Potato,Raichur,1113
+2024-10-24,Potato,Raichur,1102
+2024-10-25,Potato,Raichur,1095
+2024-10-26,Potato,Raichur,1114
+2024-10-27,Potato,Raichur,1105
+2024-10-28,Potato,Raichur,1103
+2024-10-29,Potato,Raichur,1094
+2024-10-30,Potato,Raichur,1107
+2024-10-31,Potato,Raichur,1085
+2024-11-01,Potato,Raichur,1091
+2024-11-02,Potato,Raichur,1070
+2024-11-03,Potato,Raichur,1075
+2024-11-04,Potato,Raichur,1081
+2024-11-05,Potato,Raichur,1078
+2024-11-06,Potato,Raichur,1075
+2024-11-07,Potato,Raichur,1086
+2024-11-08,Potato,Raichur,1098
+2024-11-09,Potato,Raichur,1088
+2024-11-10,Potato,Raichur,1081
+2024-11-11,Potato,Raichur,1092
+2024-11-12,Potato,Raichur,1121
+2024-11-13,Potato,Raichur,1130
+2024-11-14,Potato,Raichur,1101
+2024-11-15,Potato,Raichur,1125
+2024-11-16,Potato,Raichur,1102
+2024-11-17,Potato,Raichur,1119
+2024-11-18,Potato,Raichur,1115
+2024-11-19,Potato,Raichur,1106
+2024-11-20,Potato,Raichur,1112
+2024-11-21,Potato,Raichur,1108
+2024-11-22,Potato,Raichur,1134
+2024-11-23,Potato,Raichur,1132
+2024-11-24,Potato,Raichur,1104
+2024-11-25,Potato,Raichur,1117
+2024-11-26,Potato,Raichur,1099
+2024-11-27,Potato,Raichur,1113
+2024-11-28,Potato,Raichur,1092
+2024-11-29,Potato,Raichur,1097
+2024-10-01,Potato,Ramanagara,1031
+2024-10-02,Potato,Ramanagara,1056
+2024-10-03,Potato,Ramanagara,1080
+2024-10-04,Potato,Ramanagara,1076
+2024-10-05,Potato,Ramanagara,1079
+2024-10-06,Potato,Ramanagara,1099
+2024-10-07,Potato,Ramanagara,1069
+2024-10-08,Potato,Ramanagara,1070
+2024-10-09,Potato,Ramanagara,1064
+2024-10-10,Potato,Ramanagara,1062
+2024-10-11,Potato,Ramanagara,1038
+2024-10-12,Potato,Ramanagara,1056
+2024-10-13,Potato,Ramanagara,1028
+2024-10-14,Potato,Ramanagara,1017
+2024-10-15,Potato,Ramanagara,1006
+2024-10-16,Potato,Ramanagara,1028
+2024-10-17,Potato,Ramanagara,1027
+2024-10-18,Potato,Ramanagara,1031
+2024-10-19,Potato,Ramanagara,1035
+2024-10-20,Potato,Ramanagara,1053
+2024-10-21,Potato,Ramanagara,1061
+2024-10-22,Potato,Ramanagara,1057
+2024-10-23,Potato,Ramanagara,1052
+2024-10-24,Potato,Ramanagara,1035
+2024-10-25,Potato,Ramanagara,1021
+2024-10-26,Potato,Ramanagara,1008
+2024-10-27,Potato,Ramanagara,1022
+2024-10-28,Potato,Ramanagara,1043
+2024-10-29,Potato,Ramanagara,1041
+2024-10-30,Potato,Ramanagara,1030
+2024-10-31,Potato,Ramanagara,1052
+2024-11-01,Potato,Ramanagara,1048
+2024-11-02,Potato,Ramanagara,1035
+2024-11-03,Potato,Ramanagara,1008
+2024-11-04,Potato,Ramanagara,978
+2024-11-05,Potato,Ramanagara,997
+2024-11-06,Potato,Ramanagara,967
+2024-11-07,Potato,Ramanagara,994
+2024-11-08,Potato,Ramanagara,989
+2024-11-09,Potato,Ramanagara,1003
+2024-11-10,Potato,Ramanagara,992
+2024-11-11,Potato,Ramanagara,1013
+2024-11-12,Potato,Ramanagara,1005
+2024-11-13,Potato,Ramanagara,984
+2024-11-14,Potato,Ramanagara,1012
+2024-11-15,Potato,Ramanagara,992
+2024-11-16,Potato,Ramanagara,1002
+2024-11-17,Potato,Ramanagara,1012
+2024-11-18,Potato,Ramanagara,986
+2024-11-19,Potato,Ramanagara,1013
+2024-11-20,Potato,Ramanagara,983
+2024-11-21,Potato,Ramanagara,969
+2024-11-22,Potato,Ramanagara,960
+2024-11-23,Potato,Ramanagara,963
+2024-11-24,Potato,Ramanagara,988
+2024-11-25,Potato,Ramanagara,1002
+2024-11-26,Potato,Ramanagara,1012
+2024-11-27,Potato,Ramanagara,1010
+2024-11-28,Potato,Ramanagara,983
+2024-11-29,Potato,Ramanagara,957
+2024-10-01,Potato,Shivamogga,1163
+2024-10-02,Potato,Shivamogga,1183
+2024-10-03,Potato,Shivamogga,1173
+2024-10-04,Potato,Shivamogga,1177
+2024-10-05,Potato,Shivamogga,1158
+2024-10-06,Potato,Shivamogga,1153
+2024-10-07,Potato,Shivamogga,1173
+2024-10-08,Potato,Shivamogga,1161
+2024-10-09,Potato,Shivamogga,1175
+2024-10-10,Potato,Shivamogga,1204
+2024-10-11,Potato,Shivamogga,1180
+2024-10-12,Potato,Shivamogga,1196
+2024-10-13,Potato,Shivamogga,1220
+2024-10-14,Potato,Shivamogga,1196
+2024-10-15,Potato,Shivamogga,1191
+2024-10-16,Potato,Shivamogga,1200
+2024-10-17,Potato,Shivamogga,1174
+2024-10-18,Potato,Shivamogga,1164
+2024-10-19,Potato,Shivamogga,1147
+2024-10-20,Potato,Shivamogga,1120
+2024-10-21,Potato,Shivamogga,1112
+2024-10-22,Potato,Shivamogga,1123
+2024-10-23,Potato,Shivamogga,1112
+2024-10-24,Potato,Shivamogga,1096
+2024-10-25,Potato,Shivamogga,1115
+2024-10-26,Potato,Shivamogga,1136
+2024-10-27,Potato,Shivamogga,1150
+2024-10-28,Potato,Shivamogga,1148
+2024-10-29,Potato,Shivamogga,1125
+2024-10-30,Potato,Shivamogga,1135
+2024-10-31,Potato,Shivamogga,1152
+2024-11-01,Potato,Shivamogga,1140
+2024-11-02,Potato,Shivamogga,1157
+2024-11-03,Potato,Shivamogga,1165
+2024-11-04,Potato,Shivamogga,1180
+2024-11-05,Potato,Shivamogga,1177
+2024-11-06,Potato,Shivamogga,1192
+2024-11-07,Potato,Shivamogga,1218
+2024-11-08,Potato,Shivamogga,1214
+2024-11-09,Potato,Shivamogga,1187
+2024-11-10,Potato,Shivamogga,1214
+2024-11-11,Potato,Shivamogga,1198
+2024-11-12,Potato,Shivamogga,1202
+2024-11-13,Potato,Shivamogga,1208
+2024-11-14,Potato,Shivamogga,1178
+2024-11-15,Potato,Shivamogga,1150
+2024-11-16,Potato,Shivamogga,1166
+2024-11-17,Potato,Shivamogga,1159
+2024-11-18,Potato,Shivamogga,1155
+2024-11-19,Potato,Shivamogga,1164
+2024-11-20,Potato,Shivamogga,1169
+2024-11-21,Potato,Shivamogga,1172
+2024-11-22,Potato,Shivamogga,1170
+2024-11-23,Potato,Shivamogga,1163
+2024-11-24,Potato,Shivamogga,1156
+2024-11-25,Potato,Shivamogga,1167
+2024-11-26,Potato,Shivamogga,1140
+2024-11-27,Potato,Shivamogga,1112
+2024-11-28,Potato,Shivamogga,1115
+2024-11-29,Potato,Shivamogga,1141
+2024-10-01,Potato,Tumakuru,1168
+2024-10-02,Potato,Tumakuru,1190
+2024-10-03,Potato,Tumakuru,1215
+2024-10-04,Potato,Tumakuru,1236
+2024-10-05,Potato,Tumakuru,1228
+2024-10-06,Potato,Tumakuru,1242
+2024-10-07,Potato,Tumakuru,1216
+2024-10-08,Potato,Tumakuru,1216
+2024-10-09,Potato,Tumakuru,1238
+2024-10-10,Potato,Tumakuru,1248
+2024-10-11,Potato,Tumakuru,1274
+2024-10-12,Potato,Tumakuru,1300
+2024-10-13,Potato,Tumakuru,1329
+2024-10-14,Potato,Tumakuru,1352
+2024-10-15,Potato,Tumakuru,1327
+2024-10-16,Potato,Tumakuru,1333
+2024-10-17,Potato,Tumakuru,1359
+2024-10-18,Potato,Tumakuru,1338
+2024-10-19,Potato,Tumakuru,1347
+2024-10-20,Potato,Tumakuru,1323
+2024-10-21,Potato,Tumakuru,1331
+2024-10-22,Potato,Tumakuru,1338
+2024-10-23,Potato,Tumakuru,1328
+2024-10-24,Potato,Tumakuru,1317
+2024-10-25,Potato,Tumakuru,1289
+2024-10-26,Potato,Tumakuru,1309
+2024-10-27,Potato,Tumakuru,1300
+2024-10-28,Potato,Tumakuru,1316
+2024-10-29,Potato,Tumakuru,1289
+2024-10-30,Potato,Tumakuru,1286
+2024-10-31,Potato,Tumakuru,1267
+2024-11-01,Potato,Tumakuru,1274
+2024-11-02,Potato,Tumakuru,1294
+2024-11-03,Potato,Tumakuru,1299
+2024-11-04,Potato,Tumakuru,1315
+2024-11-05,Potato,Tumakuru,1325
+2024-11-06,Potato,Tumakuru,1299
+2024-11-07,Potato,Tumakuru,1281
+2024-11-08,Potato,Tumakuru,1273
+2024-11-09,Potato,Tumakuru,1300
+2024-11-10,Potato,Tumakuru,1319
+2024-11-11,Potato,Tumakuru,1318
+2024-11-12,Potato,Tumakuru,1324
+2024-11-13,Potato,Tumakuru,1318
+2024-11-14,Potato,Tumakuru,1335
+2024-11-15,Potato,Tumakuru,1331
+2024-11-16,Potato,Tumakuru,1351
+2024-11-17,Potato,Tumakuru,1334
+2024-11-18,Potato,Tumakuru,1360
+2024-11-19,Potato,Tumakuru,1377
+2024-11-20,Potato,Tumakuru,1405
+2024-11-21,Potato,Tumakuru,1421
+2024-11-22,Potato,Tumakuru,1444
+2024-11-23,Potato,Tumakuru,1449
+2024-11-24,Potato,Tumakuru,1457
+2024-11-25,Potato,Tumakuru,1442
+2024-11-26,Potato,Tumakuru,1467
+2024-11-27,Potato,Tumakuru,1458
+2024-11-28,Potato,Tumakuru,1448
+2024-11-29,Potato,Tumakuru,1471
+2024-10-01,Potato,Udupi,1125
+2024-10-02,Potato,Udupi,1143
+2024-10-03,Potato,Udupi,1128
+2024-10-04,Potato,Udupi,1156
+2024-10-05,Potato,Udupi,1180
+2024-10-06,Potato,Udupi,1180
+2024-10-07,Potato,Udupi,1191
+2024-10-08,Potato,Udupi,1170
+2024-10-09,Potato,Udupi,1171
+2024-10-10,Potato,Udupi,1199
+2024-10-11,Potato,Udupi,1202
+2024-10-12,Potato,Udupi,1180
+2024-10-13,Potato,Udupi,1166
+2024-10-14,Potato,Udupi,1146
+2024-10-15,Potato,Udupi,1147
+2024-10-16,Potato,Udupi,1126
+2024-10-17,Potato,Udupi,1117
+2024-10-18,Potato,Udupi,1143
+2024-10-19,Potato,Udupi,1129
+2024-10-20,Potato,Udupi,1102
+2024-10-21,Potato,Udupi,1119
+2024-10-22,Potato,Udupi,1140
+2024-10-23,Potato,Udupi,1156
+2024-10-24,Potato,Udupi,1150
+2024-10-25,Potato,Udupi,1178
+2024-10-26,Potato,Udupi,1168
+2024-10-27,Potato,Udupi,1174
+2024-10-28,Potato,Udupi,1181
+2024-10-29,Potato,Udupi,1199
+2024-10-30,Potato,Udupi,1169
+2024-10-31,Potato,Udupi,1163
+2024-11-01,Potato,Udupi,1183
+2024-11-02,Potato,Udupi,1188
+2024-11-03,Potato,Udupi,1174
+2024-11-04,Potato,Udupi,1184
+2024-11-05,Potato,Udupi,1177
+2024-11-06,Potato,Udupi,1148
+2024-11-07,Potato,Udupi,1157
+2024-11-08,Potato,Udupi,1141
+2024-11-09,Potato,Udupi,1142
+2024-11-10,Potato,Udupi,1150
+2024-11-11,Potato,Udupi,1178
+2024-11-12,Potato,Udupi,1153
+2024-11-13,Potato,Udupi,1123
+2024-11-14,Potato,Udupi,1139
+2024-11-15,Potato,Udupi,1131
+2024-11-16,Potato,Udupi,1158
+2024-11-17,Potato,Udupi,1166
+2024-11-18,Potato,Udupi,1192
+2024-11-19,Potato,Udupi,1178
+2024-11-20,Potato,Udupi,1181
+2024-11-21,Potato,Udupi,1209
+2024-11-22,Potato,Udupi,1219
+2024-11-23,Potato,Udupi,1217
+2024-11-24,Potato,Udupi,1195
+2024-11-25,Potato,Udupi,1177
+2024-11-26,Potato,Udupi,1152
+2024-11-27,Potato,Udupi,1127
+2024-11-28,Potato,Udupi,1116
+2024-11-29,Potato,Udupi,1137
+2024-10-01,Potato,Uttara Kannada,988
+2024-10-02,Potato,Uttara Kannada,1006
+2024-10-03,Potato,Uttara Kannada,987
+2024-10-04,Potato,Uttara Kannada,1004
+2024-10-05,Potato,Uttara Kannada,1020
+2024-10-06,Potato,Uttara Kannada,1034
+2024-10-07,Potato,Uttara Kannada,1058
+2024-10-08,Potato,Uttara Kannada,1028
+2024-10-09,Potato,Uttara Kannada,1014
+2024-10-10,Potato,Uttara Kannada,986
+2024-10-11,Potato,Uttara Kannada,981
+2024-10-12,Potato,Uttara Kannada,965
+2024-10-13,Potato,Uttara Kannada,970
+2024-10-14,Potato,Uttara Kannada,971
+2024-10-15,Potato,Uttara Kannada,972
+2024-10-16,Potato,Uttara Kannada,945
+2024-10-17,Potato,Uttara Kannada,932
+2024-10-18,Potato,Uttara Kannada,950
+2024-10-19,Potato,Uttara Kannada,938
+2024-10-20,Potato,Uttara Kannada,950
+2024-10-21,Potato,Uttara Kannada,971
+2024-10-22,Potato,Uttara Kannada,975
+2024-10-23,Potato,Uttara Kannada,984
+2024-10-24,Potato,Uttara Kannada,967
+2024-10-25,Potato,Uttara Kannada,994
+2024-10-26,Potato,Uttara Kannada,996
+2024-10-27,Potato,Uttara Kannada,979
+2024-10-28,Potato,Uttara Kannada,982
+2024-10-29,Potato,Uttara Kannada,1006
+2024-10-30,Potato,Uttara Kannada,979
+2024-10-31,Potato,Uttara Kannada,972
+2024-11-01,Potato,Uttara Kannada,1000
+2024-11-02,Potato,Uttara Kannada,998
+2024-11-03,Potato,Uttara Kannada,986
+2024-11-04,Potato,Uttara Kannada,961
+2024-11-05,Potato,Uttara Kannada,987
+2024-11-06,Potato,Uttara Kannada,989
+2024-11-07,Potato,Uttara Kannada,1007
+2024-11-08,Potato,Uttara Kannada,1016
+2024-11-09,Potato,Uttara Kannada,1004
+2024-11-10,Potato,Uttara Kannada,1026
+2024-11-11,Potato,Uttara Kannada,996
+2024-11-12,Potato,Uttara Kannada,970
+2024-11-13,Potato,Uttara Kannada,966
+2024-11-14,Potato,Uttara Kannada,951
+2024-11-15,Potato,Uttara Kannada,926
+2024-11-16,Potato,Uttara Kannada,935
+2024-11-17,Potato,Uttara Kannada,917
+2024-11-18,Potato,Uttara Kannada,934
+2024-11-19,Potato,Uttara Kannada,938
+2024-11-20,Potato,Uttara Kannada,926
+2024-11-21,Potato,Uttara Kannada,907
+2024-11-22,Potato,Uttara Kannada,892
+2024-11-23,Potato,Uttara Kannada,920
+2024-11-24,Potato,Uttara Kannada,932
+2024-11-25,Potato,Uttara Kannada,911
+2024-11-26,Potato,Uttara Kannada,905
+2024-11-27,Potato,Uttara Kannada,894
+2024-11-28,Potato,Uttara Kannada,894
+2024-11-29,Potato,Uttara Kannada,867
+2024-10-01,Potato,Vijayapura,1163
+2024-10-02,Potato,Vijayapura,1134
+2024-10-03,Potato,Vijayapura,1159
+2024-10-04,Potato,Vijayapura,1150
+2024-10-05,Potato,Vijayapura,1170
+2024-10-06,Potato,Vijayapura,1196
+2024-10-07,Potato,Vijayapura,1202
+2024-10-08,Potato,Vijayapura,1179
+2024-10-09,Potato,Vijayapura,1155
+2024-10-10,Potato,Vijayapura,1138
+2024-10-11,Potato,Vijayapura,1163
+2024-10-12,Potato,Vijayapura,1187
+2024-10-13,Potato,Vijayapura,1159
+2024-10-14,Potato,Vijayapura,1178
+2024-10-15,Potato,Vijayapura,1163
+2024-10-16,Potato,Vijayapura,1187
+2024-10-17,Potato,Vijayapura,1175
+2024-10-18,Potato,Vijayapura,1195
+2024-10-19,Potato,Vijayapura,1182
+2024-10-20,Potato,Vijayapura,1203
+2024-10-21,Potato,Vijayapura,1188
+2024-10-22,Potato,Vijayapura,1165
+2024-10-23,Potato,Vijayapura,1194
+2024-10-24,Potato,Vijayapura,1196
+2024-10-25,Potato,Vijayapura,1214
+2024-10-26,Potato,Vijayapura,1195
+2024-10-27,Potato,Vijayapura,1217
+2024-10-28,Potato,Vijayapura,1197
+2024-10-29,Potato,Vijayapura,1171
+2024-10-30,Potato,Vijayapura,1167
+2024-10-31,Potato,Vijayapura,1148
+2024-11-01,Potato,Vijayapura,1134
+2024-11-02,Potato,Vijayapura,1109
+2024-11-03,Potato,Vijayapura,1111
+2024-11-04,Potato,Vijayapura,1085
+2024-11-05,Potato,Vijayapura,1111
+2024-11-06,Potato,Vijayapura,1108
+2024-11-07,Potato,Vijayapura,1091
+2024-11-08,Potato,Vijayapura,1065
+2024-11-09,Potato,Vijayapura,1088
+2024-11-10,Potato,Vijayapura,1113
+2024-11-11,Potato,Vijayapura,1141
+2024-11-12,Potato,Vijayapura,1143
+2024-11-13,Potato,Vijayapura,1162
+2024-11-14,Potato,Vijayapura,1179
+2024-11-15,Potato,Vijayapura,1189
+2024-11-16,Potato,Vijayapura,1177
+2024-11-17,Potato,Vijayapura,1168
+2024-11-18,Potato,Vijayapura,1142
+2024-11-19,Potato,Vijayapura,1170
+2024-11-20,Potato,Vijayapura,1141
+2024-11-21,Potato,Vijayapura,1140
+2024-11-22,Potato,Vijayapura,1156
+2024-11-23,Potato,Vijayapura,1164
+2024-11-24,Potato,Vijayapura,1137
+2024-11-25,Potato,Vijayapura,1139
+2024-11-26,Potato,Vijayapura,1121
+2024-11-27,Potato,Vijayapura,1110
+2024-11-28,Potato,Vijayapura,1133
+2024-11-29,Potato,Vijayapura,1109
+2024-10-01,Potato,Yadgir,1070
+2024-10-02,Potato,Yadgir,1053
+2024-10-03,Potato,Yadgir,1045
+2024-10-04,Potato,Yadgir,1033
+2024-10-05,Potato,Yadgir,1056
+2024-10-06,Potato,Yadgir,1054
+2024-10-07,Potato,Yadgir,1079
+2024-10-08,Potato,Yadgir,1068
+2024-10-09,Potato,Yadgir,1066
+2024-10-10,Potato,Yadgir,1059
+2024-10-11,Potato,Yadgir,1046
+2024-10-12,Potato,Yadgir,1025
+2024-10-13,Potato,Yadgir,1035
+2024-10-14,Potato,Yadgir,1061
+2024-10-15,Potato,Yadgir,1038
+2024-10-16,Potato,Yadgir,1033
+2024-10-17,Potato,Yadgir,1031
+2024-10-18,Potato,Yadgir,1010
+2024-10-19,Potato,Yadgir,996
+2024-10-20,Potato,Yadgir,967
+2024-10-21,Potato,Yadgir,942
+2024-10-22,Potato,Yadgir,969
+2024-10-23,Potato,Yadgir,943
+2024-10-24,Potato,Yadgir,940
+2024-10-25,Potato,Yadgir,950
+2024-10-26,Potato,Yadgir,924
+2024-10-27,Potato,Yadgir,911
+2024-10-28,Potato,Yadgir,906
+2024-10-29,Potato,Yadgir,895
+2024-10-30,Potato,Yadgir,905
+2024-10-31,Potato,Yadgir,923
+2024-11-01,Potato,Yadgir,919
+2024-11-02,Potato,Yadgir,937
+2024-11-03,Potato,Yadgir,918
+2024-11-04,Potato,Yadgir,894
+2024-11-05,Potato,Yadgir,922
+2024-11-06,Potato,Yadgir,894
+2024-11-07,Potato,Yadgir,873
+2024-11-08,Potato,Yadgir,876
+2024-11-09,Potato,Yadgir,870
+2024-11-10,Potato,Yadgir,874
+2024-11-11,Potato,Yadgir,859
+2024-11-12,Potato,Yadgir,830
+2024-11-13,Potato,Yadgir,859
+2024-11-14,Potato,Yadgir,852
+2024-11-15,Potato,Yadgir,831
+2024-11-16,Potato,Yadgir,838
+2024-11-17,Potato,Yadgir,829
+2024-11-18,Potato,Yadgir,824
+2024-11-19,Potato,Yadgir,836
+2024-11-20,Potato,Yadgir,860
+2024-11-21,Potato,Yadgir,868
+2024-11-22,Potato,Yadgir,864
+2024-11-23,Potato,Yadgir,862
+2024-11-24,Potato,Yadgir,878
+2024-11-25,Potato,Yadgir,885
+2024-11-26,Potato,Yadgir,874
+2024-11-27,Potato,Yadgir,870
+2024-11-28,Potato,Yadgir,880
+2024-11-29,Potato,Yadgir,903
+2024-10-01,Potato,Vijayanagara,1160
+2024-10-02,Potato,Vijayanagara,1148
+2024-10-03,Potato,Vijayanagara,1137
+2024-10-04,Potato,Vijayanagara,1141
+2024-10-05,Potato,Vijayanagara,1157
+2024-10-06,Potato,Vijayanagara,1128
+2024-10-07,Potato,Vijayanagara,1127
+2024-10-08,Potato,Vijayanagara,1149
+2024-10-09,Potato,Vijayanagara,1152
+2024-10-10,Potato,Vijayanagara,1143
+2024-10-11,Potato,Vijayanagara,1115
+2024-10-12,Potato,Vijayanagara,1090
+2024-10-13,Potato,Vijayanagara,1074
+2024-10-14,Potato,Vijayanagara,1070
+2024-10-15,Potato,Vijayanagara,1049
+2024-10-16,Potato,Vijayanagara,1027
+2024-10-17,Potato,Vijayanagara,1029
+2024-10-18,Potato,Vijayanagara,1030
+2024-10-19,Potato,Vijayanagara,1047
+2024-10-20,Potato,Vijayanagara,1022
+2024-10-21,Potato,Vijayanagara,1032
+2024-10-22,Potato,Vijayanagara,1060
+2024-10-23,Potato,Vijayanagara,1065
+2024-10-24,Potato,Vijayanagara,1093
+2024-10-25,Potato,Vijayanagara,1122
+2024-10-26,Potato,Vijayanagara,1093
+2024-10-27,Potato,Vijayanagara,1091
+2024-10-28,Potato,Vijayanagara,1064
+2024-10-29,Potato,Vijayanagara,1034
+2024-10-30,Potato,Vijayanagara,1022
+2024-10-31,Potato,Vijayanagara,1017
+2024-11-01,Potato,Vijayanagara,1011
+2024-11-02,Potato,Vijayanagara,990
+2024-11-03,Potato,Vijayanagara,1012
+2024-11-04,Potato,Vijayanagara,996
+2024-11-05,Potato,Vijayanagara,1024
+2024-11-06,Potato,Vijayanagara,1015
+2024-11-07,Potato,Vijayanagara,1035
+2024-11-08,Potato,Vijayanagara,1052
+2024-11-09,Potato,Vijayanagara,1042
+2024-11-10,Potato,Vijayanagara,1070
+2024-11-11,Potato,Vijayanagara,1095
+2024-11-12,Potato,Vijayanagara,1086
+2024-11-13,Potato,Vijayanagara,1091
+2024-11-14,Potato,Vijayanagara,1094
+2024-11-15,Potato,Vijayanagara,1093
+2024-11-16,Potato,Vijayanagara,1087
+2024-11-17,Potato,Vijayanagara,1101
+2024-11-18,Potato,Vijayanagara,1098
+2024-11-19,Potato,Vijayanagara,1068
+2024-11-20,Potato,Vijayanagara,1086
+2024-11-21,Potato,Vijayanagara,1100
+2024-11-22,Potato,Vijayanagara,1073
+2024-11-23,Potato,Vijayanagara,1049
+2024-11-24,Potato,Vijayanagara,1067
+2024-11-25,Potato,Vijayanagara,1045
+2024-11-26,Potato,Vijayanagara,1050
+2024-11-27,Potato,Vijayanagara,1038
+2024-11-28,Potato,Vijayanagara,1008
+2024-11-29,Potato,Vijayanagara,987
+2024-10-01,Potato,Chikkodi,1141
+2024-10-02,Potato,Chikkodi,1155
+2024-10-03,Potato,Chikkodi,1170
+2024-10-04,Potato,Chikkodi,1181
+2024-10-05,Potato,Chikkodi,1182
+2024-10-06,Potato,Chikkodi,1183
+2024-10-07,Potato,Chikkodi,1158
+2024-10-08,Potato,Chikkodi,1175
+2024-10-09,Potato,Chikkodi,1182
+2024-10-10,Potato,Chikkodi,1168
+2024-10-11,Potato,Chikkodi,1147
+2024-10-12,Potato,Chikkodi,1166
+2024-10-13,Potato,Chikkodi,1162
+2024-10-14,Potato,Chikkodi,1185
+2024-10-15,Potato,Chikkodi,1204
+2024-10-16,Potato,Chikkodi,1208
+2024-10-17,Potato,Chikkodi,1229
+2024-10-18,Potato,Chikkodi,1257
+2024-10-19,Potato,Chikkodi,1247
+2024-10-20,Potato,Chikkodi,1241
+2024-10-21,Potato,Chikkodi,1238
+2024-10-22,Potato,Chikkodi,1254
+2024-10-23,Potato,Chikkodi,1238
+2024-10-24,Potato,Chikkodi,1211
+2024-10-25,Potato,Chikkodi,1209
+2024-10-26,Potato,Chikkodi,1237
+2024-10-27,Potato,Chikkodi,1215
+2024-10-28,Potato,Chikkodi,1211
+2024-10-29,Potato,Chikkodi,1206
+2024-10-30,Potato,Chikkodi,1194
+2024-10-31,Potato,Chikkodi,1219
+2024-11-01,Potato,Chikkodi,1216
+2024-11-02,Potato,Chikkodi,1202
+2024-11-03,Potato,Chikkodi,1214
+2024-11-04,Potato,Chikkodi,1240
+2024-11-05,Potato,Chikkodi,1250
+2024-11-06,Potato,Chikkodi,1261
+2024-11-07,Potato,Chikkodi,1280
+2024-11-08,Potato,Chikkodi,1269
+2024-11-09,Potato,Chikkodi,1283
+2024-11-10,Potato,Chikkodi,1292
+2024-11-11,Potato,Chikkodi,1300
+2024-11-12,Potato,Chikkodi,1318
+2024-11-13,Potato,Chikkodi,1340
+2024-11-14,Potato,Chikkodi,1332
+2024-11-15,Potato,Chikkodi,1348
+2024-11-16,Potato,Chikkodi,1349
+2024-11-17,Potato,Chikkodi,1370
+2024-11-18,Potato,Chikkodi,1386
+2024-11-19,Potato,Chikkodi,1388
+2024-11-20,Potato,Chikkodi,1414
+2024-11-21,Potato,Chikkodi,1429
+2024-11-22,Potato,Chikkodi,1403
+2024-11-23,Potato,Chikkodi,1415
+2024-11-24,Potato,Chikkodi,1432
+2024-11-25,Potato,Chikkodi,1435
+2024-11-26,Potato,Chikkodi,1444
+2024-11-27,Potato,Chikkodi,1424
+2024-11-28,Potato,Chikkodi,1443
+2024-11-29,Potato,Chikkodi,1415
